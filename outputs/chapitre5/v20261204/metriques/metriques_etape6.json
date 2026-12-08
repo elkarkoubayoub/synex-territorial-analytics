@@ -1,0 +1,3030 @@
+{
+  "controle_sortie": "OK",
+  "controles": [
+    {
+      "metrique": "Communes dans le référentiel",
+      "valeur": 129,
+      "reference": 129,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Données classées incomplètes",
+      "valeur": 0,
+      "reference": 0,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Générations bootstrap",
+      "valeur": 180,
+      "reference": 180,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Communes avec statut",
+      "valeur": 129,
+      "reference": 129,
+      "tolerance": 0,
+      "statut": "OK"
+    }
+  ],
+  "observations": [
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "référence",
+      "metrique": "K retenu",
+      "valeur": 5.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "référence",
+      "metrique": "Communes classées",
+      "valeur": 64.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "référence",
+      "metrique": "Communes non classées",
+      "valeur": 65.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "référence",
+      "metrique": "Population non classée",
+      "valeur": 693560.0,
+      "unite": "habitants"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=2",
+      "metrique": "inertie",
+      "valeur": 155.11920257372398,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=2",
+      "metrique": "silhouette",
+      "valeur": 0.4556638679023923,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=2",
+      "metrique": "davies_bouldin",
+      "valeur": 0.8706400117136193,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=2",
+      "metrique": "calinski_harabasz",
+      "valeur": 65.90163739122224,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=2",
+      "metrique": "min_classe",
+      "valeur": 29.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=3",
+      "metrique": "inertie",
+      "valeur": 99.76192277534092,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=3",
+      "metrique": "silhouette",
+      "valeur": 0.4478563418782784,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=3",
+      "metrique": "davies_bouldin",
+      "valeur": 0.8341298642777986,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=3",
+      "metrique": "calinski_harabasz",
+      "valeur": 67.3329178957292,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=3",
+      "metrique": "min_classe",
+      "valeur": 14.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=4",
+      "metrique": "inertie",
+      "valeur": 69.17547024673895,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=4",
+      "metrique": "silhouette",
+      "valeur": 0.47756175496283326,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=4",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7506307874467132,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=4",
+      "metrique": "calinski_harabasz",
+      "valeur": 72.51834468449758,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=4",
+      "metrique": "min_classe",
+      "valeur": 5.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=5",
+      "metrique": "inertie",
+      "valeur": 50.648973186917864,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=5",
+      "metrique": "silhouette",
+      "valeur": 0.4644948097207528,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=5",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7286793823774208,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=5",
+      "metrique": "calinski_harabasz",
+      "valeur": 78.44043808807419,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=5",
+      "metrique": "min_classe",
+      "valeur": 3.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=6",
+      "metrique": "inertie",
+      "valeur": 40.11274704532257,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=6",
+      "metrique": "silhouette",
+      "valeur": 0.4563085272300233,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=6",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7601432538982782,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=6",
+      "metrique": "calinski_harabasz",
+      "valeur": 80.93916207249248,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=6",
+      "metrique": "min_classe",
+      "valeur": 3.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=7",
+      "metrique": "inertie",
+      "valeur": 34.26276256000942,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=7",
+      "metrique": "silhouette",
+      "valeur": 0.46775122502076805,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=7",
+      "metrique": "davies_bouldin",
+      "valeur": 0.6575528208320652,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=7",
+      "metrique": "calinski_harabasz",
+      "valeur": 79.226062140366,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=7",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=8",
+      "metrique": "inertie",
+      "valeur": 30.233302650827678,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=8",
+      "metrique": "silhouette",
+      "valeur": 0.44358844953886944,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=8",
+      "metrique": "davies_bouldin",
+      "valeur": 0.6531576509104128,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=8",
+      "metrique": "calinski_harabasz",
+      "valeur": 76.67483786227758,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=8",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=9",
+      "metrique": "inertie",
+      "valeur": 25.840958379487926,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=9",
+      "metrique": "silhouette",
+      "valeur": 0.40235155860016103,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=9",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7454915823273369,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=9",
+      "metrique": "calinski_harabasz",
+      "valeur": 78.26116127125995,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=9",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=10",
+      "metrique": "inertie",
+      "valeur": 23.21784233665017,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=10",
+      "metrique": "silhouette",
+      "valeur": 0.3397309078074764,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=10",
+      "metrique": "davies_bouldin",
+      "valeur": 0.8769106635768209,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=10",
+      "metrique": "calinski_harabasz",
+      "valeur": 76.69502273986993,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference · k=10",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=2",
+      "metrique": "inertie",
+      "valeur": 250.17243327727877,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=2",
+      "metrique": "silhouette",
+      "valeur": 0.37901956243787455,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=2",
+      "metrique": "davies_bouldin",
+      "valeur": 1.048840511105026,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=2",
+      "metrique": "calinski_harabasz",
+      "valeur": 49.02742071191534,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=2",
+      "metrique": "min_classe",
+      "valeur": 31.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=3",
+      "metrique": "inertie",
+      "valeur": 196.68528092729633,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=3",
+      "metrique": "silhouette",
+      "valeur": 0.32169305852999025,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=3",
+      "metrique": "davies_bouldin",
+      "valeur": 1.09610984451363,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=3",
+      "metrique": "calinski_harabasz",
+      "valeur": 38.9713907191196,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=3",
+      "metrique": "min_classe",
+      "valeur": 12.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=4",
+      "metrique": "inertie",
+      "valeur": 159.48897420824437,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=4",
+      "metrique": "silhouette",
+      "valeur": 0.2956573941591254,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=4",
+      "metrique": "davies_bouldin",
+      "valeur": 1.2336628306094357,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=4",
+      "metrique": "calinski_harabasz",
+      "valeur": 36.17943211736348,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=4",
+      "metrique": "min_classe",
+      "valeur": 13.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=5",
+      "metrique": "inertie",
+      "valeur": 130.84092246824034,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=5",
+      "metrique": "silhouette",
+      "valeur": 0.31514774587101846,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=5",
+      "metrique": "davies_bouldin",
+      "valeur": 1.1561966905382095,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=5",
+      "metrique": "calinski_harabasz",
+      "valeur": 35.75407682354879,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=5",
+      "metrique": "min_classe",
+      "valeur": 5.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=6",
+      "metrique": "inertie",
+      "valeur": 114.8613038084542,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=6",
+      "metrique": "silhouette",
+      "valeur": 0.2951839742746246,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=6",
+      "metrique": "davies_bouldin",
+      "valeur": 1.146655217572268,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=6",
+      "metrique": "calinski_harabasz",
+      "valeur": 33.644132076598446,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=6",
+      "metrique": "min_classe",
+      "valeur": 5.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=7",
+      "metrique": "inertie",
+      "valeur": 99.65486520277162,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=7",
+      "metrique": "silhouette",
+      "valeur": 0.32731144085480524,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=7",
+      "metrique": "davies_bouldin",
+      "valeur": 1.0244482193414828,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=7",
+      "metrique": "calinski_harabasz",
+      "valeur": 33.20739809180567,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=7",
+      "metrique": "min_classe",
+      "valeur": 3.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=8",
+      "metrique": "inertie",
+      "valeur": 86.9581712470003,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=8",
+      "metrique": "silhouette",
+      "valeur": 0.34768208993105176,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=8",
+      "metrique": "davies_bouldin",
+      "valeur": 0.950569336882321,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=8",
+      "metrique": "calinski_harabasz",
+      "valeur": 33.215218174492534,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=8",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=9",
+      "metrique": "inertie",
+      "valeur": 74.72107914439057,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=9",
+      "metrique": "silhouette",
+      "valeur": 0.3799483078769603,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=9",
+      "metrique": "davies_bouldin",
+      "valeur": 0.8835667608776162,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=9",
+      "metrique": "calinski_harabasz",
+      "valeur": 34.344961425453,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=9",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=10",
+      "metrique": "inertie",
+      "valeur": 70.22234509629607,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=10",
+      "metrique": "silhouette",
+      "valeur": 0.33290444348354387,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=10",
+      "metrique": "davies_bouldin",
+      "valeur": 0.9736397177108878,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=10",
+      "metrique": "calinski_harabasz",
+      "valeur": 32.27841403350941,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour · k=10",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=2",
+      "metrique": "inertie",
+      "valeur": 221.01793314325673,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=2",
+      "metrique": "silhouette",
+      "valeur": 0.4167237391503757,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=2",
+      "metrique": "davies_bouldin",
+      "valeur": 0.9813295945239764,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=2",
+      "metrique": "calinski_harabasz",
+      "valeur": 68.4042472641353,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=2",
+      "metrique": "min_classe",
+      "valeur": 39.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=3",
+      "metrique": "inertie",
+      "valeur": 153.9389138012161,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=3",
+      "metrique": "silhouette",
+      "valeur": 0.40419694347902685,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=3",
+      "metrique": "davies_bouldin",
+      "valeur": 0.9290357686619416,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=3",
+      "metrique": "calinski_harabasz",
+      "valeur": 65.70406828979496,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=3",
+      "metrique": "min_classe",
+      "valeur": 15.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=4",
+      "metrique": "inertie",
+      "valeur": 107.66878831755646,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=4",
+      "metrique": "silhouette",
+      "valeur": 0.4288250242832921,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=4",
+      "metrique": "davies_bouldin",
+      "valeur": 0.8115848121642031,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=4",
+      "metrique": "calinski_harabasz",
+      "valeur": 73.00733691327127,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=4",
+      "metrique": "min_classe",
+      "valeur": 8.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=5",
+      "metrique": "inertie",
+      "valeur": 81.38358640093855,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=5",
+      "metrique": "silhouette",
+      "valeur": 0.4353200393486833,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=5",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7679612193370369,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=5",
+      "metrique": "calinski_harabasz",
+      "valeur": 77.72901443071552,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=5",
+      "metrique": "min_classe",
+      "valeur": 4.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=6",
+      "metrique": "inertie",
+      "valeur": 64.53578406159706,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=6",
+      "metrique": "silhouette",
+      "valeur": 0.43146858617205935,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=6",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7823164100790905,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=6",
+      "metrique": "calinski_harabasz",
+      "valeur": 81.36658070585746,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=6",
+      "metrique": "min_classe",
+      "valeur": 4.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=7",
+      "metrique": "inertie",
+      "valeur": 56.03015016697053,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=7",
+      "metrique": "silhouette",
+      "valeur": 0.3810337000826198,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=7",
+      "metrique": "davies_bouldin",
+      "valeur": 0.8778996598958043,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=7",
+      "metrique": "calinski_harabasz",
+      "valeur": 78.9686108234127,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=7",
+      "metrique": "min_classe",
+      "valeur": 4.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=8",
+      "metrique": "inertie",
+      "valeur": 47.997598578226516,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=8",
+      "metrique": "silhouette",
+      "valeur": 0.3747574779538014,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=8",
+      "metrique": "davies_bouldin",
+      "valeur": 0.8474962379061253,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=8",
+      "metrique": "calinski_harabasz",
+      "valeur": 79.73070825780661,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=8",
+      "metrique": "min_classe",
+      "valeur": 4.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=9",
+      "metrique": "inertie",
+      "valeur": 42.67976206073616,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=9",
+      "metrique": "silhouette",
+      "valeur": 0.3781433998414575,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=9",
+      "metrique": "davies_bouldin",
+      "valeur": 0.8275647486256802,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=9",
+      "metrique": "calinski_harabasz",
+      "valeur": 78.53364239533367,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=9",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=10",
+      "metrique": "inertie",
+      "valeur": 38.323346251260624,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=10",
+      "metrique": "silhouette",
+      "valeur": 0.3475574566244377,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=10",
+      "metrique": "davies_bouldin",
+      "valeur": 0.870550630717088,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=10",
+      "metrique": "calinski_harabasz",
+      "valeur": 77.5875157272339,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 · k=10",
+      "metrique": "min_classe",
+      "valeur": 4.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=2",
+      "metrique": "inertie",
+      "valeur": 150.37745249993935,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=2",
+      "metrique": "silhouette",
+      "valeur": 0.45359949263424293,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=2",
+      "metrique": "davies_bouldin",
+      "valeur": 0.8713126772104441,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=2",
+      "metrique": "calinski_harabasz",
+      "valeur": 63.68875579939412,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=2",
+      "metrique": "min_classe",
+      "valeur": 28.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=3",
+      "metrique": "inertie",
+      "valeur": 97.63191355517044,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=3",
+      "metrique": "silhouette",
+      "valeur": 0.4399672297460129,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=3",
+      "metrique": "davies_bouldin",
+      "valeur": 0.8517453814303728,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=3",
+      "metrique": "calinski_harabasz",
+      "valeur": 64.16814258774397,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=3",
+      "metrique": "min_classe",
+      "valeur": 14.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=4",
+      "metrique": "inertie",
+      "valeur": 68.14640383737937,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=4",
+      "metrique": "silhouette",
+      "valeur": 0.469730988221679,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=4",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7583359079075447,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=4",
+      "metrique": "calinski_harabasz",
+      "valeur": 68.61456994319875,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=4",
+      "metrique": "min_classe",
+      "valeur": 5.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=5",
+      "metrique": "inertie",
+      "valeur": 48.89485323674606,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=5",
+      "metrique": "silhouette",
+      "valeur": 0.4672970321664105,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=5",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7139349027231421,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=5",
+      "metrique": "calinski_harabasz",
+      "valeur": 76.09693239819576,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=5",
+      "metrique": "min_classe",
+      "valeur": 3.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=6",
+      "metrique": "inertie",
+      "valeur": 38.97426617797047,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=6",
+      "metrique": "silhouette",
+      "valeur": 0.4557868986653275,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=6",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7597594333830381,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=6",
+      "metrique": "calinski_harabasz",
+      "valeur": 77.88442263275988,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=6",
+      "metrique": "min_classe",
+      "valeur": 3.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=7",
+      "metrique": "inertie",
+      "valeur": 33.50880542282013,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=7",
+      "metrique": "silhouette",
+      "valeur": 0.4683975790179067,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=7",
+      "metrique": "davies_bouldin",
+      "valeur": 0.705355500255657,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=7",
+      "metrique": "calinski_harabasz",
+      "valeur": 75.63691349114576,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=7",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=8",
+      "metrique": "inertie",
+      "valeur": 29.250911112790437,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=8",
+      "metrique": "silhouette",
+      "valeur": 0.40464683257136796,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=8",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7635520938041278,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=8",
+      "metrique": "calinski_harabasz",
+      "valeur": 74.04140942311741,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=8",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=9",
+      "metrique": "inertie",
+      "valeur": 25.137262837038865,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=9",
+      "metrique": "silhouette",
+      "valeur": 0.39536481175723237,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=9",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7404613374813311,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=9",
+      "metrique": "calinski_harabasz",
+      "valeur": 75.07641726703326,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=9",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=10",
+      "metrique": "inertie",
+      "valeur": 21.78126625144304,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=10",
+      "metrique": "silhouette",
+      "valeur": 0.38903384917946876,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=10",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7705970585144042,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=10",
+      "metrique": "calinski_harabasz",
+      "valeur": 76.45394789117634,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 · k=10",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=2",
+      "metrique": "inertie",
+      "valeur": 156.91028184638776,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=2",
+      "metrique": "silhouette",
+      "valeur": 0.4946435463707761,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=2",
+      "metrique": "davies_bouldin",
+      "valeur": 0.8860661915226451,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=2",
+      "metrique": "calinski_harabasz",
+      "valeur": 64.44168225650748,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=2",
+      "metrique": "min_classe",
+      "valeur": 23.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=3",
+      "metrique": "inertie",
+      "valeur": 97.43044657785316,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=3",
+      "metrique": "silhouette",
+      "valeur": 0.5466011106359999,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=3",
+      "metrique": "davies_bouldin",
+      "valeur": 0.6437989425387616,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=3",
+      "metrique": "calinski_harabasz",
+      "valeur": 69.67402508979713,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=3",
+      "metrique": "min_classe",
+      "valeur": 7.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=4",
+      "metrique": "inertie",
+      "valeur": 60.22494096933476,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=4",
+      "metrique": "silhouette",
+      "valeur": 0.48643360029293337,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=4",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7260075536022997,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=4",
+      "metrique": "calinski_harabasz",
+      "valeur": 86.26826522351834,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=4",
+      "metrique": "min_classe",
+      "valeur": 6.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=5",
+      "metrique": "inertie",
+      "valeur": 48.96167894816921,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=5",
+      "metrique": "silhouette",
+      "valeur": 0.48968917049761396,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=5",
+      "metrique": "davies_bouldin",
+      "valeur": 0.6910918969999387,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=5",
+      "metrique": "calinski_harabasz",
+      "valeur": 81.65192292009814,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=5",
+      "metrique": "min_classe",
+      "valeur": 3.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=6",
+      "metrique": "inertie",
+      "valeur": 38.79909476762315,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=6",
+      "metrique": "silhouette",
+      "valeur": 0.45706817635830294,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=6",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7531950698265416,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=6",
+      "metrique": "calinski_harabasz",
+      "valeur": 84.07233519833483,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=6",
+      "metrique": "min_classe",
+      "valeur": 3.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=7",
+      "metrique": "inertie",
+      "valeur": 33.41258067555924,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=7",
+      "metrique": "silhouette",
+      "valeur": 0.4280082051751356,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=7",
+      "metrique": "davies_bouldin",
+      "valeur": 0.860146769735245,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=7",
+      "metrique": "calinski_harabasz",
+      "valeur": 81.48369352307203,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=7",
+      "metrique": "min_classe",
+      "valeur": 3.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=8",
+      "metrique": "inertie",
+      "valeur": 29.22008229585458,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=8",
+      "metrique": "silhouette",
+      "valeur": 0.38297548846643026,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=8",
+      "metrique": "davies_bouldin",
+      "valeur": 0.8909119401108538,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=8",
+      "metrique": "calinski_harabasz",
+      "valeur": 79.61097843872895,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=8",
+      "metrique": "min_classe",
+      "valeur": 3.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=9",
+      "metrique": "inertie",
+      "valeur": 26.154860596150872,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=9",
+      "metrique": "silhouette",
+      "valeur": 0.3611657274006224,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=9",
+      "metrique": "davies_bouldin",
+      "valeur": 0.9334933261072962,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=9",
+      "metrique": "calinski_harabasz",
+      "valeur": 77.2393844721454,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=9",
+      "metrique": "min_classe",
+      "valeur": 3.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=10",
+      "metrique": "inertie",
+      "valeur": 23.13253845489578,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=10",
+      "metrique": "silhouette",
+      "valeur": 0.3807909008386987,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=10",
+      "metrique": "davies_bouldin",
+      "valeur": 0.7928659088858205,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=10",
+      "metrique": "calinski_harabasz",
+      "valeur": 76.99997009596025,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 · k=10",
+      "metrique": "min_classe",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=2",
+      "metrique": "inertie",
+      "valeur": 250.17243327727877,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=2",
+      "metrique": "silhouette",
+      "valeur": 0.37901956243787455,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=2",
+      "metrique": "davies_bouldin",
+      "valeur": 1.048840511105026,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=2",
+      "metrique": "calinski_harabasz",
+      "valeur": 49.02742071191534,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=2",
+      "metrique": "min_classe",
+      "valeur": 31.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=3",
+      "metrique": "inertie",
+      "valeur": 196.68528092729633,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=3",
+      "metrique": "silhouette",
+      "valeur": 0.32169305852999025,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=3",
+      "metrique": "davies_bouldin",
+      "valeur": 1.09610984451363,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=3",
+      "metrique": "calinski_harabasz",
+      "valeur": 38.9713907191196,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=3",
+      "metrique": "min_classe",
+      "valeur": 12.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=4",
+      "metrique": "inertie",
+      "valeur": 159.48897420824437,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=4",
+      "metrique": "silhouette",
+      "valeur": 0.2956573941591254,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=4",
+      "metrique": "davies_bouldin",
+      "valeur": 1.2336628306094357,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=4",
+      "metrique": "calinski_harabasz",
+      "valeur": 36.17943211736348,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=4",
+      "metrique": "min_classe",
+      "valeur": 13.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=5",
+      "metrique": "inertie",
+      "valeur": 130.84092246824034,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=5",
+      "metrique": "silhouette",
+      "valeur": 0.31514774587101846,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=5",
+      "metrique": "davies_bouldin",
+      "valeur": 1.1561966905382095,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=5",
+      "metrique": "calinski_harabasz",
+      "valeur": 35.75407682354879,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=5",
+      "metrique": "min_classe",
+      "valeur": 5.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=6",
+      "metrique": "inertie",
+      "valeur": 114.8613038084542,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=6",
+      "metrique": "silhouette",
+      "valeur": 0.2951839742746246,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=6",
+      "metrique": "davies_bouldin",
+      "valeur": 1.146655217572268,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=6",
+      "metrique": "calinski_harabasz",
+      "valeur": 33.644132076598446,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=6",
+      "metrique": "min_classe",
+      "valeur": 5.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=7",
+      "metrique": "inertie",
+      "valeur": 99.65486520277162,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=7",
+      "metrique": "silhouette",
+      "valeur": 0.32731144085480524,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=7",
+      "metrique": "davies_bouldin",
+      "valeur": 1.0244482193414828,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=7",
+      "metrique": "calinski_harabasz",
+      "valeur": 33.20739809180567,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=7",
+      "metrique": "min_classe",
+      "valeur": 3.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=8",
+      "metrique": "inertie",
+      "valeur": 86.9581712470003,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=8",
+      "metrique": "silhouette",
+      "valeur": 0.34768208993105176,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=8",
+      "metrique": "davies_bouldin",
+      "valeur": 0.950569336882321,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=8",
+      "metrique": "calinski_harabasz",
+      "valeur": 33.215218174492534,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=8",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=9",
+      "metrique": "inertie",
+      "valeur": 74.72107914439057,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=9",
+      "metrique": "silhouette",
+      "valeur": 0.3799483078769603,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=9",
+      "metrique": "davies_bouldin",
+      "valeur": 0.8835667608776162,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=9",
+      "metrique": "calinski_harabasz",
+      "valeur": 34.344961425453,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=9",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=10",
+      "metrique": "inertie",
+      "valeur": 70.22234509629607,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=10",
+      "metrique": "silhouette",
+      "valeur": 0.33290444348354387,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=10",
+      "metrique": "davies_bouldin",
+      "valeur": 0.9736397177108878,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=10",
+      "metrique": "calinski_harabasz",
+      "valeur": 32.27841403350941,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire · k=10",
+      "metrique": "min_classe",
+      "valeur": 2.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour",
+      "metrique": "ari_graine · moyenne",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour",
+      "metrique": "ari_graine · écart-type",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour",
+      "metrique": "ari_bootstrap_80pct · moyenne",
+      "valeur": 0.8855726496781657,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour",
+      "metrique": "ari_bootstrap_80pct · écart-type",
+      "valeur": 0.166797324081212,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25",
+      "metrique": "ari_graine · moyenne",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25",
+      "metrique": "ari_graine · écart-type",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25",
+      "metrique": "ari_bootstrap_80pct · moyenne",
+      "valeur": 0.7538497871067595,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25",
+      "metrique": "ari_bootstrap_80pct · écart-type",
+      "valeur": 0.11557247433940916,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75",
+      "metrique": "ari_graine · moyenne",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75",
+      "metrique": "ari_graine · écart-type",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75",
+      "metrique": "ari_bootstrap_80pct · moyenne",
+      "valeur": 0.8473785720675343,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75",
+      "metrique": "ari_bootstrap_80pct · écart-type",
+      "valeur": 0.1056397116613385,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire",
+      "metrique": "ari_graine · moyenne",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire",
+      "metrique": "ari_graine · écart-type",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire",
+      "metrique": "ari_bootstrap_80pct · moyenne",
+      "valeur": 0.8855726496781657,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire",
+      "metrique": "ari_bootstrap_80pct · écart-type",
+      "valeur": 0.166797324081212,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference",
+      "metrique": "ari_graine · moyenne",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference",
+      "metrique": "ari_graine · écart-type",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference",
+      "metrique": "ari_bootstrap_80pct · moyenne",
+      "valeur": 0.8099359488884394,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference",
+      "metrique": "ari_bootstrap_80pct · écart-type",
+      "valeur": 0.11169913744491988,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45",
+      "metrique": "ari_graine · moyenne",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45",
+      "metrique": "ari_graine · écart-type",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45",
+      "metrique": "ari_bootstrap_80pct · moyenne",
+      "valeur": 0.7768546450559963,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45",
+      "metrique": "ari_bootstrap_80pct · écart-type",
+      "valeur": 0.21247260930961626,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference × reference",
+      "metrique": "ari",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference × reference",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference × avec_detour",
+      "metrique": "ari",
+      "valeur": 0.39793370103255415,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference × avec_detour",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.453125,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference × couverture_25",
+      "metrique": "ari",
+      "valeur": 0.7781680871482515,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference × couverture_25",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.09375,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference × couverture_75",
+      "metrique": "ari",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference × couverture_75",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference × seuil_45",
+      "metrique": "ari",
+      "valeur": 0.26927686332158446,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference × seuil_45",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.515625,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference × imputation_secondaire",
+      "metrique": "ari",
+      "valeur": 0.39793370103255415,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "reference × imputation_secondaire",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.453125,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour × reference",
+      "metrique": "ari",
+      "valeur": 0.39793370103255415,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour × reference",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.453125,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour × avec_detour",
+      "metrique": "ari",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour × avec_detour",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour × couverture_25",
+      "metrique": "ari",
+      "valeur": 0.32790598684935096,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour × couverture_25",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.515625,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour × couverture_75",
+      "metrique": "ari",
+      "valeur": 0.3995860509315264,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour × couverture_75",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.4516129032258065,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour × seuil_45",
+      "metrique": "ari",
+      "valeur": 0.33287044286799056,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour × seuil_45",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.265625,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour × imputation_secondaire",
+      "metrique": "ari",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "avec_detour × imputation_secondaire",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 × reference",
+      "metrique": "ari",
+      "valeur": 0.7781680871482515,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 × reference",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.09375,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 × avec_detour",
+      "metrique": "ari",
+      "valeur": 0.32790598684935096,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 × avec_detour",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.515625,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 × couverture_25",
+      "metrique": "ari",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 × couverture_25",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 × couverture_75",
+      "metrique": "ari",
+      "valeur": 0.7719893892470935,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 × couverture_75",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.09677419354838712,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 × seuil_45",
+      "metrique": "ari",
+      "valeur": 0.3200983485719767,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 × seuil_45",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.484375,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 × imputation_secondaire",
+      "metrique": "ari",
+      "valeur": 0.32790598684935096,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_25 × imputation_secondaire",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.515625,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 × reference",
+      "metrique": "ari",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 × reference",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 × avec_detour",
+      "metrique": "ari",
+      "valeur": 0.3995860509315264,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 × avec_detour",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.4516129032258065,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 × couverture_25",
+      "metrique": "ari",
+      "valeur": 0.7719893892470935,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 × couverture_25",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.09677419354838712,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 × couverture_75",
+      "metrique": "ari",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 × couverture_75",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 × seuil_45",
+      "metrique": "ari",
+      "valeur": 0.25991222699677863,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 × seuil_45",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.5161290322580645,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 × imputation_secondaire",
+      "metrique": "ari",
+      "valeur": 0.3995860509315264,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "couverture_75 × imputation_secondaire",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.4516129032258065,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 × reference",
+      "metrique": "ari",
+      "valeur": 0.26927686332158446,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 × reference",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.515625,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 × avec_detour",
+      "metrique": "ari",
+      "valeur": 0.33287044286799056,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 × avec_detour",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.265625,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 × couverture_25",
+      "metrique": "ari",
+      "valeur": 0.3200983485719767,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 × couverture_25",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.484375,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 × couverture_75",
+      "metrique": "ari",
+      "valeur": 0.25991222699677863,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 × couverture_75",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.5161290322580645,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 × seuil_45",
+      "metrique": "ari",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 × seuil_45",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 × imputation_secondaire",
+      "metrique": "ari",
+      "valeur": 0.33287044286799056,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "seuil_45 × imputation_secondaire",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.265625,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire × reference",
+      "metrique": "ari",
+      "valeur": 0.39793370103255415,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire × reference",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.453125,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire × avec_detour",
+      "metrique": "ari",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire × avec_detour",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire × couverture_25",
+      "metrique": "ari",
+      "valeur": 0.32790598684935096,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire × couverture_25",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.515625,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire × couverture_75",
+      "metrique": "ari",
+      "valeur": 0.3995860509315264,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire × couverture_75",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.4516129032258065,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire × seuil_45",
+      "metrique": "ari",
+      "valeur": 0.33287044286799056,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire × seuil_45",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.265625,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire × imputation_secondaire",
+      "metrique": "ari",
+      "valeur": 1.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "imputation_secondaire × imputation_secondaire",
+      "metrique": "part_classe_modifiee",
+      "valeur": 0.0,
+      "unite": "nombre"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "primaire",
+      "metrique": "détour · médiane",
+      "valeur": 1.5412108101353672,
+      "unite": "ratio"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "primaire",
+      "metrique": "détour · directs < 100 m",
+      "valeur": 117.0,
+      "unite": "douars"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "sante",
+      "metrique": "détour · médiane",
+      "valeur": 1.5985332500788263,
+      "unite": "ratio"
+    },
+    {
+      "service": null,
+      "seuil_min": 30,
+      "perimetre": "sante",
+      "metrique": "détour · directs < 100 m",
+      "valeur": 0.0,
+      "unite": "douars"
+    }
+  ],
+  "graine": 42,
+  "date": "2026-12-04T17:34:09+00:00",
+  "manifeste_entrees": "../manifeste_entrees.json"
+}

@@ -1,0 +1,11 @@
+{
+  "scenario": "origine_stable_1000m",
+  "politique": "douar_admis_puis_point_communal_au_plus_proche",
+  "rattachement_epsg": 32630,
+  "limite_m": 1000,
+  "interpretation": "les points gris non rattachés représentent la commune",
+  "offre": "unitaire · établissements par habitant",
+  "offre_frontaliere_externe": "non documentée",
+  "repli_selon_service": 0,
+  "controles_administratifs": "identité RGPH et admissions individuelles fiables réutilisées"
+}

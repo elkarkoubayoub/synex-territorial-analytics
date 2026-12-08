@@ -1,0 +1,689 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "hotosm_mar_health_facilities-osm",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -16.7517521,
+          22.0535
+        ],
+        [
+          -1.0038106,
+          22.0535
+        ],
+        [
+          -1.0038106,
+          35.9094419
+        ],
+        [
+          -16.7517521,
+          35.9094419
+        ],
+        [
+          -16.7517521,
+          22.0535
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -16.7517521,
+    22.0535,
+    -1.0038106,
+    35.9094419
+  ],
+  "properties": {
+    "oex:category": "health_facilities",
+    "oex:source": "osm",
+    "oex:dataset_source": "OpenStreetMap (Geofabrik MAR 2026-10-12)",
+    "oex:snapshot": "2026-10-12",
+    "oex:boundary": "geoBoundaries gbOpen ADM0",
+    "oex:version": "0.4.16",
+    "oex:pcode_source_date": "2025-07-29",
+    "oex:geometry_types": {
+      "POINT": 8021,
+      "POLYGON": 632,
+      "MULTIPOLYGON": 1
+    },
+    "title": "Health Facilities of Morocco",
+    "description": "8,654 features: 8,021 points, 632 polygons, 1 multipolygon. 5 of 15 attributes are filled for at least half of the features.",
+    "license": "ODbL-1.0",
+    "created": "2026-10-12T19:18:01Z",
+    "keywords": [
+      "geodata",
+      "health",
+      "health facilities"
+    ],
+    "providers": [
+      {
+        "name": "OpenStreetMap (Geofabrik MAR 2026-10-12)",
+        "roles": [
+          "producer",
+          "licensor"
+        ]
+      }
+    ],
+    "proj:code": "EPSG:4326",
+    "table:row_count": 8654,
+    "table:primary_geometry": "geom",
+    "table:columns": [
+      {
+        "name": "id",
+        "type": "VARCHAR",
+        "oex:null_count": 0,
+        "oex:null_percent": 0.0,
+        "oex:distinct_count": 8654,
+        "oex:top_values": []
+      },
+      {
+        "name": "name",
+        "type": "VARCHAR",
+        "oex:null_count": 440,
+        "oex:null_percent": 5.08,
+        "oex:distinct_count": 6541,
+        "oex:top_values": []
+      },
+      {
+        "name": "name_en",
+        "type": "VARCHAR",
+        "oex:null_count": 8577,
+        "oex:null_percent": 99.11,
+        "oex:distinct_count": 75,
+        "oex:top_values": [
+          {
+            "value": "Pharmacy",
+            "count": 3
+          },
+          {
+            "value": "centre dialyse OASIS",
+            "count": 1
+          },
+          {
+            "value": "Omar Drissi Hospital",
+            "count": 1
+          },
+          {
+            "value": "Ghandi Clinic",
+            "count": 1
+          },
+          {
+            "value": "Dentist Aourir",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "name": "name_ar",
+        "type": "VARCHAR",
+        "oex:null_count": 8159,
+        "oex:null_percent": 94.28,
+        "oex:distinct_count": 449,
+        "oex:top_values": [
+          {
+            "value": "صيدلية ابن سينا",
+            "count": 5
+          },
+          {
+            "value": "صيدلية الأزهر",
+            "count": 3
+          },
+          {
+            "value": "الصيدلية الشعبية",
+            "count": 3
+          },
+          {
+            "value": "الصيدلية الكبرى",
+            "count": 3
+          },
+          {
+            "value": "الصيدلية المركزية",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "name": "name_fr",
+        "type": "VARCHAR",
+        "oex:null_count": 7878,
+        "oex:null_percent": 91.03,
+        "oex:distinct_count": 715,
+        "oex:top_values": [
+          {
+            "value": "Pharmacie Centrale",
+            "count": 5
+          },
+          {
+            "value": "Pharmacie Chifaa",
+            "count": 5
+          },
+          {
+            "value": "Pharmacie Al Qods",
+            "count": 4
+          },
+          {
+            "value": "Pharmacie Al Massira",
+            "count": 3
+          },
+          {
+            "value": "Pharmacie Al Wahda",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "name": "name_tzm",
+        "type": "VARCHAR",
+        "oex:null_count": 8654,
+        "oex:null_percent": 100.0,
+        "oex:distinct_count": 0,
+        "oex:top_values": []
+      },
+      {
+        "name": "amenity",
+        "type": "VARCHAR",
+        "oex:null_count": 160,
+        "oex:null_percent": 1.85,
+        "oex:distinct_count": 10,
+        "oex:top_values": [
+          {
+            "value": "pharmacy",
+            "count": 6950
+          },
+          {
+            "value": "doctors",
+            "count": 531
+          },
+          {
+            "value": "hospital",
+            "count": 501
+          },
+          {
+            "value": "clinic",
+            "count": 262
+          },
+          {
+            "value": "dentist",
+            "count": 244
+          }
+        ]
+      },
+      {
+        "name": "building",
+        "type": "VARCHAR",
+        "oex:null_count": 8388,
+        "oex:null_percent": 96.93,
+        "oex:distinct_count": 9,
+        "oex:top_values": [
+          {
+            "value": "yes",
+            "count": 209
+          },
+          {
+            "value": "commercial",
+            "count": 35
+          },
+          {
+            "value": "hospital",
+            "count": 12
+          },
+          {
+            "value": "retail",
+            "count": 4
+          },
+          {
+            "value": "house",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "name": "healthcare",
+        "type": "VARCHAR",
+        "oex:null_count": 211,
+        "oex:null_percent": 2.44,
+        "oex:distinct_count": 28,
+        "oex:top_values": [
+          {
+            "value": "pharmacy",
+            "count": 6779
+          },
+          {
+            "value": "doctor",
+            "count": 529
+          },
+          {
+            "value": "hospital",
+            "count": 488
+          },
+          {
+            "value": "clinic",
+            "count": 256
+          },
+          {
+            "value": "dentist",
+            "count": 237
+          }
+        ]
+      },
+      {
+        "name": "healthcare_speciality",
+        "type": "VARCHAR",
+        "oex:null_count": 8468,
+        "oex:null_percent": 97.85,
+        "oex:distinct_count": 77,
+        "oex:top_values": [
+          {
+            "value": "general",
+            "count": 27
+          },
+          {
+            "value": "cardiology",
+            "count": 18
+          },
+          {
+            "value": "ophthalmology",
+            "count": 16
+          },
+          {
+            "value": "orthodontics",
+            "count": 8
+          },
+          {
+            "value": "radiology",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "name": "operator_type",
+        "type": "VARCHAR",
+        "oex:null_count": 8584,
+        "oex:null_percent": 99.19,
+        "oex:distinct_count": 9,
+        "oex:top_values": [
+          {
+            "value": "private",
+            "count": 34
+          },
+          {
+            "value": "public",
+            "count": 26
+          },
+          {
+            "value": "santé",
+            "count": 2
+          },
+          {
+            "value": "government",
+            "count": 2
+          },
+          {
+            "value": "private_non_profit",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "name": "capacity_persons",
+        "type": "VARCHAR",
+        "oex:null_count": 8654,
+        "oex:null_percent": 100.0,
+        "oex:distinct_count": 0,
+        "oex:top_values": []
+      },
+      {
+        "name": "addr_full",
+        "type": "VARCHAR",
+        "oex:null_count": 8616,
+        "oex:null_percent": 99.56,
+        "oex:distinct_count": 38,
+        "oex:top_values": [
+          {
+            "value": "LOTT HAJOUI DEKARAT",
+            "count": 1
+          },
+          {
+            "value": "narjiss rte de sefrou",
+            "count": 1
+          },
+          {
+            "value": "LAHOUCINE BADR",
+            "count": 1
+          },
+          {
+            "value": "HAY Gryou bloc B_N 27 FES",
+            "count": 1
+          },
+          {
+            "value": "Hay Sidi Said, Lotissement Salam II, Extension 322",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "name": "addr_city",
+        "type": "VARCHAR",
+        "oex:null_count": 2335,
+        "oex:null_percent": 26.98,
+        "oex:distinct_count": 565,
+        "oex:top_values": [
+          {
+            "value": "Marrakech",
+            "count": 360
+          },
+          {
+            "value": "Fès",
+            "count": 309
+          },
+          {
+            "value": "Oujda",
+            "count": 273
+          },
+          {
+            "value": "Kénitra",
+            "count": 207
+          },
+          {
+            "value": "Tanger طنجة",
+            "count": 185
+          }
+        ]
+      },
+      {
+        "name": "source",
+        "type": "VARCHAR",
+        "oex:null_count": 8654,
+        "oex:null_percent": 100.0,
+        "oex:distinct_count": 0,
+        "oex:top_values": []
+      },
+      {
+        "name": "adm0_pcode",
+        "type": "VARCHAR",
+        "oex:null_count": 0,
+        "oex:null_percent": 0.0,
+        "oex:distinct_count": 1,
+        "oex:top_values": [
+          {
+            "value": "MAR",
+            "count": 8654
+          }
+        ]
+      },
+      {
+        "name": "adm0_name",
+        "type": "VARCHAR",
+        "oex:null_count": 0,
+        "oex:null_percent": 0.0,
+        "oex:distinct_count": 1,
+        "oex:top_values": [
+          {
+            "value": "Morocco",
+            "count": 8654
+          }
+        ]
+      },
+      {
+        "name": "adm1_pcode",
+        "type": "VARCHAR",
+        "oex:null_count": 175,
+        "oex:null_percent": 2.02,
+        "oex:distinct_count": 10,
+        "oex:top_values": [
+          {
+            "value": "MA002",
+            "count": 1592
+          },
+          {
+            "value": "MA004",
+            "count": 1460
+          },
+          {
+            "value": "MA008",
+            "count": 1328
+          },
+          {
+            "value": "MA006",
+            "count": 959
+          },
+          {
+            "value": "MA010",
+            "count": 877
+          }
+        ]
+      },
+      {
+        "name": "adm1_name",
+        "type": "VARCHAR",
+        "oex:null_count": 175,
+        "oex:null_percent": 2.02,
+        "oex:distinct_count": 10,
+        "oex:top_values": [
+          {
+            "value": "Grand Casablanca-Settat",
+            "count": 1592
+          },
+          {
+            "value": "Fès-Meknès",
+            "count": 1460
+          },
+          {
+            "value": "Rabat-Salé-Kénitra",
+            "count": 1328
+          },
+          {
+            "value": "Marrakech-Safi",
+            "count": 959
+          },
+          {
+            "value": "Tanger-Tétouan-Al Hoceima",
+            "count": 877
+          }
+        ]
+      },
+      {
+        "name": "adm2_pcode",
+        "type": "VARCHAR",
+        "oex:null_count": 175,
+        "oex:null_percent": 2.02,
+        "oex:distinct_count": 69,
+        "oex:top_values": [
+          {
+            "value": "MA004001",
+            "count": 841
+          },
+          {
+            "value": "MA002005",
+            "count": 718
+          },
+          {
+            "value": "MA006004",
+            "count": 563
+          },
+          {
+            "value": "MA010006",
+            "count": 448
+          },
+          {
+            "value": "MA008004",
+            "count": 350
+          }
+        ]
+      },
+      {
+        "name": "adm2_name",
+        "type": "VARCHAR",
+        "oex:null_count": 175,
+        "oex:null_percent": 2.02,
+        "oex:distinct_count": 69,
+        "oex:top_values": [
+          {
+            "value": "Fès",
+            "count": 841
+          },
+          {
+            "value": "Casablanca",
+            "count": 718
+          },
+          {
+            "value": "Marrakech",
+            "count": 563
+          },
+          {
+            "value": "Tanger -Assilah",
+            "count": 448
+          },
+          {
+            "value": "Kénitra",
+            "count": 350
+          }
+        ]
+      },
+      {
+        "name": "adm3_pcode",
+        "type": "VARCHAR",
+        "oex:null_count": 175,
+        "oex:null_percent": 2.02,
+        "oex:distinct_count": 423,
+        "oex:top_values": [
+          {
+            "value": "MA0040012310101",
+            "count": 550
+          },
+          {
+            "value": "MA0080042810101",
+            "count": 309
+          },
+          {
+            "value": "MA0070014110123",
+            "count": 308
+          },
+          {
+            "value": "MA0090010010101",
+            "count": 266
+          },
+          {
+            "value": "MA0040020610101",
+            "count": 236
+          }
+        ]
+      },
+      {
+        "name": "adm3_name",
+        "type": "VARCHAR",
+        "oex:null_count": 175,
+        "oex:null_percent": 2.02,
+        "oex:distinct_count": 423,
+        "oex:top_values": [
+          {
+            "value": "Agdal",
+            "count": 550
+          },
+          {
+            "value": "Kénitra",
+            "count": 309
+          },
+          {
+            "value": "Oujda",
+            "count": 308
+          },
+          {
+            "value": "Agadir",
+            "count": 266
+          },
+          {
+            "value": "Meknès",
+            "count": 236
+          }
+        ]
+      },
+      {
+        "name": "adm4_pcode",
+        "type": "VARCHAR",
+        "oex:null_count": 175,
+        "oex:null_percent": 2.02,
+        "oex:distinct_count": 436,
+        "oex:top_values": [
+          {
+            "value": "MA00400123101011",
+            "count": 550
+          },
+          {
+            "value": "MA00800428101011",
+            "count": 309
+          },
+          {
+            "value": "MA00700141101231",
+            "count": 308
+          },
+          {
+            "value": "MA00900100101011",
+            "count": 266
+          },
+          {
+            "value": "MA00400206101011",
+            "count": 236
+          }
+        ]
+      },
+      {
+        "name": "adm4_name",
+        "type": "VARCHAR",
+        "oex:null_count": 175,
+        "oex:null_percent": 2.02,
+        "oex:distinct_count": 436,
+        "oex:top_values": [
+          {
+            "value": "Agdal",
+            "count": 550
+          },
+          {
+            "value": "Kénitra",
+            "count": 309
+          },
+          {
+            "value": "Oujda",
+            "count": 308
+          },
+          {
+            "value": "Agadir",
+            "count": 266
+          },
+          {
+            "value": "Meknès",
+            "count": 236
+          }
+        ]
+      },
+      {
+        "name": "name_latin",
+        "type": "VARCHAR",
+        "oex:null_count": 425,
+        "oex:null_percent": 4.91,
+        "oex:distinct_count": 6491,
+        "oex:top_values": []
+      }
+    ],
+    "datetime": "2026-10-12T00:00:00Z"
+  },
+  "links": [
+    {
+      "rel": "license",
+      "href": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "title": "Open Database License (ODC-ODbL)"
+    },
+    {
+      "rel": "root",
+      "href": "https://production-raw-data-api.s3.amazonaws.com/ISO3/catalog.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {}
+}

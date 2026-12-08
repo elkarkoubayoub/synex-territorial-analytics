@@ -1,0 +1,11 @@
+﻿id_ligne,name,iso,id,country,admin_level,category,range_type,range,population,school_age_population,school_age_population_share,school_age_population_interval,school_age_population_interval_share,population_share,population_interval,population_interval_share,lon,lat,source
+1,Tangier-Tetouan-Al Hoceima,MA-01,70788906B66040098455254,MAR,ADM1,education,DISTANCE,5000,2598675,841992,61.92,841992,61.92,65.53,2598675,65.53,-5.85977,35.717656,HeiGIT Accessibility Indicators via HDX (OSM)
+2,Tangier-Tetouan-Al Hoceima,MA-01,70788906B66040098455254,MAR,ADM1,education,DISTANCE,10000,2980766,978176,71.94,136184,10.02,75.17,382091,9.64,-5.343679,35.661884,HeiGIT Accessibility Indicators via HDX (OSM)
+3,Tangier-Tetouan-Al Hoceima,MA-01,70788906B66040098455254,MAR,ADM1,education,DISTANCE,15000,3206451,1062218,78.12,84042,6.18,80.86,225685,5.69,-5.974169,35.460928,HeiGIT Accessibility Indicators via HDX (OSM)
+4,Tangier-Tetouan-Al Hoceima,MA-01,70788906B66040098455254,MAR,ADM1,education,DISTANCE,20000,3403967,1137903,83.68,75685,5.57,85.84,197516,4.98,-5.58903,34.785931,HeiGIT Accessibility Indicators via HDX (OSM)
+5,Tangier-Tetouan-Al Hoceima,MA-01,70788906B66040098455254,MAR,ADM1,education,DISTANCE,25000,3530389,1185882,87.21,47979,3.53,89.03,126422,3.19,-4.781007,34.999246,HeiGIT Accessibility Indicators via HDX (OSM)
+6,Tangier-Tetouan-Al Hoceima,MA-01,70788906B66040098455254,MAR,ADM1,education,DISTANCE,30000,3657448,1235724,90.88,49842,3.67,92.23,127059,3.2,-4.270077,35.013905,HeiGIT Accessibility Indicators via HDX (OSM)
+7,Tangier-Tetouan-Al Hoceima,MA-01,70788906B66040098455254,MAR,ADM1,education,DISTANCE,35000,3762521,1278080,93.99,42356,3.11,94.88,105073,2.65,-5.311609,35.217646,HeiGIT Accessibility Indicators via HDX (OSM)
+8,Tangier-Tetouan-Al Hoceima,MA-01,70788906B66040098455254,MAR,ADM1,education,DISTANCE,40000,3829956,1305586,96.02,27506,2.02,96.58,67435,1.7,-5.993522,35.202696,HeiGIT Accessibility Indicators via HDX (OSM)
+9,Tangier-Tetouan-Al Hoceima,MA-01,70788906B66040098455254,MAR,ADM1,education,DISTANCE,45000,3863421,1319262,97.02,13676,1.01,97.43,33465,0.84,-5.948185,35.20568,HeiGIT Accessibility Indicators via HDX (OSM)
+10,Tangier-Tetouan-Al Hoceima,MA-01,70788906B66040098455254,MAR,ADM1,education,DISTANCE,50000,3898044,1332985,98.03,13723,1.01,98.3,34623,0.87,-5.939786,35.205836,HeiGIT Accessibility Indicators via HDX (OSM)

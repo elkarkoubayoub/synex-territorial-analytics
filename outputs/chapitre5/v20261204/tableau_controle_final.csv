@@ -1,0 +1,154 @@
+﻿etape,metrique,valeur,reference,tolerance,statut,decision_appliquee
+1,Codes RGPH,3017.0,3017.0,0.0,OK,OK
+1,Population RGPH,1382463.0,1382463.0,0.0,OK,OK
+1,Ménages RGPH,320093.0,320093.0,0.0,OK,OK
+1,Communes et préfixes,129.0,129.0,0.0,OK,OK
+1,Provinces,8.0,8.0,0.0,OK,OK
+1,Codes à 12 caractères,559.0,559.0,0.0,OK,OK
+1,Codes à 13 caractères,2458.0,2458.0,0.0,OK,OK
+1,Doublons douar–service,0.0,0.0,0.0,OK,OK
+1,Entrées historiques authentifiées,18.0,18.0,0.0,OK,OK
+1,Sorties historiques authentifiées,9.0,9.0,0.0,OK,OK
+1,"Offre admise, vues séparées",878.0,878.0,0.0,OK,OK
+1,Empreinte du graphe identique,1.0,1.0,0.0,OK,OK
+1,Réconciliation codes · onglet 1,3017.0,3017.0,0.0,OK,OK
+1,Réconciliation menages_identiques · onglet 1,3017.0,3017.0,0.0,OK,OK
+1,Réconciliation population_identique · onglet 1,3017.0,3017.0,0.0,OK,OK
+1,Réconciliation codes · onglet 2,3017.0,3017.0,0.0,OK,OK
+1,Réconciliation menages_identiques · onglet 2,3017.0,3017.0,0.0,OK,OK
+1,Réconciliation population_identique · onglet 2,3017.0,3017.0,0.0,OK,OK
+2,Nombre de nœuds,60688.0,60688.0,0.0,OK,OK
+2,Nombre d’arcs,163027.0,163027.0,0.0,OK,OK
+2,Couples orientés,161965.0,161965.0,0.0,OK,OK
+2,Minima individuels reproduits,7817.0,7817.0,0.0,OK,OK
+2,Communes sans polygone,21.0,21.0,0.0,OK,OK
+2,Population sans polygone,172066.0,172066.0,0.0,OK,OK
+2,Écart maximal en minutes,4.998526037525153e-10,0.0,1e-09,OK,OK
+2,primaire · E,784007.0,784007.0,0.0,OK,OK
+2,primaire · Zéros,97.0,97.0,0.0,OK,OK
+2,primaire · Communes estimées,100.0,100.0,0.0,OK,OK
+2,primaire · Communes à 50 % ou plus,64.0,64.0,0.0,OK,OK
+2,primaire · Communes à 100 %,62.0,62.0,0.0,OK,OK
+2,primaire · L à 15 min,285399.0,285399.0,0.0,OK,OK
+2,primaire · L à 30 min,153759.0,153759.0,0.0,OK,OK
+2,primaire · L à 45 min,101404.0,101404.0,0.0,OK,OK
+2,primaire · L à 60 min,69253.0,69253.0,0.0,OK,OK
+2,college · E,784007.0,784007.0,0.0,OK,OK
+2,college · Zéros,70.0,70.0,0.0,OK,OK
+2,college · Communes estimées,100.0,100.0,0.0,OK,OK
+2,college · Communes à 50 % ou plus,64.0,64.0,0.0,OK,OK
+2,college · Communes à 100 %,62.0,62.0,0.0,OK,OK
+2,college · L à 15 min,306666.0,306666.0,0.0,OK,OK
+2,college · L à 30 min,102186.0,102186.0,0.0,OK,OK
+2,college · L à 45 min,42605.0,42605.0,0.0,OK,OK
+2,college · L à 60 min,0.0,0.0,0.0,OK,OK
+2,lycee · E,783814.0,783814.0,0.0,OK,OK
+2,lycee · Zéros,20.0,20.0,0.0,OK,OK
+2,lycee · Communes estimées,100.0,100.0,0.0,OK,OK
+2,lycee · Communes à 50 % ou plus,64.0,64.0,0.0,OK,OK
+2,lycee · Communes à 100 %,62.0,62.0,0.0,OK,OK
+2,lycee · L à 15 min,336933.0,336933.0,0.0,OK,OK
+2,lycee · L à 30 min,147343.0,147343.0,0.0,OK,OK
+2,lycee · L à 45 min,92456.0,92456.0,0.0,OK,OK
+2,lycee · L à 60 min,61195.0,61195.0,0.0,OK,OK
+2,sante · E,783814.0,783814.0,0.0,OK,OK
+2,sante · Zéros,0.0,0.0,0.0,OK,OK
+2,sante · Communes estimées,100.0,100.0,0.0,OK,OK
+2,sante · Communes à 50 % ou plus,64.0,64.0,0.0,OK,OK
+2,sante · Communes à 100 %,62.0,62.0,0.0,OK,OK
+2,sante · L à 15 min,576386.0,576386.0,0.0,OK,OK
+2,sante · L à 30 min,330458.0,330458.0,0.0,OK,OK
+2,sante · L à 45 min,206504.0,206504.0,0.0,OK,OK
+2,sante · L à 60 min,129502.0,129502.0,0.0,OK,OK
+2,clinique_osm · E,783814.0,783814.0,0.0,OK,OK
+2,clinique_osm · Zéros,0.0,0.0,0.0,OK,OK
+2,clinique_osm · Communes estimées,100.0,100.0,0.0,OK,OK
+2,clinique_osm · Communes à 50 % ou plus,64.0,64.0,0.0,OK,OK
+2,clinique_osm · Communes à 100 %,62.0,62.0,0.0,OK,OK
+2,clinique_osm · L à 15 min,746051.0,746051.0,0.0,OK,OK
+2,clinique_osm · L à 30 min,633166.0,633166.0,0.0,OK,OK
+2,clinique_osm · L à 45 min,545815.0,545815.0,0.0,OK,OK
+2,clinique_osm · L à 60 min,458280.0,458280.0,0.0,OK,OK
+3,Codes uniques en demande,3017.0,3017.0,0.0,OK,OK
+3,Population conservée,1382463.0,1382463.0,0.0,OK,OK
+3,IDs de nœud absents du graphe,0.0,0.0,0.0,OK,OK
+3,Rejets de destination à plus de 1 km,89.0,89.0,0.0,OK,OK
+3,Points communaux liés,129.0,129.0,0.0,OK,OK
+3,primaire · provinces avec offre,6.0,6.0,0.0,OK,OK
+3,primaire · replis historiques,4.0,4.0,0.0,OK,OK
+3,college · provinces avec offre,8.0,8.0,0.0,OK,OK
+3,college · replis historiques,4.0,4.0,0.0,OK,OK
+3,lycee · provinces avec offre,7.0,7.0,0.0,OK,OK
+3,lycee · replis historiques,4.0,4.0,0.0,OK,OK
+3,sante · provinces avec offre,7.0,7.0,0.0,OK,OK
+3,sante · replis historiques,4.0,4.0,0.0,OK,OK
+3,clinique_osm · provinces avec offre,3.0,3.0,0.0,OK,OK
+3,clinique_osm · replis historiques,4.0,4.0,0.0,OK,OK
+4,Minima historiques valides remis en contrôle,7817.0,7817.0,0.0,OK,OK
+4,Minima historiques reproduits au même scénario,7817.0,7817.0,0.0,OK,OK
+4,Trajets directs du contrôle fiable reproduits,80.0,80.0,0.0,OK,OK
+4,Lots avec cardinalité divergente,0.0,0.0,0.0,OK,OK
+4,Paires dupliquées,0.0,0.0,0.0,OK,OK
+4,Temps hors seuil ou négatifs,0.0,0.0,0.0,OK,OK
+4,Discordances de joignabilité sur l’échantillon,0.0,0.0,0.0,OK,OK
+4,Écart maximal inverse/direct en minutes,6.821210263296962e-14,0.0,1e-09,OK,OK
+4,Minima stables à 60 min absents de la matrice,0.0,0.0,0.0,OK,OK
+4,Écart maximal matrice et minima stables sur le même scénario,0.0,0.0,1e-09,OK,OK
+4,Minima historiques retrouvés dans OD stable à 60 min,6185.0,7817.0,0.0,ÉCART,ARBITRAGE_DOCUMENTÉ
+5,stable · primaire · 15 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · college · 15 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · lycee · 15 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · sante · 15 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · clinique_osm · 15 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · primaire · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · college · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · lycee · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · sante · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · clinique_osm · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · primaire · 45 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · college · 45 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · lycee · 45 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · sante · 45 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · clinique_osm · 45 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · primaire · 60 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · college · 60 min · conservation relative,1.257597762407257e-16,0.0,1e-09,OK,OK
+5,stable · lycee · 60 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · sante · 60 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,stable · clinique_osm · 60 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,communal · primaire · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,communal · college · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,communal · lycee · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,communal · sante · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,communal · clinique_osm · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,offre_hors_bande_5km · primaire · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,offre_hors_bande_5km · college · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,offre_hors_bande_5km · lycee · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,offre_hors_bande_5km · sante · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,offre_hors_bande_5km · clinique_osm · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,vitesse_plus_20pct · primaire · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,vitesse_plus_20pct · college · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,vitesse_plus_20pct · lycee · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,vitesse_plus_20pct · sante · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,vitesse_plus_20pct · clinique_osm · 30 min · conservation relative,1.1102230246251565e-16,0.0,1e-09,OK,OK
+5,vitesse_moins_20pct · primaire · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,vitesse_moins_20pct · college · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,vitesse_moins_20pct · lycee · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,vitesse_moins_20pct · sante · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+5,vitesse_moins_20pct · clinique_osm · 30 min · conservation relative,0.0,0.0,1e-09,OK,OK
+6,Communes dans le référentiel,129.0,129.0,0.0,OK,OK
+6,Données classées incomplètes,0.0,0.0,0.0,OK,OK
+6,Générations bootstrap,180.0,180.0,0.0,OK,OK
+6,Communes avec statut,129.0,129.0,0.0,OK,OK
+7,Candidats à 500 m,24.0,24.0,0.0,OK,OK
+7,Candidats à 1000 m,62.0,62.0,0.0,OK,OK
+7,Candidats à 2000 m,101.0,101.0,0.0,OK,OK
+7,Écart du recalcul indépendant des gains,0.0,0.0,0.0,OK,OK
+7,Scénarios avec budget dépassé,0.0,0.0,0.0,OK,OK
+7,Scénarios avec cardinalité différente de p,0.0,0.0,0.0,OK,OK
+7,Solutions avec écart d’optimalité non documenté,0.0,0.0,0.0,OK,OK
+7,Coûts de l’équité négatifs,0.0,0.0,0.0,OK,OK
+8,Cellules démographiques CSV et Parquet divergentes,0.0,0.0,0.0,OK,OK
+8,Nombre de lignes communales,2580.0,2580.0,0.0,OK,OK
+8,Communes cartographiables,108.0,108.0,0.0,OK,OK
+8,Vues Streamlit chargées sans exception,5.0,5.0,0.0,OK,OK
+8,Captures réelles des vues Streamlit,5.0,5.0,0.0,OK,OK

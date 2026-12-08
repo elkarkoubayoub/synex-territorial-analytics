@@ -1,0 +1,83 @@
+# ==========================================
+# SYNEX - Territoires Access
+# Git ignore configuration
+# ==========================================
+
+# Environnements Python
+env/
+myenv/
+venv/
+.venv/
+.Python
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution et compilation
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Tests et IDE
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.coverage
+htmlcov/
+
+# Sécurité et informations confidentielles
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials.json
+
+# Archives et sauvegardes
+archive/
+*.zip
+*.rar
+*.7z
+*.bak
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.temp
+
+# Données géographiques volumineuses
+*.osm.pbf
+*.pbf
+
+# Fichiers temporaires système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+/data/raw/MAR_education_access.gpkg
+/data/processed/network/ttah_road_network.graphml
+
+# Caches et historiques
+notebooks/cache/
+.Rhistory

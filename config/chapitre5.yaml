@@ -1,0 +1,27 @@
+services: [primaire, college, lycee, sante, clinique_osm]
+thresholds_min: [15, 30, 45, 60]
+sensitivity_grid_min: [10, 120, 5]
+random_state: 42
+n_init: 20
+site_counts: [1, 2, 3, 5]
+origin_policy: "douar_admis_puis_point_communal_au_plus_proche"
+snap_limit_m: 1000
+od_limit_s: 3600
+od_batch_size: 64
+graph_sha256: bd513954efd823842acb6ddf01046d13efec35c862833615f2b445847173b51e
+inputs:
+  graph: data/processed/network/ttah_road_network.graphml
+  rgph: data/raw/population/population_et_menages_par_douar__de_la_region_tta_selon_le_rgph_2024.xlsx
+  population: data/processed/accessibility/douars_hcp.csv
+  routes: fiable_20261203/trajets_hybrides_fiable.csv
+  destinations: fiable_20261203/destinations_controlees.csv
+  controls: fiable_20261203/controle_dijkstra_direct.csv
+  historical: fiable_20261203/manifest_sha256.csv
+  municipal: v5_20261203/origines_communales.csv
+  province_geo: data/external/provinces_ttah.geojson
+  commune_geo: data/processed/geolocation/communes_osm_ttah.geojson
+  commune_map: data/processed/geolocation/referentiel_communes_hcp_osm.csv
+  pdf: docs/Documentation.1.pdf
+  audit: reports/audit_chapitre5_20261204/rapport_audit_chapitre5.md
+  audit_verdict: reports/audit_chapitre5_20261204/verdict_chapitre5.json
+  audit_plan: reports/audit_chapitre5_20261204/plan_realisation_chapitre5.md

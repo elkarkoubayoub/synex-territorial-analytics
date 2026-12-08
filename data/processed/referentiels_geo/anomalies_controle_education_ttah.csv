@@ -1,0 +1,616 @@
+﻿service,record_type,record_id,anomaly_type,name,province,commune,detail
+education,official,MENPS_EDUCATION_00001,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL SIDI ABID,Al Hoceima,Al Hoceima,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00003,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL OMAR IBN ALKHATTAB,Al Hoceima,Al Hoceima,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00004,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL ANOUAL,Al Hoceima,Al Hoceima,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00005,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL TIGHANIMINE,Al Hoceima,Al Hoceima,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00006,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL IGRE AZGUAR,Al Hoceima,Al Hoceima,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00007,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL  OQBA BNOU NAFIE,Al Hoceima,Bni Bouayach,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00008,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL MOHAMED VI,Al Hoceima,Imzouren,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00009,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL  AL QODS,Al Hoceima,Imzouren,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00010,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL ANNASR,Al Hoceima,Imzouren,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00012,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL MALIKA EL FASSI,Al Hoceima,Targuist,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00013,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL HASSAN II,Al Hoceima,Targuist,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00014,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL AIT YOUSSEF OU ALI,Al Hoceima,Ajdir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00015,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL BNI BOUFRAH,Al Hoceima,Bni Boufrah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00016,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL BNI GMIL,Al Hoceima,Bni Gmil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00017,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL ES-SAYIDA EL HORA,Al Hoceima,Bni Gmil Maksouline,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00018,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL SENADA,Al Hoceima,Senada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00019,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL AIT KAMRA,Al Hoceima,Ait Kamra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00020,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL SIDI BOUAFIF,Al Hoceima,Ait Youssef Ou Ali,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00021,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL ARBIAA TAOURIRT,Al Hoceima,Arbaa Taourirt,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00022,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL BNI ABDELLAH,Al Hoceima,Bni Abdallah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00023,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL BNI HADIFA,Al Hoceima,Bni Hadifa,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00027,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL MOHAMED ETTARHOUCHI,Al Hoceima,Nekkour,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00028,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL ROUADI,Al Hoceima,Rouadi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00030,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL EZZAOUIA,Al Hoceima,Zaouiat Sidi Abdelkader,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00034,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL ZARKT,Al Hoceima,Zarkt,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00035,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL IKKAWEN,Al Hoceima,Abdelghaya Souahel,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00036,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL ISSAGUEN,Al Hoceima,Issaguen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00037,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL TAGHZOUT,Al Hoceima,Taghzout,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00044,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCÉE COLLÈGIALE IBN SINA,Chefchaouen,Bab Berred,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00052,NO_MATCH,LYCEE COLLEGIAL LAGHDIR,Chefchaouen,Laghdir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00053,NO_MATCH,LYCEE COLLEGIAL BNI AHMED CHERQIA,Chefchaouen,Bni Ahmed Cherqia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00056,NO_MATCH,LYCEE COLLEGIAL OUED MALHA,Chefchaouen,Oued Malha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00060,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL OMAR EL JAYDI,Chefchaouen,Steha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00061,NO_MATCH,LYCEE COLLEGIAL TALAMBOTE,Chefchaouen,Talambote,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00064,NO_MATCH,LYCEE COLLEGIAL BNI RZINE,Chefchaouen,Bni Rzine,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00069,NO_MATCH, Lycée Collégial Chrafat,Fahs-Anjra,Jouamaa,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00072,NO_MATCH,LYCEE COLLEGIAL AL KHAOUARIZMI,Fahs-Anjra,Al Bahraoyine,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00087,PROBABLE_NEEDS_VALIDATION,COLLEGE MAA LAAYNINE,Larache,Larache,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00089,NO_MATCH,Lycée collégial Oum Kaltoum El Bakkali,Larache,Larache,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00090,AMBIGUOUS_ADMIN_OR_CATEGORY,Lycée collégial Ibnou Al Haytam,Larache,Bou Jedyane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00091,AMBIGUOUS_ADMIN_OR_CATEGORY,COLLEGE SECONDAIRE KSAR BJIR,Larache,Ksar Bjir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00092,AMBIGUOUS_NEEDS_VALIDATION,Lycée collégial Ibnou annafis,Larache,Laouamra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00099,NO_MATCH,Lycée collégial almourabitine,Larache,Tazroute,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00102,NO_MATCH,Lycée collégial rissana aljanoubia,Larache,Rissana Janoubia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00103,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL ABDESSAMAD EL KENFAOUI,Larache,Sahel,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00105,AMBIGUOUS_ADMIN_OR_CATEGORY,Lycée collégial youssef ibnou tachefine,Larache,Souk Tolba,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00106,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL IMAM MALEK,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00107,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL MOULAY TOUHAMI,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00108,NO_MATCH,Lycée collégial Imam al-Ghazali,Ouezzane,Bni Quolla,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00109,NO_MATCH,LYCEE COLLEGIAL  LWAHDA,Ouezzane,Lamjaara,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00110,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL ABI BAKR ARRAZI,Ouezzane,Lamjaara,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00111,NO_MATCH,LYCEE COLLEGIAL ABDELKHLEK TORRESS,Ouezzane,Masmouda,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00112,NO_MATCH,LYCEE COLLEGIAL AL AMAL,Ouezzane,Mzefroune,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00113,NO_MATCH,LYCEE COLLEGIAL 18 NOVEMBRE,Ouezzane,Ounnana,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00114,NO_MATCH,LYCEE COLLEGIAL 11 JANVIER,Ouezzane,Sidi Bousber,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00115,NO_MATCH,LYCEE COLLEGIAL KHALID IBN ALWALID,Ouezzane,Sidi Redouane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00116,NO_MATCH,LYCEE COLLEGIAL QUADI TAYEB ZEWAQUI,Ouezzane,Sidi Redouane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00117,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL OMAR IBN ABDELAZIZ,Ouezzane,Teroual,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00118,NO_MATCH,LYCEE COLLEGIAL MOULAY BOUCHTA ZGHIRA,Ouezzane,Zghira,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00119,NO_MATCH, LYCEE COLLEGIAL OMAR BEN JELLOUN,Ouezzane,Ain Beida,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00120,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL MOHAMED VI,Ouezzane,Moqrisset,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00121,NO_MATCH,LYCEE COLLEGIAL MOHA OUHAMOU EZZAYANI,Ouezzane,Kalaat Bouqorra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00122,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL HASSAN II,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00123,NO_MATCH,LYCEE COLLEGIAL OMAR IBN AL-KHATTAB,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00124,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL ENNAHDA,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00127,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL DEGHALEYINE,Tanger-Assila,Assilah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00128,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL ASSAADA,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00129,NO_MATCH,LYCEE COLLEGIAL ABDELALI BENCHEKROUN,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00134,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL ASSIA EL WADIE,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00137,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL YAACOUB EL MANSOUR,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00139,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL MOULAY ABDERRAHMAN,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00146,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL ABDELLAH GUENOUN,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00155,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL ASSANIA,Tanger-Assila,Charf-Mghogha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00159,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL MALEK FAHD IBN ABDELAZIZ,Tanger-Assila,Charf-Mghogha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00160,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL MOHAMMED LARBI LAMSARI,Tanger-Assila,Charf-Mghogha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00161,NO_MATCH,LYCEE COLLEGIAL TOUBKAL,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00162,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL MOULAY ISMAEL,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00163,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL IBN KHALDOUN,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00164,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL MOHAMED VI,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00165,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL MOHAMED HASSAN OUAZANI,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00167,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL TARIK IBN ZIAD,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00174,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL IBN ROCHD,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00175,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL IBN BAJA,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00179,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL JABIR BNOU HAYYANE,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00182,AMBIGUOUS_NEEDS_VALIDATION,LYCEE COLLEGIAL HOUMANE LFATOUAKI,Tanger-Assila,Gueznaia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00185,NO_MATCH,LYCEE COLLEGIAL 30 JUILLET,Tanger-Assila,Sebt Azzinate,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00189,PROBABLE_NEEDS_VALIDATION,LYCEE COLLEGIAL DAYMOUSSE,Tanger-Assila,Laaouama,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00190,NO_MATCH,LYCEE COLLEGIAL AL KHALIL,Tanger-Assila,HJAR ENNHAL,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00198,AMBIGUOUS_NEEDS_VALIDATION,COLLEGE AHMED RADI SLAOUI,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00199,AMBIGUOUS_NEEDS_VALIDATION,COLLEGE AL QODS,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00200,AMBIGUOUS_ADMIN_OR_CATEGORY,COLLEGE 20 AOUT,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00210,NO_MATCH,LYCEE COLLEGIAL ELLAOUZIYINE,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00211,NO_MATCH,LYCEE COLLEGIAL MOULAY ISMAIL,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00221,AMBIGUOUS_ADMIN_OR_CATEGORY,COLLEGE ABDERRAHIM BOUABID,Tétouan,Mallalienne,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00222,AMBIGUOUS_ADMIN_OR_CATEGORY,COLLEGE ABOU OUBAIDA BNOU AL JARRAH,Tétouan,Saddina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00223,AMBIGUOUS_ADMIN_OR_CATEGORY,COLLEGE IBN LYASSAMINE,Tétouan,Souk Kdim,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00227,AMBIGUOUS_NEEDS_VALIDATION,COLLEGE IBN MAJA,Tétouan,Bni Said,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00228,AMBIGUOUS_ADMIN_OR_CATEGORY,COLLEGE ASSAYIDA AL HORRA,Tétouan,Dar Bni Karrich,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00232,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL ALMOKHTAR SOUSSI,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00233,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL IBN ZAIDOUN,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00234,NO_MATCH,LYCEE COLLEGIAL AL JAHID,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00235,NO_MATCH,LYCÉE COLLÉGIAL CHEIKH MOHAMED ELMEKKI NACIRI ,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00236,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL ABDELKRIM EL KHATTABI,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00237,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL MOHAMED ZERKTOUNI ,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00238,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL IMAM AL AZAFI,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00239,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL IBN AL HAYTAM,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00240,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL MOULAY RACHID,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00241,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL IBN SINA,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00242,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL IBN ROCHD,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00243,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL TAHA HOUSSINE,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00244,NO_MATCH,LYCEE COLLEGIAL IBN HAZM,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00245,NO_MATCH,LYCEE COLLEGIAL ABDELLAH CHEFCHAOUNI,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00246,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL HOUMMANE EL FETOUAKI  ,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00247,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL AL MASSIRA AL KHADRA,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00248,NO_MATCH,LYCEE COLLEGIAL ALLAL EL FASSI,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00249,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL IBN BATTOUTA,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00250,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE COLLEGIAL ABDELKHALEK TORRES,M'Diq-Fnideq,Allyene,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00261,AMBIGUOUS_NEEDS_VALIDATION,ecole OUM AL BANINE,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00268,AMBIGUOUS_ADMIN_OR_CATEGORY,ecole SIDI SAIDI,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00283,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE IBN HAZM,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00284,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE SIDI AHMED RHOUNI,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00285,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE MOUSSA IBNOU NOUSSAIR,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00286,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE YOUSSEF IBN TACHAFINE,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00287,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE MOUHTAMID IBN ABBAD,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00288,AMBIGUOUS_ADMIN_OR_CATEGORY,ecole 23 MAI,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00289,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE KACEM AMINE,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00290,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE OMAR IBN KHATAB,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00291,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE 11 JANVIER,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00292,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE SIDI AHMED IBN AJJIBA,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00293,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE IBN ANNAFISS,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00294,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE ALLAL BEN ABDELLAH,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00295,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE TARIK IBN ZIAD,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00296,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE OKBA IBN NAAFIH,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00300,PROBABLE_NEEDS_VALIDATION,Ecole EL MANFALOUTI,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00301,NO_MATCH,ECOLE BOUSSEMLAL,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00302,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE KHADIJA OUM AL MOUMININE,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00303,AMBIGUOUS_ADMIN_OR_CATEGORY,ss HAYDRA,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00304,NO_MATCH,SS BNI MZALA,M'Diq-Fnideq,Belyounech,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00315,AMBIGUOUS_ADMIN_OR_CATEGORY,SS LAHLATETE,Fahs-Anjra,Anjra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00318,AMBIGUOUS_ADMIN_OR_CATEGORY,SS LAKDIOUA,Fahs-Anjra,Anjra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00326,AMBIGUOUS_ADMIN_OR_CATEGORY,SS AL HOLIK,Tétouan,Bni Harchen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00329,AMBIGUOUS_ADMIN_OR_CATEGORY,SS IBN BATOUTA,Tétouan,Mallalienne,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00330,AMBIGUOUS_ADMIN_OR_CATEGORY,SS AHMED BEN JELLOUN,Tétouan,Mallalienne,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00331,AMBIGUOUS_ADMIN_OR_CATEGORY,SS OUAD ALIL,Tétouan,Mallalienne,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00332,AMBIGUOUS_ADMIN_OR_CATEGORY,SS AL KOUF,M'Diq-Fnideq,Allyene,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00333,AMBIGUOUS_ADMIN_OR_CATEGORY,SS BOULOUAZEN,M'Diq-Fnideq,Allyene,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00334,AMBIGUOUS_ADMIN_OR_CATEGORY,SS KEDDANA,M'Diq-Fnideq,Allyene,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00335,AMBIGUOUS_NEEDS_VALIDATION,ECOLE IDRISS 2,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00336,AMBIGUOUS_ADMIN_OR_CATEGORY,SS DACHRYENNE,Tétouan,Saddina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00337,NO_MATCH,ECOLE SAMSA,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00352,AMBIGUOUS_ADMIN_OR_CATEGORY,SS EFARTANE,Tétouan,Bni Leit,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00353,AMBIGUOUS_ADMIN_OR_CATEGORY,SS JAMAA LAKBIR,Tétouan,Bni Leit,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00358,AMBIGUOUS_ADMIN_OR_CATEGORY,SS AL GHABA,Tétouan,Al Oued,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00360,AMBIGUOUS_ADMIN_OR_CATEGORY,SS ADAYOUGH,Tétouan,Al Oued,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00362,AMBIGUOUS_ADMIN_OR_CATEGORY,SS AOULAD ALI AL MANSOUR,Tétouan,Oulad Ali Mansour,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00364,AMBIGUOUS_MULTIPLE_OFFICIAL,SS BNI OUSSIM 1,Tétouan,Sahtryine,Le même objet OSM est candidat exact pour plusieurs lignes officielles; aucune ligne n’est localisée automatiquement.
+education,official,MENPS_EDUCATION_00366,AMBIGUOUS_ADMIN_OR_CATEGORY,ss BGHAGHZA,Tétouan,Bghaghza,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00367,AMBIGUOUS_ADMIN_OR_CATEGORY,SS FAJ RIH,Tétouan,Bghaghza,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00368,AMBIGUOUS_ADMIN_OR_CATEGORY,ss TAZROUTE,Tétouan,Bghaghza,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00369,AMBIGUOUS_ADMIN_OR_CATEGORY,ss LHRARZA,Tétouan,Bghaghza,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00371,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE AHRIK,Tétouan,Zaitoune,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00372,AMBIGUOUS_ADMIN_OR_CATEGORY,SS KITANE,Tétouan,Zaitoune,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00373,AMBIGUOUS_ADMIN_OR_CATEGORY,SS DAR AL GHAZI,Tétouan,Zaitoune,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00374,AMBIGUOUS_ADMIN_OR_CATEGORY,SS KNIKRA,Tétouan,Azla,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00375,NO_MATCH,ECOLE DAR ALALOU,Tétouan,Azla,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00376,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE ABDALLAH IBRAHIM          ,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00378,NO_MATCH,S S AMTEL,Tétouan,Zinat,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00383,AMBIGUOUS_ADMIN_OR_CATEGORY,SS HASSAN IBN TABIT,Tétouan,Bni Said,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00385,AMBIGUOUS_ADMIN_OR_CATEGORY,SS CHROUDA,Tétouan,Bni Said,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00386,AMBIGUOUS_ADMIN_OR_CATEGORY,SS TAMRABETE,Tétouan,Zaouiat Sidi Kacem,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00387,AMBIGUOUS_ADMIN_OR_CATEGORY,SS LECHIAKH,Tétouan,Zaouiat Sidi Kacem,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00390,AMBIGUOUS_ADMIN_OR_CATEGORY,ss IBARAKEN,Tétouan,Zaouiat Sidi Kacem,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00403,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE SIDI BELABBASS,Larache,Ksar El Kebir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00419,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE MOULAY ABESSLAM,Larache,Larache,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00429,AMBIGUOUS_NEEDS_VALIDATION,ECOLE TABARI,Larache,Ksar El Kebir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00439,NO_MATCH,ECOLE AIN CHOUK,Larache,Larache,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00442,PROBABLE_NEEDS_VALIDATION,ECOLE LAGHWAZI,Larache,Laouamra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00445,NO_MATCH,ECOLE RHAMNA,Larache,Laouamra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00453,AMBIGUOUS_NEEDS_VALIDATION,SS Ain Ziaten centre,Larache,Souk L'Qolla,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00454,AMBIGUOUS_NEEDS_VALIDATION,TAZROUT EL KOLLA CENTRE,Larache,Souk L'Qolla,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00457,AMBIGUOUS_NEEDS_VALIDATION,OUNSSAR BNI ABDALLAH CENTRE,Larache,Souk L'Qolla,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00465,NO_MATCH,SS RYAYNA CENTRE,Larache,Oulad Ouchih,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00468,AMBIGUOUS_ADMIN_OR_CATEGORY, ECOLE EL MASSIRA EL KHADRA  GCHACHRA,Larache,Ksar Bjir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00469,AMBIGUOUS_ADMIN_OR_CATEGORY, SS ELKHYAITA ,Larache,Ksar Bjir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00470,AMBIGUOUS_ADMIN_OR_CATEGORY,AIN MOASKAR CENTRE,Larache,Ksar Bjir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00471,AMBIGUOUS_ADMIN_OR_CATEGORY,EL  SRIMA CENTRE,Larache,Ksar Bjir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00472,AMBIGUOUS_ADMIN_OR_CATEGORY,EL BNANDA  CENTRE ,Larache,Ksar Bjir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00474,NO_MATCH,ECOLE ELMOUARAA SEKOUMA,Larache,Souaken,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00475,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE OULED JMIL,Larache,Souaken,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00486,NO_MATCH,SS EL HARECH CENTRE,Larache,Bni Arouss,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00489,AMBIGUOUS_NEEDS_VALIDATION,SS Essakhra centre,Larache,Bni Garfett,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00498,AMBIGUOUS_ADMIN_OR_CATEGORY,CHEFRAOUCHE  CENTRE,Larache,Zaaroura,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00511,PROBABLE_NEEDS_VALIDATION,ECOLE ELKHANNA,Larache,Rissana Janoubia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00520,AMBIGUOUS_NEEDS_VALIDATION,ECOLE ESSAIDA EL HORRA,Chefchaouen,Chefchaouen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00523,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE YOUSSEF BEN TACHFINE,Chefchaouen,Bab Berred,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00524,AMBIGUOUS_ADMIN_OR_CATEGORY,Ecole ANWAL,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00525,AMBIGUOUS_ADMIN_OR_CATEGORY,SS 11 JANVIER BOUROH,Chefchaouen,Bab Berred,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00526,AMBIGUOUS_ADMIN_OR_CATEGORY,SS OKBA BEN NAFIA ECOLE LAMDINA,Chefchaouen,Bab Berred,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00527,AMBIGUOUS_ADMIN_OR_CATEGORY,SS 20 AOUT  LAANASSER,Chefchaouen,Bab Berred,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00528,AMBIGUOUS_ADMIN_OR_CATEGORY,SS IZELJAME,Chefchaouen,Bab Berred,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00529,AMBIGUOUS_ADMIN_OR_CATEGORY,SS NAHDA BNI CHIA,Chefchaouen,Bab Berred,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00530,AMBIGUOUS_ADMIN_OR_CATEGORY,SS IFERTANE,Chefchaouen,Bab Berred,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00531,AMBIGUOUS_ADMIN_OR_CATEGORY,SS AHMED ERRACHIDI MACHAT,Chefchaouen,Bab Berred,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00534,AMBIGUOUS_ADMIN_OR_CATEGORY,SS MASSOUD EL MEZIANI BOUKAMEL,Chefchaouen,Iounane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00535,AMBIGUOUS_ADMIN_OR_CATEGORY,SS BNI IMRANE ICHOUKANE,Chefchaouen,Iounane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00538,AMBIGUOUS_ADMIN_OR_CATEGORY,SS CHARIF IDRISSI BOUSSIAF,Chefchaouen,Iounane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00539,AMBIGUOUS_ADMIN_OR_CATEGORY,SS EL MOUJAHIDINE TAMOROT,Chefchaouen,Tamorot,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00540,AMBIGUOUS_ADMIN_OR_CATEGORY,SS ABDELLAH IBRAHIM AMEZRA,Chefchaouen,Tamorot,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00542,AMBIGUOUS_ADMIN_OR_CATEGORY,SS OUED AMEZGANE ZAZOU,Chefchaouen,Bab Berred,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00543,AMBIGUOUS_ADMIN_OR_CATEGORY,SS TALARIHAN,Chefchaouen,Tamorot,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00545,AMBIGUOUS_ADMIN_OR_CATEGORY,SS SIDI BOUHAJA LEMOUASSIF,Chefchaouen,Tamorot,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00547,NO_MATCH,SS  ABI HIAN_LEMAASRA,Chefchaouen,Bni Ahmed Cherqia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00561,AMBIGUOUS_ADMIN_OR_CATEGORY,SS ABOU INANE EL MARINI ATAZA,Chefchaouen,Amtar,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00563,NO_MATCH,SS BNI BOUHRAIT,Chefchaouen,Amtar,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00565,PROBABLE_NEEDS_VALIDATION,ECOLE MY ALI CHARIF LMDIAK,Chefchaouen,Bni Rzine,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00571,AMBIGUOUS_ADMIN_OR_CATEGORY,SS OUED EDDAHAB AZAGHAR,Chefchaouen,Bni Rzine,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00580,AMBIGUOUS_ADMIN_OR_CATEGORY,SS DRISS ELMOHAMMADI AGUERCIF,Chefchaouen,Ouaouzgane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00583,AMBIGUOUS_ADMIN_OR_CATEGORY,SS AGHBAL,Chefchaouen,Ouaouzgane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00584,AMBIGUOUS_ADMIN_OR_CATEGORY,SS NOUIDRAT,Chefchaouen,Ouaouzgane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00596,AMBIGUOUS_ADMIN_OR_CATEGORY,SS ESSALAM ALBARKOUK,Chefchaouen,Bni Salah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00599,AMBIGUOUS_ADMIN_OR_CATEGORY,SS MOUSSA BEN NOUSSAIR BANI DARKOUL,Chefchaouen,Bni Darkoul,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00607,AMBIGUOUS_ADMIN_OR_CATEGORY,SS SIDI GHANEM,Chefchaouen,Fifi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00608,AMBIGUOUS_ADMIN_OR_CATEGORY,SS SIDI AHMED CHERIF BNI YARZINE,Chefchaouen,Fifi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00615,AMBIGUOUS_ADMIN_OR_CATEGORY,SS AZAGHR BNI TLID AZEGHAR,Chefchaouen,Tanaqoub,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00616,AMBIGUOUS_ADMIN_OR_CATEGORY,SS IBN KHALDOUN SOUK ALHAD,Chefchaouen,Laghdir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00620,AMBIGUOUS_ADMIN_OR_CATEGORY,SS MATAA,Chefchaouen,Bni Selmane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00634,AMBIGUOUS_ADMIN_OR_CATEGORY,SS TAGHZOUT ENNOUAR,Chefchaouen,Bni Mansour,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00635,AMBIGUOUS_ADMIN_OR_CATEGORY,SS ALI BEN MAIMOUN BOU AHMED,Chefchaouen,Bni Bouzra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00639,AMBIGUOUS_ADMIN_OR_CATEGORY,SS AARKOUB,Chefchaouen,Bni Bouzra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00640,AMBIGUOUS_ADMIN_OR_CATEGORY,E AHMED EL BOUZIDI STEHA,Chefchaouen,Steha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00642,AMBIGUOUS_ADMIN_OR_CATEGORY,SS BNI HLIL,Chefchaouen,Steha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00646,NO_MATCH,SS BNI GHEFFAR,Chefchaouen,Tizgane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00650,AMBIGUOUS_ADMIN_OR_CATEGORY,SS IBN ARDOUN TALAMBOTE,Chefchaouen,Talambote,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00652,NO_MATCH,SS Al Akkad,Ouezzane,Brikcha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00653,NO_MATCH,SS Pasteur,Ouezzane,Brikcha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00654,NO_MATCH,SS Abou Tayeb  al-Mutanabbi,Ouezzane,Brikcha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00655,NO_MATCH,SS LOUKOUS,Ouezzane,Brikcha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00656,NO_MATCH,SS MOHAMED IBN BATOUTA,Ouezzane,Asjen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00657,NO_MATCH,SS AMEZZOU,Ouezzane,Asjen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00658,NO_MATCH,SS TALA,Ouezzane,Asjen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00659,NO_MATCH, Ecole Abdelhadi Boutaleb,Ouezzane,Asjen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00660,NO_MATCH,SS Zaynab Nefzaouia,Ouezzane,Asjen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00661,NO_MATCH,SS Fatima al-Fihriya,Ouezzane,Moqrisset,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00662,NO_MATCH,SS Touria Sekkat,Ouezzane,Moqrisset,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00663,NO_MATCH,SS Abderrahim Bouabid,Ouezzane,Moqrisset,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00664,NO_MATCH,SS IBN AL HASSANE AL OUZANI,Ouezzane,Moqrisset,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00665,NO_MATCH,SS Ahmed Chawki,Ouezzane,Ain Beida,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00666,NO_MATCH,SS El Mariniyine,Ouezzane,Ain Beida,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00667,NO_MATCH,SS  BANI YITENA,Ouezzane,Ain Beida,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00668,NO_MATCH,SS FAKIH ALQORI,Ouezzane,Kalaat Bouqorra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00669,NO_MATCH,SS CHORAFA,Ouezzane,Kalaat Bouqorra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00670,NO_MATCH,SS Abdelkrim el-Khattabi,Ouezzane,Kalaat Bouqorra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00671,NO_MATCH,SS Ma El Aïnin,Ouezzane,Kalaat Bouqorra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00672,NO_MATCH,SS Qadi Iyad,Ouezzane,Kalaat Bouqorra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00673,NO_MATCH,SS MOHAMED IBN ABDALLAHE,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00674,NO_MATCH,SS ABDELLAH ALHABTI,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00675,NO_MATCH,SS GRAINOU,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00676,NO_MATCH,SS TEMLA,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00677,NO_MATCH,SS ABDALLAH ELCHEFECHAOUENI,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00678,NO_MATCH,SS MOULAY ISSMAIL,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00679,NO_MATCH,SS ALOUAHDA,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00680,NO_MATCH,SS Mohammed Larbi Messari,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00681,NO_MATCH,SS LALA MEREYEME,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00682,NO_MATCH,SS SIDI MOHAMED AL AREBI,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00707,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE DAR ESSALOUM,Al Hoceima,Ajdir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00708,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE LAAZIB CENTRE,Al Hoceima,Imzouren,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00709,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TORRES,Al Hoceima,Bni Boufrah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00710,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE AIT TAYEB,Al Hoceima,Bni Boufrah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00711,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE AGNI,Al Hoceima,Bni Boufrah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00712,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE ICHTOUANEN,Al Hoceima,Senada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00713,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE BNI CHBOUN,Al Hoceima,Bni Gmil Maksouline,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00714,NO_MATCH,SECTEUR SCOLAIRE GALLATE,Al Hoceima,Bni Gmil Maksouline,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00715,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE BENI GMIL,Al Hoceima,Bni Gmil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00717,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE IMACHHOUDEN,Al Hoceima,Bni Gmil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00718,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE CHAKRANE,Al Hoceima,Chakrane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00719,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TAFSASTE,Al Hoceima,Chakrane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00720,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE ASMARTASS HAUT,Al Hoceima,Chakrane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00721,AMBIGUOUS_NEEDS_VALIDATION,SECTEUR SCOLAIRE ARBIAE TAOURIRT,Al Hoceima,Arbaa Taourirt,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00722,NO_MATCH,SECTEUR SCOLAIRE BAYENTI ,Al Hoceima,Arbaa Taourirt,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00723,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE OUAADIA ,Al Hoceima,Arbaa Taourirt,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00724,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE CENTRE ISSOUFIYINE,Al Hoceima,Tifarouine,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00725,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE CENTRE AIT TAA,Al Hoceima,Tifarouine,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00726,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE CENTRE IRYANEN,Al Hoceima,Tifarouine,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00727,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE AMNOUD,Al Hoceima,Nekkour,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00728,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE BNI BOUKHLAF,Al Hoceima,Nekkour,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00729,AMBIGUOUS_NEEDS_VALIDATION,SECTEUR SCOLAIRE TAZOURAKHT,Al Hoceima,Nekkour,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00730,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TAZOURAKHT HAUT,Al Hoceima,Nekkour,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00731,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE BNI ABDELLAH,Al Hoceima,Bni Abdallah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00732,PROBABLE_NEEDS_VALIDATION,SECTEUR  SCOLAIRE BOUJNANE,Al Hoceima,Bni Abdallah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00733,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE AL ABOUAB,Al Hoceima,Bni Abdallah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00734,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE BOUSSALAH,Al Hoceima,Bni Abdallah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00735,AMBIGUOUS_NEEDS_VALIDATION,SECTEUR SCOLAIRE CENTRE ZAOUYA,Al Hoceima,Zaouiat Sidi Abdelkader,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00736,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE AGHZAR AISSA,Al Hoceima,Zaouiat Sidi Abdelkader,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00737,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE CENTRE TAMCHAT,Al Hoceima,Zaouiat Sidi Abdelkader,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00738,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE BNI HADIFA,Al Hoceima,Bni Hadifa,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00739,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TAMARKALTE,Al Hoceima,Bni Hadifa,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00740,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE IHAROUNEN 1,Al Hoceima,Bni Hadifa,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00741,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE AIT HICHAM,Al Hoceima,Ait Youssef Ou Ali,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00742,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE AJDIR MIXTE,Al Hoceima,Ajdir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00743,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE SOUANI,Al Hoceima,Ait Youssef Ou Ali,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00744,AMBIGUOUS_NEEDS_VALIDATION,SECTEUR SCOLAIRE SIDI BOUAFIF,Al Hoceima,Ait Youssef Ou Ali,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00745,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TAMASSINT I CENTRE,Al Hoceima,Imrabten,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00746,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TAMASSINT II ,Al Hoceima,Imrabten,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00747,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE AIT ALKADI ,Al Hoceima,Imrabten,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00748,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE IMRABTEN,Al Hoceima,Louta,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00749,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE IAKIYNE,Al Hoceima,Louta,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00750,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE IZAMMOUREN ,Al Hoceima,Izemmouren,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00751,PROBABLE_NEEDS_VALIDATION,SCTEUR SCOLAIRE CENTRE BOUGHAMBOU,Al Hoceima,Rouadi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00752,AMBIGUOUS_NEEDS_VALIDATION,SECTEUR SCOLAIRE CENTRE ROUADI 2,Al Hoceima,Rouadi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00753,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE CENTRE ASKRAM,Al Hoceima,Rouadi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00754,AMBIGUOUS_NEEDS_VALIDATION,SECTEUR SCOLAIRE AIT KAMRA CENTRE,Al Hoceima,Ait Kamra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00755,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE AL AAHD ALJADID,Al Hoceima,Ait Kamra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00756,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TAZAGHINE,Al Hoceima,Ait Kamra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00757,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE OULED AHMED,Al Hoceima,Sidi Bouzineb,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00758,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TAZROUT,Al Hoceima,Sidi Bouzineb,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00759,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE BNI AMMART,Al Hoceima,Bni Ammart,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00760,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE  AGHIL AHMED,Al Hoceima,Bni Ammart,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00761,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE ISKIMEN,Al Hoceima,Bni Ammart,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00762,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE ASSAMAR,Al Hoceima,Bni Ammart,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00763,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE DALIA,Al Hoceima,Bni Ammart,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00764,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE SOUAHEL,Al Hoceima,Abdelghaya Souahel,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00765,NO_MATCH,SECTEUR SCOLAIRE BNI AHMED,Al Hoceima,Abdelghaya Souahel,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00766,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TALGHOUNT,Al Hoceima,Abdelghaya Souahel,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00767,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE BNI HASSAN,Al Hoceima,Abdelghaya Souahel,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00768,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE AL MANSAF,Al Hoceima,Abdelghaya Souahel,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00769,AMBIGUOUS_NEEDS_VALIDATION,SECTEUR SCOLAIRE TIZITCHINE,Al Hoceima,Moulay Ahmed Cherif,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00770,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE WARG,Al Hoceima,Moulay Ahmed Cherif,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00772,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE ISSAGUEN ,Al Hoceima,Issaguen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00773,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TALAROUAK ,Al Hoceima,Issaguen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00774,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE AZILA ,Al Hoceima,Issaguen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00775,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TAMSAOUT,Al Hoceima,Tamsaout,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00776,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE ASSOUL,Al Hoceima,Tamsaout,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00777,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE CENTRE BERNASS,Al Hoceima,Tamsaout,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00778,NO_MATCH,SECTEUR SCOLAIRE  KETAMA,Al Hoceima,Ketama,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00779,NO_MATCH,SECTEUR SCOLAIRE MOUYA,Al Hoceima,Ketama,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00780,NO_MATCH,SECTEUR SCOLAIRE ATOUT,Al Hoceima,Ketama,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00781,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TABARANT,Al Hoceima,Bni Bouchibet,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00782,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE BNI AYACH,Al Hoceima,Bni Bouchibet,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00783,NO_MATCH,SECTEUR SCOLAIRE IMOUGZEN,Al Hoceima,Bni Ahmed Imoukzan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00784,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE MAZOUZ,Al Hoceima,Bni Ahmed Imoukzan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00785,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TAGHZOUT,Al Hoceima,Taghzout,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00786,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE BNI YAKHLEF,Al Hoceima,Taghzout,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00787,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE AIN BENAABOU,Al Hoceima,Sidi Boutmim,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00788,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE LHAJ ALI,Al Hoceima,Sidi Boutmim,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00789,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TCHAYEF,Al Hoceima,Sidi Boutmim,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00790,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE OUARSAN,Al Hoceima,Zarkt,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00791,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE MOULAY MEFTAH,Al Hoceima,Zarkt,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00792,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TIZI KHATTAB,Al Hoceima,Bni Bounsar,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00793,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE BNI BOUNSAR,Al Hoceima,Bni Bounsar,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00794,NO_MATCH,ECOLE ABI HYANETAOUHIDI,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00795,NO_MATCH,ECOLE ABI MOUSSA AL ACHAARI,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00796,PROBABLE_NEEDS_VALIDATION,ECOLE IBN HANIE,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00797,NO_MATCH,ECOLE AL MOSSALLA,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00798,NO_MATCH,ECOLE AL IMAM ALI BNOU ABI TALIB,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00799,NO_MATCH,ECOLE MOULAY AL MAHDI AL WAZZANI,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00800,PROBABLE_NEEDS_VALIDATION,ECOLE AL FAKIH RHOUNI,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00801,PROBABLE_NEEDS_VALIDATION,ECOLE AL HASSANIA ,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00802,NO_MATCH,ECOLE MOHAMED BEN AL HASAN AL OUAZZANI,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00803,NO_MATCH,ECOLE SALAH EDINE ELAYOUBI,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00804,NO_MATCH,ECOLE AL MASSIRA 1,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00805,NO_MATCH,SS Touria Chaouui,Ouezzane,Mzefroune,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00806,NO_MATCH,SS 6 NOVEMBRE,Ouezzane,Mzefroune,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00807,NO_MATCH,ss sidi ali,Ouezzane,Masmouda,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00808,NO_MATCH,SS BNI MALEK,Ouezzane,Masmouda,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00809,NO_MATCH,SS HOMMANE AL FATOUAKI1,Ouezzane,Masmouda,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00810,NO_MATCH,SS Mohamed Abed Al-Jabri,Ouezzane,Masmouda,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00811,AMBIGUOUS_ADMIN_OR_CATEGORY,SS AL MANFALOUTI,Ouezzane,Masmouda,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00812,NO_MATCH,SS ABDELLAH BEN MASAOUD,Ouezzane,Bni Quolla,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00813,NO_MATCH,SS ABDELKRIM AL KHATTABI,Ouezzane,Bni Quolla,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00814,AMBIGUOUS_ADMIN_OR_CATEGORY,SS DRISS II,Ouezzane,Bni Quolla,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00815,NO_MATCH,SS OUED ADDAHAB,Ouezzane,Bni Quolla,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00816,NO_MATCH,SS TABARI,Ouezzane,Bni Quolla,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00817,NO_MATCH,SS ALLAL BEN ABDELLAH,Ouezzane,Sidi Redouane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00818,NO_MATCH,SS IBN TOUFAIL,Ouezzane,Sidi Redouane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00819,NO_MATCH,SS ABOU ALKASSEM ALZAHRAOUI,Ouezzane,Sidi Redouane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00820,NO_MATCH,SS AZZAITOUNE,Ouezzane,Sidi Redouane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00821,NO_MATCH,S S MOHAMED ABDOU,Ouezzane,Ounnana,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00822,NO_MATCH,SS Abdelmalek Essaâdi ,Ouezzane,Ounnana,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00823,NO_MATCH,SS MAEROUF ALROUSAFI,Ouezzane,Ounnana,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00824,NO_MATCH,SS  Ibn Baja,Ouezzane,Ounnana,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00825,NO_MATCH,SS JAAFAR BNOU ATIA,Ouezzane,Lamjaara,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00826,NO_MATCH,SS SED LOUAHDA,Ouezzane,Lamjaara,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00827,NO_MATCH,SS Abou el Kacem Chebbi,Ouezzane,Lamjaara,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00828,NO_MATCH,SS MOSSAB IBN OMAIR,Ouezzane,Lamjaara,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00829,NO_MATCH,SS IBN MANDOUR,Ouezzane,Teroual,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00830,NO_MATCH,SS OKBA IBNOU NAFII ,Ouezzane,Zghira,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00831,NO_MATCH,SS Mohamed Choukri,Ouezzane,Zghira,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00832,NO_MATCH,SS ABD RAHMAN ALDAKHIL,Ouezzane,Zghira,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00833,NO_MATCH,SS SIDI ALLAL ZGHARI,Ouezzane,Teroual,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00834,NO_MATCH,SS IBN ZAYDOUNE,Ouezzane,Sidi Ahmed Cherif,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00835,NO_MATCH,SS TAHA HOUSEINE,Ouezzane,Sidi Ahmed Cherif,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00836,NO_MATCH,SS SIDI BOUZITOUNE,Ouezzane,Sidi Ahmed Cherif,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00837,NO_MATCH,SS Al-Khwarizmi,Ouezzane,Sidi Bousber,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00838,NO_MATCH,SS Tariq ibn Ziyad,Ouezzane,Sidi Bousber,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00839,NO_MATCH,SS SIDI SOUFI,Ouezzane,Sidi Bousber,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00843,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE FATIMA FIHRIA,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00853,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE AHMED CHAOUKI,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00857,NO_MATCH,ECOLE PRIMAIRE ABDELMALEK SAADI,Tanger-Assila,Gueznaia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00858,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE OUM AYMAN,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00859,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE MOHAMED HASSAN EL OUAZANI,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00861,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE RABIA EL ADAOUIA,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00862,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE YOUSSEF IBN TACHFINE,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00867,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE EL BOUGHAZ,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00872,PROBABLE_NEEDS_VALIDATION,ECOLE PRIMAIRE IMAM EL GHAZALI,Tanger-Assila,Charf-Mghogha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00877,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE MEHDI IBN TOUMERT,Tanger-Assila,Charf-Mghogha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00883,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE ABI HAYYAN ATTAWHIDI,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00884,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE DAKHLA,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00885,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE ANNASR,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00886,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE MALIK IBN ANASS,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00887,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE 6 NOVEMBRE,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00892,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE ABOU BAKR LAMTOUNI,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00893,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE IMAM EL BOUKHARI,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00897,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE 18 NOVEMBRE,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00898,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE MOKHTAR SOUSSI,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00900,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE SIDI BOUARAKIA,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00905,PROBABLE_NEEDS_VALIDATION,ECOLE PRIMAIRE IMAM MALEK,Tanger-Assila,Assilah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00907,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE DEGHALEYINE,Tanger-Assila,Assilah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00911,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE HALIMA SAADIA,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00914,PROBABLE_NEEDS_VALIDATION,ECOLE PRIMAIRE ABDELHAMID HSSAIN,Tanger-Assila,Gueznaia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00915,NO_MATCH,ECOLE PRIMAIRE ABDELLAH LAAROUI,Tanger-Assila,Gueznaia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00916,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE HAJRIYINE,Tanger-Assila,Gueznaia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00917,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE CHERAGA OULIA,Tanger-Assila,HJAR ENNHAL,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00920,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE IBN TAYMIYYA,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00921,AMBIGUOUS_ADMIN_OR_CATEGORY,SECTEUR SCOLAIRE DAIDAT,Tanger-Assila,HJAR ENNHAL,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00926,NO_MATCH,SECTEUR SCOLAIRE KHALID IBN ALWALID,Tanger-Assila,Al Manzla,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00936,NO_MATCH,ECOLE PRIMAIRE OULED MOUSSA,Tanger-Assila,Sidi Lyamani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00937,AMBIGUOUS_ADMIN_OR_CATEGORY,SECTEUR SCOLAIRE GOUARET,Tanger-Assila,Laaouama,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00939,NO_MATCH,SECTEUR SCOLAIRE AIN DALIA SGHIRA,Tanger-Assila,Laaouama,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00941,NO_MATCH,ECOLE PRIMAIRE FATIMA MERNISSI,Tanger-Assila,Laaouama,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00947,NO_MATCH,ECOLE PRIMAIRE CHJIRATE,Tanger-Assila,Charf-Mghogha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00948,AMBIGUOUS_ADMIN_OR_CATEGORY,SS KSAR SGHIR,Fahs-Anjra,Ksar Sghir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00950,AMBIGUOUS_ADMIN_OR_CATEGORY,SS LCHEHBA,Fahs-Anjra,Ksar Sghir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00951,AMBIGUOUS_ADMIN_OR_CATEGORY,SS AMLIECH,Fahs-Anjra,Ksar Sghir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00958,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE EL BOSSAIRI,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00965,NO_MATCH,SECTEUR SCOLAIRE LAHSEN,Al Hoceima,Sidi Boutmim,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00966,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE OUED MAHKEM,Al Hoceima,Bni Bchir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00967,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TATAYACHT,Al Hoceima,Bni Bchir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00968,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE AZGHAR,Al Hoceima,Ketama,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00969,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE BEL HAK,Al Hoceima,Bni Gmil Maksouline,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00970,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE IZARIAHEN,Al Hoceima,Senada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00972,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE IHAROUNEN 2,Al Hoceima,Bni Boufrah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00973,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE LAAZIB CHEKKARA,Al Hoceima,Abdelghaya Souahel,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00974,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE AL KHAOUARIZMI,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00975,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE OUYOUNE SAKIA AL HAMRA,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00984,NO_MATCH,SS LAGHDIRA RIAH,Larache,Laouamra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00986,AMBIGUOUS_ADMIN_OR_CATEGORY,SS AIN LIN,M'Diq-Fnideq,Allyene,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00988,PROBABLE_NEEDS_VALIDATION,SECTEUR SCOLAIRE TAMIANAST,Al Hoceima,Bni Ahmed Imoukzan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_00993,AMBIGUOUS_MULTIPLE_OFFICIAL,SS BNI OUASSIM,Tétouan,Sahtryine,Le même objet OSM est candidat exact pour plusieurs lignes officielles; aucune ligne n’est localisée automatiquement.
+education,official,MENPS_EDUCATION_00997,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE BADRE,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01000,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE OHOUD,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01004,AMBIGUOUS_ADMIN_OR_CATEGORY,LA NOUVELLE ECOLE PRIMAIRE,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01009,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE IBN BAJA,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01010,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE HASSAN DAKHIL,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01014,NO_MATCH,S/S Abdellah Guennoun,Ouezzane,Asjen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01017,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE EL MAJD,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01020,AMBIGUOUS_ADMIN_OR_CATEGORY,OMAR BNOU ABDELLAZIZ,Al Hoceima,Targuist,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01025,AMBIGUOUS_ADMIN_OR_CATEGORY,sS RMILATE,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01026,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE ANOUAL ,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01034,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE THOURIA SEKKAT,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01036,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE AL FKIH ASSARRAJE,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01038,NO_MATCH,Ecole Dar Dmana,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01041,NO_MATCH,ECOLE EL MESKA ,Ouezzane,Moqrisset,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01045,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE AL AHD AL JADID,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01048,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE HASSAN 2,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01049,PROBABLE_NEEDS_VALIDATION,ECOLE PRIMAIRE CHRAKA SOUFLA,Tanger-Assila,HJAR ENNHAL,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01050,AMBIGUOUS_NEEDS_VALIDATION,ECOLE ETTABARI  2,Larache,Ksar El Kebir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01052,AMBIGUOUS_ADMIN_OR_CATEGORY,SS SANIAT TORRES,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01055,NO_MATCH,SS BOUDRAA,Tétouan,Azla,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01060,PROBABLE_NEEDS_VALIDATION,ECOLE PRIMAIRE AL IMAM ACHATIBI,Tanger-Assila,Charf-Mghogha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01061,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE 18 NOVEMBRE,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01065,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE IBN TAWIT,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01066,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE ABI BAKR SADIK,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01068,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE AL IRFANE,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01072,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE ACHARIF AL IDRISSI,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01075,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE AIN CHOUFOU,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01076,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE OUM KALTOUM ,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01079,PROBABLE_NEEDS_VALIDATION,Ecole Primaire ELYASSAMINE,Fahs-Anjra,Jouamaa,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01082,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE EL BARAKA,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01085,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE EL MOTANABI,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01086,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE ARRABIE,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01087,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE ANNAMAE,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01088,NO_MATCH,ECOLE PRIMAIRE ISLI,Tanger-Assila,Gueznaia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01089,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE AL KINDI,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01090,NO_MATCH,ECOLE PRIMAIRE AAZIB ABAKKIOU,Tanger-Assila,Charf-Mghogha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01091,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE RIYAD JAMIAA,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01092,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE IMAM CHADILI,Tanger-Assila,Charf-Mghogha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01093,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE MALIKA ELFASSI,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01094,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE NAKHIL,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01095,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE AL MANAR,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01096,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE TAHA HOUSSEIN,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01097,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE SIDI KACEM,Tanger-Assila,Gueznaia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01098,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE ESSMARA,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01099,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE ABI DAR AL GHIFARI,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01100,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE TAKADDOUM,Tanger-Assila,Charf-Mghogha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01101,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE MAARIFA,Tanger-Assila,Charf-Mghogha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01102,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE DHAR OUBARANE,Al Hoceima,Bni Bouayach,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01103,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE MADAR AL BAHRAYN,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01104,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE ABOU CHOUAIB DOUKKALI,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01105,AMBIGUOUS_NEEDS_VALIDATION,ECOLE EGURE AZOUGAR,Al Hoceima,Al Hoceima,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01106,AMBIGUOUS_NEEDS_VALIDATION,ECOLE AL MANAR,Larache,Larache,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01107,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE ZAYNAB NEFZAOUIA,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01108,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE LALLA AICHA,Tétouan,Zaitoune,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01109,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE ERRAHMA,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01110,NO_MATCH,ECOLE PRIMARE ALMANSOUR ADDAHBI,Tanger-Assila,Gueznaia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01111,AMBIGUOUS_NEEDS_VALIDATION,ECOLE AZIZA ALAZRAK,Larache,Ksar El Kebir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01112,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE AMTAR,Chefchaouen,Amtar,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01113,AMBIGUOUS_NEEDS_VALIDATION,ECOLE SIDI ABID,Al Hoceima,Al Hoceima,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01114,AMBIGUOUS_NEEDS_VALIDATION,ECOLE ABDELAZIZ MEZIANE BELFKIH,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01115,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE MOHAMMED SABILA,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01116,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE DEGHALEYINE 2,Tanger-Assila,Assilah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01117,AMBIGUOUS_ADMIN_OR_CATEGORY,KETAMA.COM,Al Hoceima,Ketama,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01118,AMBIGUOUS_NEEDS_VALIDATION,ECOLE MOHAMED ERRAMI,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01119,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE AL HIKMA,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01120,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE ATTAHADI,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01121,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE BNI TOUZINE,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01122,NO_MATCH,ECOLE PRIMAIRE ABOU ALALAE LMAARI,Tanger-Assila,Gueznaia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01123,NO_MATCH,ECOLE ESSAYIDA AL HORRA,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01124,NO_MATCH,École abou bakr essedik,Larache,Laouamra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01125,NO_MATCH,ECOLE PRIMAIRE HERCULE,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01126,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE IBN TOUFAIL,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01127,NO_MATCH,ECOLE MALIKA ELFASSI,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01128,NO_MATCH,ECOLE ANNOUR PRIMAIRE,Fahs-Anjra,Al Bahraoyine,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01129,NO_MATCH,ECOLE PRIMAIRE IBN MARHAL,Tanger-Assila,HJAR ENNHAL,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01130,NO_MATCH,ECOLE PRIMAIRE AL ASSIL,Tanger-Assila,Charf-Mghogha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01131,NO_MATCH,ECOLE PRIMAIRE ZIRI IBN ATTIA,Tanger-Assila,Gueznaia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01132,NO_MATCH,ECOLE ABDESSALAM BENNOUNA,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01133,AMBIGUOUS_ADMIN_OR_CATEGORY,Ecole Primaire AL MAJD,Fahs-Anjra,Al Bahraoyine,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01134,NO_MATCH,ECOLE PRIMAIRE ALMANFALOUTI,Tanger-Assila,Gueznaia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01135,AMBIGUOUS_ADMIN_OR_CATEGORY,ECOLE PRIMAIRE ELQODS,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01136,NO_MATCH,ECOLE RAS LOTTA,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01137,NO_MATCH,ECOLE AL MANFALOUTI,Larache,Rissana Janoubia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01138,AMBIGUOUS_NEEDS_VALIDATION,ECOLE PRIMAIRE ABELKRIM GHALLAB,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01139,NO_MATCH,ECOLE PRIMAIRE ATTADAMOUN,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01140,NO_MATCH,ECOLE PRIMAIRE ALBAYROUNI,Tanger-Assila,Gueznaia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01143,PROBABLE_NEEDS_VALIDATION,Lycée Qualifiant Al-Badissi ,Al Hoceima,Al Hoceima,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01162,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT 16 NOVEMBRE,Al Hoceima,Sidi Boutmim,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01166,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT KETAMA,Al Hoceima,Ketama,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01167,AMBIGUOUS_NEEDS_VALIDATION,LYCEE QUALIFIANT TIZITCHINE,Al Hoceima,Moulay Ahmed Cherif,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01168,PROBABLE_NEEDS_VALIDATION,Lycée Qualifiant Technique Al-Khaouarizmi,Chefchaouen,Chefchaouen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01169,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT AHMED IDRISSI,Chefchaouen,Chefchaouen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01173,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT ABDELKARIM AL KHATABI,Chefchaouen,Bab Berred,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01176,NO_MATCH,LYCEE QUALIFIANT BNI DARKOUL,Chefchaouen,Bni Darkoul,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01178,PROBABLE_NEEDS_VALIDATION,LYCEE QUALIFIANT BNI SALAH,Chefchaouen,Bni Salah,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01180,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT MOHAMED ABDERRAHMAN ZITANE,Chefchaouen,Laghdir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01187,PROBABLE_NEEDS_VALIDATION,LYCEE QUALIFIANT TASSIFT,Chefchaouen,Tassift,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01195,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT KHMISS ANJRA,Fahs-Anjra,Anjra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01198,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT IBN ROCHD,Fahs-Anjra,Al Bahraoyine,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01200,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT KSAR SGHIR,Fahs-Anjra,Ksar Sghir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01213,NO_MATCH,Lycée Qualifiant Ibnou baja,Larache,Ksar Bjir,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01215,AMBIGUOUS_ADMIN_OR_CATEGORY,Lycée qualifiant alfarabi,Larache,Tatoft,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01216,AMBIGUOUS_ADMIN_OR_CATEGORY,Lycée Qualifiant elmehdi elmenjra,Larache,Zouada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01217,PROBABLE_NEEDS_VALIDATION,LYCÉE SECONDAIRE QUALIFIANT AYACHA,Larache,Ayacha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01218,PROBABLE_NEEDS_VALIDATION,LYCÉE SECONDAIRE QUALIFIANT AZIZ BILAL,Larache,Bni Arouss,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01219,NO_MATCH,Lycée qualifiant abdelaziz mezyane belfkih,Larache,Bni Garfett,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01220,PROBABLE_NEEDS_VALIDATION,Lycée qualifiant Zaaroura,Larache,Zaaroura,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01223,NO_MATCH,Lycée qualifiant Rissana Janoubia,Larache,Rissana Janoubia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01224,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT LIXUS,Larache,Sahel,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01225,NO_MATCH,LYCEE QUALIFIANT IBN YASSINE,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01226,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT IBNZOHR,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01227,PROBABLE_NEEDS_VALIDATION, LYCEE QUALIFIANT MOULAY ABDELLAH CHRIF,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01228,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT AL KORTOBI,Ouezzane,Ouezzane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01229,NO_MATCH,LYCEE QUALIFIANT MOUAD BNOU JABAL,Ouezzane,Lamjaara,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01230,NO_MATCH,LYCEE QUALIFIANT AL IRFANE,Ouezzane,Masmouda,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01231,NO_MATCH,LYCEE QUALIFIANT IBN SINA,Ouezzane,Sidi Ahmed Cherif,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01232,NO_MATCH,LYCEE QUALIFIANT SIDI BOUSBER,Ouezzane,Sidi Bousber,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01233,NO_MATCH,LYCEE QUALIFIANT 3 MARS,Ouezzane,Sidi Redouane,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01234,NO_MATCH,LYCEE QUALIFIANT OMAR EL KHIYAM,Ouezzane,Teroual,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01235,NO_MATCH,lycée qualifiant AL KHWARIZMI,Ouezzane,Zghira,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01236,NO_MATCH,LYCEE QUALIFIANT ENNASR,Ouezzane,Ain Beida,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01237,NO_MATCH, LYCEE QUALIFIANT IBN ROUCHD,Ouezzane,Asjen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01238,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT ALLAL AL FASSI,Ouezzane,Brikcha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01239,AMBIGUOUS_ADMIN_OR_CATEGORY,Lycée qualifiant Driss Benzekri,Ouezzane,Moqrisset,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01240,NO_MATCH,LYCEE QUALIFIANT YOUSSEF  IBN TACHFINE,Ouezzane,Kalaat Bouqorra,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01241,NO_MATCH, LYCEE QUALIFIANT MOHAMED V ,Ouezzane,Zoumi,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01243,AMBIGUOUS_NEEDS_VALIDATION,LYCEE QUALIFIANT ABDELLAH CHEFCHAOUNI,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01245,AMBIGUOUS_NEEDS_VALIDATION,LYCEE QUALIFIANT IMAM EL GHAZALI,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01252,AMBIGUOUS_NEEDS_VALIDATION,LYCEE QUALIFIANT ATTAHRIR,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01253,NO_MATCH,LYCEE QUALIFIANT KAMAL OUDRHIRI,Tanger-Assila,Bni Makada,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01254,NO_MATCH,LYCEE QUALIFIANT MOHAMMED ALI SQALLI,Tanger-Assila,Charf-Mghogha,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01259,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT MOHAMED BEN ABDELKRIM KHATTABI,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01260,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT ABDELKHALEK TORRES,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01261,AMBIGUOUS_NEEDS_VALIDATION,LYCEE QUALIFIANT IBN EL KHATIB,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01263,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT ABI BAKR ERRAZI,Tanger-Assila,Charf-Souani,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01268,PROBABLE_NEEDS_VALIDATION,LYCEE QUALIFIANT IBN BATTOUTA,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01270,AMBIGUOUS_NEEDS_VALIDATION,LYCEE QUALIFIANT EL JAMAI,Tanger-Assila,Tanger-Médina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01274,AMBIGUOUS_NEEDS_VALIDATION,LYCEE QUALIFIANT MOHAMMED ABID ALJABIRI,Tanger-Assila,Gueznaia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01275,AMBIGUOUS_NEEDS_VALIDATION,LYCEE QUALIFIANT NARJISS,Tanger-Assila,Gueznaia,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01276,PROBABLE_NEEDS_VALIDATION,LYCEE QUALIFIANT DAR CHAOUI,Tanger-Assila,Dar Chaoui,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01279,PROBABLE_NEEDS_VALIDATION,LYCEE QUALIFIANT ELGUERGARAT,Tanger-Assila,Laaouama,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01287,AMBIGUOUS_NEEDS_VALIDATION,LYCEE CHARIF AL IDRISSI,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01289,AMBIGUOUS_NEEDS_VALIDATION,LYCEE HASSAN II,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01292,AMBIGUOUS_NEEDS_VALIDATION,LYCEE FARABI,Tétouan,Tétouan,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01297,PROBABLE_NEEDS_VALIDATION,Lycée qualifiant Ibn al Banna,Tétouan,Bghaghza,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01298,PROBABLE_NEEDS_VALIDATION,Lycée qualifiant abdellah ibrahim,Tétouan,Bni Harchen,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01300,PROBABLE_NEEDS_VALIDATION,Lycée qualifiant Moussa Ibn Noçair,Tétouan,Bni Idder,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01301,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE MOHAMED AZIZ LAHBABI,Tétouan,Saddina,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01303,PROBABLE_NEEDS_VALIDATION,Lycée qualifiant Abdellah Guennoun,Tétouan,Sahtryine,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01305,AMBIGUOUS_NEEDS_VALIDATION,LYCEE QUALIFIANT AL OUED,Tétouan,Al Oued,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01307,PROBABLE_NEEDS_VALIDATION,Lycée Qualifiant Abbas mesaadi,Tétouan,Bni Leit,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01309,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE OTMAN BNO AFFANE,Tétouan,Zaitoune,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01310,NO_MATCH,LYCEE QUALIFIANT AMSA,Tétouan,Zaouiat Sidi Kacem,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01311,PROBABLE_NEEDS_VALIDATION,LYCEE QUALIFIANT ABOU BAKR ALKADIRI,Tétouan,Zinat,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01312,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT YACOUB EL MANSOUR,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01313,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT IBN KHALDOUN,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01314,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT ABI RABIE SEBTI,M'Diq-Fnideq,Fnideq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01315,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT MOHAMMED VI,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01316,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT IMAM AL GHAZALI,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01317,NO_MATCH,LYCEE QUALIFIANT RIAD MARTIL,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01318,NO_MATCH,LYCÉE QUALIFIANT LALA KHADIJA,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01319,NO_MATCH,Lycée qualifiant moulay Youssef,M'Diq-Fnideq,Martil,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01320,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT EL MANSOUR EDDAHBI,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01321,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT ABDERRAHIM BOUABID,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01322,AMBIGUOUS_ADMIN_OR_CATEGORY,LYCEE QUALIFIANT FKIH DAOUD,M'Diq-Fnideq,M'Diq,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01323,NO_MATCH,LYCÉE QUALIFIANT ELMEHDI ALMANJRA,M'Diq-Fnideq,Allyene,Aucune coordonnée officielle validée; voir le journal des candidats.
+education,official,MENPS_EDUCATION_01324,NO_MATCH,LYCEE QUALIFIANT IBN TOUMERT,M'Diq-Fnideq,Belyounech,Aucune coordonnée officielle validée; voir le journal des candidats.

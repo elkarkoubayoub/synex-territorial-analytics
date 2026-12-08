@@ -1,0 +1,32 @@
+﻿service,province,admis
+clinique_osm,Chefchaouen,5
+clinique_osm,M'diq-Fnideq,1
+clinique_osm,Tanger-Assilah,10
+college,Al Hoceïma,37
+college,Chefchaouen,26
+college,Fahs-Anjra,3
+college,Larache,26
+college,M'diq-Fnideq,18
+college,Ouezzane,1
+college,Tanger-Assilah,69
+college,Tétouan,47
+lycee,Al Hoceïma,27
+lycee,Chefchaouen,26
+lycee,Fahs-Anjra,6
+lycee,Larache,16
+lycee,M'diq-Fnideq,8
+lycee,Tanger-Assilah,46
+lycee,Tétouan,29
+primaire,Al Hoceïma,32
+primaire,Chefchaouen,81
+primaire,Fahs-Anjra,30
+primaire,Larache,84
+primaire,Tanger-Assilah,98
+primaire,Tétouan,71
+sante,Al Hoceïma,9
+sante,Chefchaouen,10
+sante,Larache,4
+sante,M'diq-Fnideq,7
+sante,Ouezzane,6
+sante,Tanger-Assilah,32
+sante,Tétouan,13

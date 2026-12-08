@@ -1,0 +1,63 @@
+{
+  "pilote": false,
+  "douars": 3017,
+  "population": 1382463,
+  "propositions_historiques": {
+    "SANS_PROPOSITION": 1813,
+    "V2": 1187,
+    "V3-B": 17
+  },
+  "admissibles": 903,
+  "admissibles_humain_CORRECT": 0,
+  "origines_communes": {
+    "ORIGINE_ADMISE": 129
+  },
+  "origines_communes_nationales": [
+    "بني عبد الله"
+  ],
+  "origines_communes_ecart_sup_1km": 14,
+  "applications_rattachement_r2": 40,
+  "controle_douars": {
+    "AUCUNE_PROPOSITION_ADMISSIBLE": 1813,
+    "ADMISSIBLE": 903,
+    "A_MOINS_DE_100_M_D_UNE_LIMITE": 3,
+    "RATTACHEMENT_DOUAR_SUP_500_M": 231,
+    "V2_FLOU_A_REVOIR": 41,
+    "OBJET_OSM_NON_UNIVOQUE_OU_TYPE_EXCLU": 6,
+    "TOPONYME_PARTAGE_FRACTION_OU_COMMUNE": 7,
+    "PROPOSITION_CONTESTEE": 3,
+    "INCLUSION_ADMINISTRATIVE_NON_UNIVOQUE": 10
+  },
+  "noeuds": 110445,
+  "arcs": 284587,
+  "paires_dirigees": 282167,
+  "scc": 140,
+  "scc_principale": 110070,
+  "destinations_admises": {
+    "education": 1432,
+    "sante": 81
+  },
+  "msps_lignes_avec_coordonnees": 0,
+  "trajets": {
+    "college": {
+      "COMMUNE": 2118,
+      "DOUAR": 899
+    },
+    "ecoles": {
+      "COMMUNE": 2118,
+      "DOUAR": 899
+    },
+    "lycee": {
+      "COMMUNE": 2118,
+      "DOUAR": 899
+    },
+    "primaire": {
+      "COMMUNE": 2118,
+      "DOUAR": 899
+    },
+    "sante": {
+      "COMMUNE": 2118,
+      "DOUAR": 899
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "controle_sortie": "OK",
+  "controles": [
+    {
+      "metrique": "Cellules démographiques CSV et Parquet divergentes",
+      "valeur": 0,
+      "reference": 0,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Nombre de lignes communales",
+      "valeur": 2580,
+      "reference": 2580,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Communes cartographiables",
+      "valeur": 108,
+      "reference": 108,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Vues Streamlit chargées sans exception",
+      "valeur": 5,
+      "reference": 5,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Captures réelles des vues Streamlit",
+      "valeur": 5,
+      "reference": 5,
+      "tolerance": 0,
+      "statut": "OK"
+    }
+  ],
+  "observations": [
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "overview",
+      "metrique": "Chargement AppTest",
+      "valeur": 5.625045700002374,
+      "unite": "s"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "map",
+      "metrique": "Chargement AppTest",
+      "valeur": 2.726695400000608,
+      "unite": "s"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "commune",
+      "metrique": "Chargement AppTest",
+      "valeur": 0.33240419999856385,
+      "unite": "s"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "simulation",
+      "metrique": "Chargement AppTest",
+      "valeur": 0.2712798000029579,
+      "unite": "s"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "method",
+      "metrique": "Chargement AppTest",
+      "valeur": 0.24909140000090702,
+      "unite": "s"
+    }
+  ],
+  "graine": 42,
+  "date": "2026-12-04T17:49:04+00:00",
+  "manifeste_entrees": "../manifeste_entrees.json"
+}

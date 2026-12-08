@@ -1,0 +1,57 @@
+{
+  "pilote": true,
+  "douars": 56,
+  "population": 24332,
+  "propositions_historiques": {
+    "SANS_PROPOSITION": 30,
+    "V2": 26
+  },
+  "admissibles": 24,
+  "admissibles_humain_CORRECT": 0,
+  "origines_communes": {
+    "ORIGINE_ADMISE": 129
+  },
+  "origines_communes_nationales": [
+    "بني عبد الله"
+  ],
+  "origines_communes_ecart_sup_1km": 14,
+  "applications_rattachement_r2": 40,
+  "controle_douars": {
+    "AUCUNE_PROPOSITION_ADMISSIBLE": 30,
+    "ADMISSIBLE": 24,
+    "V2_FLOU_A_REVOIR": 1,
+    "RATTACHEMENT_DOUAR_SUP_500_M": 1
+  },
+  "noeuds": 110445,
+  "arcs": 284587,
+  "paires_dirigees": 282167,
+  "scc": 140,
+  "scc_principale": 110070,
+  "destinations_admises": {
+    "education": 1432,
+    "sante": 81
+  },
+  "msps_lignes_avec_coordonnees": 0,
+  "trajets": {
+    "college": {
+      "COMMUNE": 32,
+      "DOUAR": 24
+    },
+    "ecoles": {
+      "COMMUNE": 32,
+      "DOUAR": 24
+    },
+    "lycee": {
+      "COMMUNE": 32,
+      "DOUAR": 24
+    },
+    "primaire": {
+      "COMMUNE": 32,
+      "DOUAR": 24
+    },
+    "sante": {
+      "COMMUNE": 32,
+      "DOUAR": 24
+    }
+  }
+}

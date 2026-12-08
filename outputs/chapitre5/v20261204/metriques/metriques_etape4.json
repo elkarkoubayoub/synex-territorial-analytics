@@ -1,0 +1,711 @@
+{
+  "controle_sortie": "ÉCART",
+  "controles": [
+    {
+      "metrique": "Minima historiques valides remis en contrôle",
+      "valeur": 7817,
+      "reference": 7817,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Minima historiques reproduits au même scénario",
+      "valeur": 7817,
+      "reference": 7817,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Trajets directs du contrôle fiable reproduits",
+      "valeur": 80,
+      "reference": 80,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Lots avec cardinalité divergente",
+      "valeur": 0,
+      "reference": 0,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Paires dupliquées",
+      "valeur": 0,
+      "reference": 0,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Temps hors seuil ou négatifs",
+      "valeur": 0,
+      "reference": 0,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Discordances de joignabilité sur l’échantillon",
+      "valeur": 0,
+      "reference": 0,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Écart maximal inverse/direct en minutes",
+      "valeur": 6.821210263296962e-14,
+      "reference": 0.0,
+      "tolerance": 1e-09,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Minima stables à 60 min absents de la matrice",
+      "valeur": 0,
+      "reference": 0,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Écart maximal matrice et minima stables sur le même scénario",
+      "valeur": 0.0,
+      "reference": 0.0,
+      "tolerance": 1e-09,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Minima historiques retrouvés dans OD stable à 60 min",
+      "valeur": 6185,
+      "reference": 7817,
+      "tolerance": 0,
+      "statut": "ÉCART"
+    }
+  ],
+  "observations": [
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires",
+      "valeur": 86588,
+      "unite": "paires"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "densité",
+      "valeur": 0.1938167036745219,
+      "unite": "part des paires"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires OD à coût nul",
+      "valeur": 33,
+      "unite": "paires"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "MAE direct",
+      "valeur": 1.3873794294475508e-14,
+      "unite": "min"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "RMSE direct",
+      "valeur": 1.8352430949209026e-14,
+      "unite": "min"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines service échantillonnées",
+      "valeur": 80,
+      "unite": "origines-service"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "minima publiés au-delà de 60 min",
+      "valeur": 1585,
+      "unite": "lignes douar-service"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "nœud historique différent ou absent",
+      "valeur": 50,
+      "unite": "lignes douar-service"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "concordance unbounded origine stable",
+      "valeur": 7767,
+      "unite": "lignes douar-service"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "taille Parquet",
+      "valeur": 933823,
+      "unite": "octets"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 66,
+      "unite": "paires"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 589,
+      "unite": "nœuds"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 0,
+      "unite": "établissements"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 510,
+      "unite": "paires"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 518,
+      "unite": "nœuds"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 0,
+      "unite": "établissements"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 1264,
+      "unite": "paires"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 428,
+      "unite": "nœuds"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 0,
+      "unite": "établissements"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 2064,
+      "unite": "paires"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 346,
+      "unite": "nœuds"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 0,
+      "unite": "établissements"
+    },
+    {
+      "service": "college",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 1412,
+      "unite": "paires"
+    },
+    {
+      "service": "college",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 270,
+      "unite": "nœuds"
+    },
+    {
+      "service": "college",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 14,
+      "unite": "établissements"
+    },
+    {
+      "service": "college",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 6384,
+      "unite": "paires"
+    },
+    {
+      "service": "college",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 78,
+      "unite": "nœuds"
+    },
+    {
+      "service": "college",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 1,
+      "unite": "établissements"
+    },
+    {
+      "service": "college",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 15553,
+      "unite": "paires"
+    },
+    {
+      "service": "college",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 32,
+      "unite": "nœuds"
+    },
+    {
+      "service": "college",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 1,
+      "unite": "établissements"
+    },
+    {
+      "service": "college",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 26403,
+      "unite": "paires"
+    },
+    {
+      "service": "college",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 13,
+      "unite": "nœuds"
+    },
+    {
+      "service": "college",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 1,
+      "unite": "établissements"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 1041,
+      "unite": "paires"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 289,
+      "unite": "nœuds"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 7,
+      "unite": "établissements"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 4676,
+      "unite": "paires"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 121,
+      "unite": "nœuds"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 1,
+      "unite": "établissements"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 10912,
+      "unite": "paires"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 67,
+      "unite": "nœuds"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 1,
+      "unite": "établissements"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 18241,
+      "unite": "paires"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 31,
+      "unite": "nœuds"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 1,
+      "unite": "établissements"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 2747,
+      "unite": "paires"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 241,
+      "unite": "nœuds"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 8,
+      "unite": "établissements"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 11824,
+      "unite": "paires"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 99,
+      "unite": "nœuds"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 4,
+      "unite": "établissements"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 26640,
+      "unite": "paires"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 49,
+      "unite": "nœuds"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 4,
+      "unite": "établissements"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 44167,
+      "unite": "paires"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 28,
+      "unite": "nœuds"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 4,
+      "unite": "établissements"
+    },
+    {
+      "service": "sante",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 428,
+      "unite": "paires"
+    },
+    {
+      "service": "sante",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 489,
+      "unite": "nœuds"
+    },
+    {
+      "service": "sante",
+      "seuil_min": 15,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 6,
+      "unite": "établissements"
+    },
+    {
+      "service": "sante",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 2342,
+      "unite": "paires"
+    },
+    {
+      "service": "sante",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 304,
+      "unite": "nœuds"
+    },
+    {
+      "service": "sante",
+      "seuil_min": 30,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 0,
+      "unite": "établissements"
+    },
+    {
+      "service": "sante",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 5641,
+      "unite": "paires"
+    },
+    {
+      "service": "sante",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 195,
+      "unite": "nœuds"
+    },
+    {
+      "service": "sante",
+      "seuil_min": 45,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 0,
+      "unite": "établissements"
+    },
+    {
+      "service": "sante",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "paires nœud-établissement",
+      "valeur": 9511,
+      "unite": "paires"
+    },
+    {
+      "service": "sante",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "origines sans établissement",
+      "valeur": 120,
+      "unite": "nœuds"
+    },
+    {
+      "service": "sante",
+      "seuil_min": 60,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "établissements sans demande",
+      "valeur": 0,
+      "unite": "établissements"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "durée lot 16",
+      "valeur": 7.357620099999622,
+      "unite": "s"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "pic processus cumulé lot 16",
+      "valeur": 234807296,
+      "unite": "octets"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "durée lot 32",
+      "valeur": 7.286796700002014,
+      "unite": "s"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "pic processus cumulé lot 32",
+      "valeur": 234807296,
+      "unite": "octets"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "durée lot 64",
+      "valeur": 8.276245600001857,
+      "unite": "s"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "pic processus cumulé lot 64",
+      "valeur": 234807296,
+      "unite": "octets"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "durée lot 128",
+      "valeur": 6.716522099999565,
+      "unite": "s"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "TTAH · origine stable",
+      "metrique": "pic processus cumulé lot 128",
+      "valeur": 249454592,
+      "unite": "octets"
+    }
+  ],
+  "graine": 42,
+  "date": "2026-12-04T17:24:07+00:00",
+  "manifeste_entrees": "../manifeste_entrees.json"
+}

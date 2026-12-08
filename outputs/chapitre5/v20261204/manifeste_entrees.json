@@ -1,0 +1,166 @@
+{
+  "entrees": {
+    "graph": {
+      "chemin": "data/processed/network/ttah_road_network.graphml",
+      "octets": 109432616,
+      "sha256": "bd513954efd823842acb6ddf01046d13efec35c862833615f2b445847173b51e"
+    },
+    "rgph": {
+      "chemin": "data/raw/population/population_et_menages_par_douar__de_la_region_tta_selon_le_rgph_2024.xlsx",
+      "octets": 1181940,
+      "sha256": "9602db7adcc69c3c9a1ef397fb14f6f77f301d9aafee42faba338f4205b52a04"
+    },
+    "population": {
+      "chemin": "data/processed/accessibility/douars_hcp.csv",
+      "octets": 747236,
+      "sha256": "d076416ad1ee0d8a2b6e11a5957cba50be780899f47dc6c4ba5eba5358f26c5c"
+    },
+    "routes": {
+      "chemin": "fiable_20261203/trajets_hybrides_fiable.csv",
+      "octets": 8079409,
+      "sha256": "22c4cbd4d42f77542a9ce58f9f5e705d8f167ddbbae75dded97e6584edac1b01"
+    },
+    "destinations": {
+      "chemin": "fiable_20261203/destinations_controlees.csv",
+      "octets": 222085,
+      "sha256": "682f08b81cc97e48ef01222925dfd2459fa1d2bd5924c048f1e597933f309400"
+    },
+    "controls": {
+      "chemin": "fiable_20261203/controle_dijkstra_direct.csv",
+      "octets": 8753,
+      "sha256": "23af2ea2d4ca47ad360d87b8e19fecf10c320b95a0b8ed46ca3dfd9c50eb6e11"
+    },
+    "historical": {
+      "chemin": "fiable_20261203/manifest_sha256.csv",
+      "octets": 7134,
+      "sha256": "f3677eafb490facd0f88bddec2b5811067e995ca00c37e08ab51bf86922ac28e"
+    },
+    "municipal": {
+      "chemin": "v5_20261203/origines_communales.csv",
+      "octets": 23327,
+      "sha256": "d2c777467c81e4ba106b82b8699f5f686e7be824b54c1669cde852286a252f93"
+    },
+    "province_geo": {
+      "chemin": "data/external/provinces_ttah.geojson",
+      "octets": 544042,
+      "sha256": "98eed5f1a1d94b167a1ccfe134999d1c8204ca2fe9e41cd1aeba39ef685b30f1"
+    },
+    "commune_geo": {
+      "chemin": "data/processed/geolocation/communes_osm_ttah.geojson",
+      "octets": 2461302,
+      "sha256": "650256893e35df647e2f0b852d28479cfe495a236872cb3d52b51e588bb4b29e"
+    },
+    "commune_map": {
+      "chemin": "data/processed/geolocation/referentiel_communes_hcp_osm.csv",
+      "octets": 10193,
+      "sha256": "685d1b2234495b9c3cc14f53535a8393bb599a1b47da546e9c2e7c554d9a149f"
+    },
+    "pdf": {
+      "chemin": "docs/Documentation.1.pdf",
+      "octets": 278914,
+      "sha256": "8f4c1588ff52e15a8c3e3211ba17680f46234fce1b981c892e263c90d8097c5c"
+    },
+    "audit": {
+      "chemin": "reports/audit_chapitre5_20261204/rapport_audit_chapitre5.md",
+      "octets": 28175,
+      "sha256": "00fdd815ddd05f481818566db94762ea87549dbf2215f85343431e5c81e02c99"
+    },
+    "audit_verdict": {
+      "chemin": "reports/audit_chapitre5_20261204/verdict_chapitre5.json",
+      "octets": 3122,
+      "sha256": "21866bbf95d4267cd970c59b139a10df6ed2c89faf19141927df8230d655a5a2"
+    },
+    "audit_plan": {
+      "chemin": "reports/audit_chapitre5_20261204/plan_realisation_chapitre5.md",
+      "octets": 6116,
+      "sha256": "165e060c91254d2b0f6ca86135fe3ac71c1b94d645e300300cf72aaac0d9b8cd"
+    },
+    "config": {
+      "chemin": "config/chapitre5.yaml",
+      "octets": 1320,
+      "sha256": "250a7902ca5e0736970e704d701ed1e85130250c014a4a439a6e1ff76eb84227"
+    }
+  },
+  "python": "3.12.15 | packaged by Anaconda, Inc. | (main, Oct  1 2026, 20:14:50) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "C:\\Users\\HP\\miniconda3\\envs\\myenv\\python.exe",
+  "ignore_site_user": true,
+  "modules": {
+    "numpy": {
+      "version": "2.5.3",
+      "fichier": "C:\\Users\\HP\\miniconda3\\envs\\myenv\\Lib\\site-packages\\numpy\\__init__.py"
+    },
+    "pandas": {
+      "version": "3.0.6",
+      "fichier": "C:\\Users\\HP\\miniconda3\\envs\\myenv\\Lib\\site-packages\\pandas\\__init__.py"
+    },
+    "scipy": {
+      "version": "1.18.1",
+      "fichier": "C:\\Users\\HP\\miniconda3\\envs\\myenv\\Lib\\site-packages\\scipy\\__init__.py"
+    },
+    "sklearn": {
+      "version": "1.9.1",
+      "fichier": "C:\\Users\\HP\\miniconda3\\envs\\myenv\\Lib\\site-packages\\sklearn\\__init__.py"
+    },
+    "geopandas": {
+      "version": "1.2.0",
+      "fichier": "C:\\Users\\HP\\miniconda3\\envs\\myenv\\Lib\\site-packages\\geopandas\\__init__.py"
+    },
+    "shapely": {
+      "version": "2.1.2",
+      "fichier": "C:\\Users\\HP\\miniconda3\\envs\\myenv\\Lib\\site-packages\\shapely\\__init__.py"
+    },
+    "pyproj": {
+      "version": "3.8.0",
+      "fichier": "C:\\Users\\HP\\miniconda3\\envs\\myenv\\Lib\\site-packages\\pyproj\\__init__.py"
+    },
+    "pyarrow": {
+      "version": "26.0.0",
+      "fichier": "C:\\Users\\HP\\miniconda3\\envs\\myenv\\Lib\\site-packages\\pyarrow\\__init__.py"
+    },
+    "matplotlib": {
+      "version": "3.11.2",
+      "fichier": "C:\\Users\\HP\\miniconda3\\envs\\myenv\\Lib\\site-packages\\matplotlib\\__init__.py"
+    },
+    "openpyxl": {
+      "version": "3.1.5",
+      "fichier": "C:\\Users\\HP\\miniconda3\\envs\\myenv\\Lib\\site-packages\\openpyxl\\__init__.py"
+    },
+    "yaml": {
+      "version": "6.0.3",
+      "fichier": "C:\\Users\\HP\\miniconda3\\envs\\myenv\\Lib\\site-packages\\yaml\\__init__.py"
+    },
+    "pytest": {
+      "version": "9.1.1",
+      "fichier": "C:\\Users\\HP\\miniconda3\\envs\\myenv\\Lib\\site-packages\\pytest\\__init__.py"
+    },
+    "psutil": {
+      "version": "7.2.2",
+      "fichier": "C:\\Users\\HP\\miniconda3\\envs\\myenv\\Lib\\site-packages\\psutil\\__init__.py"
+    }
+  },
+  "options": {
+    "streamlit": null,
+    "streamlit_folium": null,
+    "pulp": null,
+    "ortools": null
+  },
+  "graine": 42,
+  "rgph_onglets": [
+    {
+      "onglet": "خصائص السكان TTA",
+      "codes": 3017,
+      "population_identique": 3017,
+      "menages_identiques": 3017
+    },
+    {
+      "onglet": "خصائص الأسر TTA",
+      "codes": 3017,
+      "population_identique": 3017,
+      "menages_identiques": 3017
+    }
+  ],
+  "scenario": "sources_fiables_20261203",
+  "offre": "unitaire · établissements par habitant",
+  "validation_v7": "NON_VÉRIFIÉ",
+  "validation_v7_b": "NON_VÉRIFIÉ"
+}

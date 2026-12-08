@@ -1,0 +1,72 @@
+{
+  "projet": "Territoires Access",
+  "date_audit": "2026-12-04",
+  "verdict": "GO CONDITIONNEL",
+  "chapitre": "5",
+  "reference": "docs/Documentation.1.pdf",
+  "perimetre": "Douars ruraux RGPH 2024 dans la TTAH",
+  "sections": [
+    {
+      "section": "5.1 Temps minimal d’accès",
+      "statut": "PARTIAL",
+      "justification": "15 085 lignes, 7 817 estimations, graphe authentifié, destinations contrôlées et calcul provisoire dans le dashboard",
+      "condition": "Publier les estimations du périmètre observé et documenter les manquants. Séparer l’estimateur communal strict de la moyenne hybride"
+    },
+    {
+      "section": "5.2 Population mal desservie",
+      "statut": "READY",
+      "justification": "Population exhaustive du référentiel, couverture explicite, indicateurs dashboard, tests aux seuils 15/30/45/60",
+      "condition": "Calculer les résultats conditionnels à une estimation, la couverture et les bornes sur l’ensemble RGPH"
+    },
+    {
+      "section": "5.3 2SFCA",
+      "statut": "BLOCKED",
+      "justification": "Graphe reproductible, offre unitaire autorisée par le PDF, 862 lignes de destinations sur quatre services disjoints",
+      "condition": "Construire OD creuse, tester les deux étapes et mesurer la sensibilité aux données manquantes"
+    },
+    {
+      "section": "5.4 Architecture du module analytique",
+      "statut": "PARTIAL",
+      "justification": "Notebooks, prototype historique, src, dashboard avec données pré-calculées",
+      "condition": "Figer sources et paramètres, séparer OD, indicateurs, modèles et exports"
+    },
+    {
+      "section": "5.5 K-Means",
+      "statut": "BLOCKED",
+      "justification": "129 codes, 100 communes avec estimation, 64 avec couverture ≥ 50 %, temps et éloignement calculables, scikit-learn importé",
+      "condition": "Préparer une matrice qualifiée et comparer les jeux de variables avant de fixer k"
+    },
+    {
+      "section": "5.6 MCLP",
+      "statut": "BLOCKED",
+      "justification": "Origines, offre locale, 129 points communaux bruts et solveur HiGHS testé via SciPy",
+      "condition": "Définir les candidats et les scénarios, calculer la couverture binaire puis vérifier les gains nets"
+    }
+  ],
+  "verification": {
+    "douars": 3017,
+    "communes": 129,
+    "provinces": 8,
+    "population": 1382463,
+    "menages": 320093,
+    "communes_avec_estimation_par_service": 100,
+    "communes_avec_geometrie_appariee": 108,
+    "population_estimee_min": 783814,
+    "population_estimee_max": 784007,
+    "temps_reproduits": 7817,
+    "controles_directs": 80,
+    "graphe_noeuds": 60688,
+    "graphe_arcs": 163027,
+    "sorties_authentifiees": 9,
+    "entrees_authentifiees": 18,
+    "entrees_historiques": 27,
+    "validation_V7": "NOT_VERIFIED",
+    "validation_V7_B": "NOT_VERIFIED"
+  },
+  "priorites": [
+    "Stabiliser la demande et vérifier le périmètre d’offre par service",
+    "Calculer et valider la matrice origine–destination",
+    "Qualifier les caractéristiques communales et les sites candidats"
+  ],
+  "autorisation_implementation_attendue": true
+}

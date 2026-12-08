@@ -1,0 +1,6 @@
+service,sources,secondes_multi,douars_calcules,secondes_classique_echantillon,origines_test
+primaire,340,0.4256271999911405,699,2.4619699000031687,10
+college,0,0.00539530000241939,0,,0
+lycee,0,7.00005330145359e-07,0,,0
+sante,0,7.00005330145359e-07,0,,0
+clinique_osm,16,0.4174888999987161,698,2.4421710000024177,10

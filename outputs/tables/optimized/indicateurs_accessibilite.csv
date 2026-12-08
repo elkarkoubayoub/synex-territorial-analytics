@@ -1,0 +1,1371 @@
+﻿scenario,service,niveau,province,commune,total_douars,douars_calcules,population_totale,population_calculee,couverture_population_pct,temps_moyen_min,population_au_dela_seuil,part_au_dela_seuil_pct,seuil_min
+principal,primaire,province,الحسيمة,,559,125,232362,71663,30.841101384908033,26.41954835812885,26052,36.35348785286689,30
+principal,primaire,province,العرائش,,439,113,233041,84567,36.28846426165353,9.017221999949141,1556,1.8399612141852022,30
+principal,primaire,province,المضيق - الفنيدق,,18,5,12702,4622,36.38797039836246,21.6900508245033,642,13.890090869753353,30
+principal,primaire,province,تطوان,,406,87,171854,44583,25.942369685896168,9.300557104910805,2622,5.881165466657695,30
+principal,primaire,province,شفشاون,,792,162,349519,84029,24.041325364286347,11.244042400493619,5313,6.322817122660034,30
+principal,primaire,province,طنجة - أصيلة,,149,53,89346,50578,56.60913751035301,6.40400409912084,0,0.0,30
+principal,primaire,province,فحص - انجرة,,145,73,95675,58227,60.85915860987719,4.921265469798571,0,0.0,30
+principal,primaire,province,وزان,,509,4,197964,3902,1.9710654462427513,66.47590445144796,3695,94.69502819067145,30
+principal,primaire,commune,الحسيمة,آيت قمرة,11,7,5129,4288,83.60304152856307,18.552285267680126,0,0.0,30
+principal,primaire,commune,الحسيمة,أيت يوسف وعلي,10,5,9927,6359,64.05762063060341,7.046757860049323,0,0.0,30
+principal,primaire,commune,الحسيمة,اربعاء تاوريرت,12,3,3798,1035,27.251184834123222,26.919643815847248,561,54.20289855072464,30
+principal,primaire,commune,الحسيمة,ارواضي,22,5,6838,1674,24.480842351564785,27.7350675491274,103,6.152927120669056,30
+principal,primaire,commune,الحسيمة,ازمورن,8,2,6345,2189,34.499605988967694,5.4086740198588705,0,0.0,30
+principal,primaire,commune,الحسيمة,اساكن,32,4,15144,3858,25.47543581616482,18.96836249446334,0,0.0,30
+principal,primaire,commune,الحسيمة,النكور,5,0,7720,0,0.0,,0,,30
+principal,primaire,commune,الحسيمة,امرابطن,14,0,5186,0,0.0,,0,,30
+principal,primaire,commune,الحسيمة,بني ابشير,22,7,5401,1763,32.64210331420107,53.20945139030446,1763,100.0,30
+principal,primaire,commune,الحسيمة,بني احمد اموكزان,17,2,7580,1537,20.277044854881268,40.94848162200005,1537,100.0,30
+principal,primaire,commune,الحسيمة,بني اكميل,37,0,7741,0,0.0,,0,,30
+principal,primaire,commune,الحسيمة,بني بوشيبت,23,2,8909,530,5.949040296329555,69.49797826676327,530,100.0,30
+principal,primaire,commune,الحسيمة,بني بوفراح,25,8,8387,2237,26.672230833432693,15.5488331980224,89,3.9785426911041575,30
+principal,primaire,commune,الحسيمة,بني بونصار,22,6,6495,1093,16.828329484218628,25.787566334762023,145,13.266239707227813,30
+principal,primaire,commune,الحسيمة,بني جميل مكصولين,29,15,7214,3663,50.77626836706404,21.583563975881052,266,7.261807261807262,30
+principal,primaire,commune,الحسيمة,بني حذيفة,7,4,2608,1416,54.29447852760736,4.623628056605424,0,0.0,30
+principal,primaire,commune,الحسيمة,بني عبد الله,12,5,4866,1589,32.65515824085491,15.750034314362575,165,10.383889238514788,30
+principal,primaire,commune,الحسيمة,بني عمارت,18,0,5580,0,0.0,,0,,30
+principal,primaire,commune,الحسيمة,تاغزوت,10,4,4116,2085,50.65597667638484,66.2766315546848,2085,100.0,30
+principal,primaire,commune,الحسيمة,تامساوت,20,0,12856,0,0.0,,0,,30
+principal,primaire,commune,الحسيمة,تيفروين,9,3,3318,1736,52.32067510548523,16.394099297396874,266,15.32258064516129,30
+principal,primaire,commune,الحسيمة,زاوية سيدي عبد القادر,15,4,4150,1038,25.012048192771083,32.65705949943602,729,70.23121387283237,30
+principal,primaire,commune,الحسيمة,زرقت,19,4,5601,926,16.532762006784502,15.704432654888517,0,0.0,30
+principal,primaire,commune,الحسيمة,سنادة,31,0,8059,0,0.0,,0,,30
+principal,primaire,commune,الحسيمة,سيدي بوتميم,15,9,8460,5875,69.44444444444444,8.365402109750486,0,0.0,30
+principal,primaire,commune,الحسيمة,سيدي بوزينب,16,5,2756,1214,44.049346879535555,46.113160594664514,1214,100.0,30
+principal,primaire,commune,الحسيمة,شقران,14,0,3290,0,0.0,,0,,30
+principal,primaire,commune,الحسيمة,عبد الغاية السواحل,34,8,24435,9047,37.02475956619603,51.78214645359071,9047,100.0,30
+principal,primaire,commune,الحسيمة,كتامة,21,9,16688,11834,70.91323106423778,34.857903437661,7552,63.81612303532195,30
+principal,primaire,commune,الحسيمة,لوطا,11,0,4408,0,0.0,,0,,30
+principal,primaire,commune,الحسيمة,مولاي احمد الشريف,18,4,9357,4677,49.983969220904136,8.820140024375377,0,0.0,30
+principal,primaire,commune,العرائش,أولاد اوشيح,16,9,13408,8159,60.85173031026253,5.604914886056055,0,0.0,30
+principal,primaire,commune,العرائش,الساحل,18,0,11176,0,0.0,,0,,30
+principal,primaire,commune,العرائش,السواكن,20,8,12582,5760,45.779685264663804,7.388920574859857,0,0.0,30
+principal,primaire,commune,العرائش,العوامرة,20,8,38217,23426,61.29732841405657,4.40662293705799,0,0.0,30
+principal,primaire,commune,العرائش,بني عروس,27,10,7333,2571,35.06068457657166,12.245966369700927,0,0.0,30
+principal,primaire,commune,العرائش,بني كرفط,23,0,11310,0,0.0,,0,,30
+principal,primaire,commune,العرائش,بوجديان,28,0,9623,0,0.0,,0,,30
+principal,primaire,commune,العرائش,تازروت,25,5,5448,1006,18.465491923641704,15.760838803988658,0,0.0,30
+principal,primaire,commune,العرائش,تطفت,25,13,8657,4890,56.48608062839321,16.56169216661964,0,0.0,30
+principal,primaire,commune,العرائش,ريصانة الجنوبية,15,3,17878,5994,33.527240183465715,15.586512102038231,0,0.0,30
+principal,primaire,commune,العرائش,ريصانة الشمالية,23,4,12961,5909,45.590618007869764,7.972740718266737,0,0.0,30
+principal,primaire,commune,العرائش,زعرورة,19,6,8611,3009,34.94367669260249,12.269660498019064,315,10.468594217347956,30
+principal,primaire,commune,العرائش,زوادة,26,9,25286,11005,43.522107094835086,7.67843030033016,0,0.0,30
+principal,primaire,commune,العرائش,سوق الطلبة,25,3,12854,1341,10.432550178932628,4.193404498743905,0,0.0,30
+principal,primaire,commune,العرائش,سوق القلة,63,16,13590,4141,30.47093451066961,25.24185870794486,1241,29.96860661675924,30
+principal,primaire,commune,العرائش,عياشة,41,11,6925,1836,26.512635379061372,18.396685244569206,0,0.0,30
+principal,primaire,commune,العرائش,قصر بجير,25,8,17182,5520,32.12664416249564,6.672011598296812,0,0.0,30
+principal,primaire,commune,المضيق - الفنيدق,بليونش,5,1,4593,2578,56.12889179185717,14.621934544900032,0,0.0,30
+principal,primaire,commune,المضيق - الفنيدق,عليين,13,4,8109,2044,25.20656061166605,30.60472977206554,642,31.40900195694716,30
+principal,primaire,commune,تطوان,أزلا,18,3,22985,5340,23.232542962801826,4.442955461653083,0,0.0,30
+principal,primaire,commune,تطوان,أولاد علي منصور,13,0,4683,0,0.0,,0,,30
+principal,primaire,commune,تطوان,الحمراء,15,5,11877,8474,71.34798349751621,7.5081429048657915,0,0.0,30
+principal,primaire,commune,تطوان,الخروب,10,0,2099,0,0.0,,0,,30
+principal,primaire,commune,تطوان,الزيتون,17,0,13472,0,0.0,,0,,30
+principal,primaire,commune,تطوان,الزينات,14,0,8214,0,0.0,,0,,30
+principal,primaire,commune,تطوان,السحتريين,21,4,8733,3918,44.86430779800756,4.1820537890879175,0,0.0,30
+principal,primaire,commune,تطوان,الملاليين,10,0,10874,0,0.0,,0,,30
+principal,primaire,commune,تطوان,الواد,28,5,10875,1858,17.085057471264367,5.110042993277172,0,0.0,30
+principal,primaire,commune,تطوان,بغاغزة,25,0,6238,0,0.0,,0,,30
+principal,primaire,commune,تطوان,بني حرشن,44,13,6423,2346,36.52498832321345,10.259647232625342,0,0.0,30
+principal,primaire,commune,تطوان,بني سعيد,35,2,10465,1392,13.301481127568085,5.887561333994803,0,0.0,30
+principal,primaire,commune,تطوان,بني ليت,7,1,5004,1599,31.954436450839328,0.8900624461514994,0,0.0,30
+principal,primaire,commune,تطوان,بني يدر,27,10,4659,1899,40.759819703799096,13.239199219972837,0,0.0,30
+principal,primaire,commune,تطوان,جبل لحبيب,14,3,2632,616,23.404255319148938,4.259115395943744,0,0.0,30
+principal,primaire,commune,تطوان,دار بني قريش,4,0,6002,0,0.0,,0,,30
+principal,primaire,commune,تطوان,زاوية سيدي قاسم,55,19,12851,6235,48.51762508754182,21.361967416938434,2622,42.05292702485966,30
+principal,primaire,commune,تطوان,سوق القديم,21,15,8699,6158,70.78974594781009,8.347883541069576,0,0.0,30
+principal,primaire,commune,تطوان,صدينة,13,7,7619,4748,62.31788948680929,11.66107622384571,0,0.0,30
+principal,primaire,commune,تطوان,عين لحصن,15,0,7450,0,0.0,,0,,30
+principal,primaire,commune,شفشاون,اسطيحة,35,4,10896,1553,14.252936857562409,10.40566728956145,453,29.169349645846747,30
+principal,primaire,commune,شفشاون,الدردارة,36,11,11276,4269,37.859169918410785,13.131460072701525,0,0.0,30
+principal,primaire,commune,شفشاون,المنصورة,27,4,13526,2368,17.507023510276504,11.67921028592138,234,9.881756756756756,30
+principal,primaire,commune,شفشاون,امتار,28,4,8568,714,8.333333333333334,18.892005597117095,0,0.0,30
+principal,primaire,commune,شفشاون,اونان,24,10,19494,7364,37.775725864368525,16.780452342990095,0,0.0,30
+principal,primaire,commune,شفشاون,باب برد,30,9,18795,5921,31.503059324288376,9.049117961880052,0,0.0,30
+principal,primaire,commune,شفشاون,باب تازة,20,6,23849,10331,43.31837812906201,9.502782480357798,0,0.0,30
+principal,primaire,commune,شفشاون,بني احمد الشرقية,16,1,10800,374,3.462962962962963,5.109195913171373,0,0.0,30
+principal,primaire,commune,شفشاون,بني احمد الغربية,22,0,10623,0,0.0,,0,,30
+principal,primaire,commune,شفشاون,بني بوزرة,40,15,15888,7708,48.51460221550856,9.509888990642798,0,0.0,30
+principal,primaire,commune,شفشاون,بني دركول,31,14,13984,6850,48.984553775743706,3.556300282224565,0,0.0,30
+principal,primaire,commune,شفشاون,بني رزين,30,6,16539,2625,15.871576274260837,16.53909888818411,371,14.133333333333333,30
+principal,primaire,commune,شفشاون,بني سلمان,55,10,21413,3972,18.549479288282818,6.129866569156058,0,0.0,30
+principal,primaire,commune,شفشاون,بني سميح,43,10,13918,3572,25.664606983762035,11.505460208273028,739,20.68868980963046,30
+principal,primaire,commune,شفشاون,بني صالح,18,3,10535,1866,17.712387280493594,3.4996958968847967,0,0.0,30
+principal,primaire,commune,شفشاون,بني فغلوم,12,1,9260,1615,17.44060475161987,0.0,0,0.0,30
+principal,primaire,commune,شفشاون,بني منصور,33,9,16660,4903,29.429771908763506,16.171426661683878,0,0.0,30
+principal,primaire,commune,شفشاون,تاسيفت,20,3,6924,1189,17.17215482380127,15.867602926763286,0,0.0,30
+principal,primaire,commune,شفشاون,تزكان,34,2,12287,3661,29.79571905265728,0.6690574167321236,0,0.0,30
+principal,primaire,commune,شفشاون,تلمبوط,30,4,8007,1565,19.545397776945173,2.0672103630416205,0,0.0,30
+principal,primaire,commune,شفشاون,تمروت,28,3,24258,3423,14.110808805342568,13.234969641764385,1137,33.21647677475898,30
+principal,primaire,commune,شفشاون,تنقوب,41,11,8097,2878,35.54402865258738,35.58353016683717,1595,55.42043085476025,30
+principal,primaire,commune,شفشاون,فيفي,20,9,6762,2514,37.17834960070985,11.05702167925202,0,0.0,30
+principal,primaire,commune,شفشاون,لغدير,24,3,6454,538,8.33591571118686,16.127692547854622,0,0.0,30
+principal,primaire,commune,شفشاون,متيوة,35,10,5865,2256,38.46547314578005,23.5579727350847,784,34.751773049645394,30
+principal,primaire,commune,شفشاون,واد ملحة,26,0,12075,0,0.0,,0,,30
+principal,primaire,commune,شفشاون,ووزكان,34,0,12766,0,0.0,,0,,30
+principal,primaire,commune,طنجة - أصيلة,اقواس برييش,11,7,4627,2153,46.53122973849146,6.396220511640168,0,0.0,30
+principal,primaire,commune,طنجة - أصيلة,الساحل الشمالي,13,8,5028,3744,74.46300715990454,10.713890952567201,0,0.0,30
+principal,primaire,commune,طنجة - أصيلة,العوامة,9,5,19052,7298,38.305689691370986,7.446018175520948,0,0.0,30
+principal,primaire,commune,طنجة - أصيلة,المنزلة,19,5,2680,1005,37.5,18.726003907132025,0,0.0,30
+principal,primaire,commune,طنجة - أصيلة,حجر النحل,8,8,25301,25301,100.0,5.393011923910499,0,0.0,30
+principal,primaire,commune,طنجة - أصيلة,حد الغربية,41,12,12835,5109,39.80522010128555,2.742621326257904,0,0.0,30
+principal,primaire,commune,طنجة - أصيلة,دار الشاوي,10,0,2975,0,0.0,,0,,30
+principal,primaire,commune,طنجة - أصيلة,سبت الزينات,17,0,7263,0,0.0,,0,,30
+principal,primaire,commune,طنجة - أصيلة,سيدي اليمني,21,8,9585,5968,62.26395409494001,7.77421702798763,0,0.0,30
+principal,primaire,commune,فحص - انجرة,أنجرة,37,17,13488,7703,57.110023724792406,7.043888392916653,0,0.0,30
+principal,primaire,commune,فحص - انجرة,البحراويين,8,7,15457,14785,95.65245519829203,1.8171974145226413,0,0.0,30
+principal,primaire,commune,فحص - انجرة,القصر الصغير,18,14,16559,13798,83.32628781931275,5.247328109358577,0,0.0,30
+principal,primaire,commune,فحص - انجرة,القصر المجاز,23,11,12642,5899,46.66192058218636,6.05440777761539,0,0.0,30
+principal,primaire,commune,فحص - انجرة,تغرامت,20,13,9305,5918,63.60021493820527,5.764522451784166,0,0.0,30
+principal,primaire,commune,فحص - انجرة,جوامعة,22,0,10036,0,0.0,,0,,30
+principal,primaire,commune,فحص - انجرة,ملوسة,17,11,18188,10124,55.663074554651416,6.241817447932202,0,0.0,30
+principal,primaire,commune,وزان,ابريكشة,26,1,7621,602,7.899225823382758,51.70631456022159,602,100.0,30
+principal,primaire,commune,وزان,ازغيرة,30,0,13415,0,0.0,,0,,30
+principal,primaire,commune,وزان,اسجن,25,2,11479,3093,26.944855823678022,72.8435353255815,3093,100.0,30
+principal,primaire,commune,وزان,امزفرون,17,0,6226,0,0.0,,0,,30
+principal,primaire,commune,وزان,بني كلة,52,0,13551,0,0.0,,0,,30
+principal,primaire,commune,وزان,تروال,29,0,11673,0,0.0,,0,,30
+principal,primaire,commune,وزان,زومي,67,0,31911,0,0.0,,0,,30
+principal,primaire,commune,وزان,سيدي أحمد الشريف,24,0,7913,0,0.0,,0,,30
+principal,primaire,commune,وزان,سيدي بوصبر,20,0,9667,0,0.0,,0,,30
+principal,primaire,commune,وزان,سيدي رضوان,33,0,13791,0,0.0,,0,,30
+principal,primaire,commune,وزان,عين بيضاء,36,0,10359,0,0.0,,0,,30
+principal,primaire,commune,وزان,قلعة بوقرة,25,0,13999,0,0.0,,0,,30
+principal,primaire,commune,وزان,لمجاعرة,31,0,12236,0,0.0,,0,,30
+principal,primaire,commune,وزان,مصمودة,30,0,14594,0,0.0,,0,,30
+principal,primaire,commune,وزان,مقريصات,39,1,7406,207,2.7950310559006213,14.283686194555461,0,0.0,30
+principal,primaire,commune,وزان,ونانة,25,0,12123,0,0.0,,0,,30
+principal,college,province,الحسيمة,,559,0,232362,0,0.0,,0,,30
+principal,college,province,العرائش,,439,0,233041,0,0.0,,0,,30
+principal,college,province,المضيق - الفنيدق,,18,0,12702,0,0.0,,0,,30
+principal,college,province,تطوان,,406,0,171854,0,0.0,,0,,30
+principal,college,province,شفشاون,,792,0,349519,0,0.0,,0,,30
+principal,college,province,طنجة - أصيلة,,149,0,89346,0,0.0,,0,,30
+principal,college,province,فحص - انجرة,,145,0,95675,0,0.0,,0,,30
+principal,college,province,وزان,,509,0,197964,0,0.0,,0,,30
+principal,college,commune,الحسيمة,آيت قمرة,11,0,5129,0,0.0,,0,,30
+principal,college,commune,الحسيمة,أيت يوسف وعلي,10,0,9927,0,0.0,,0,,30
+principal,college,commune,الحسيمة,اربعاء تاوريرت,12,0,3798,0,0.0,,0,,30
+principal,college,commune,الحسيمة,ارواضي,22,0,6838,0,0.0,,0,,30
+principal,college,commune,الحسيمة,ازمورن,8,0,6345,0,0.0,,0,,30
+principal,college,commune,الحسيمة,اساكن,32,0,15144,0,0.0,,0,,30
+principal,college,commune,الحسيمة,النكور,5,0,7720,0,0.0,,0,,30
+principal,college,commune,الحسيمة,امرابطن,14,0,5186,0,0.0,,0,,30
+principal,college,commune,الحسيمة,بني ابشير,22,0,5401,0,0.0,,0,,30
+principal,college,commune,الحسيمة,بني احمد اموكزان,17,0,7580,0,0.0,,0,,30
+principal,college,commune,الحسيمة,بني اكميل,37,0,7741,0,0.0,,0,,30
+principal,college,commune,الحسيمة,بني بوشيبت,23,0,8909,0,0.0,,0,,30
+principal,college,commune,الحسيمة,بني بوفراح,25,0,8387,0,0.0,,0,,30
+principal,college,commune,الحسيمة,بني بونصار,22,0,6495,0,0.0,,0,,30
+principal,college,commune,الحسيمة,بني جميل مكصولين,29,0,7214,0,0.0,,0,,30
+principal,college,commune,الحسيمة,بني حذيفة,7,0,2608,0,0.0,,0,,30
+principal,college,commune,الحسيمة,بني عبد الله,12,0,4866,0,0.0,,0,,30
+principal,college,commune,الحسيمة,بني عمارت,18,0,5580,0,0.0,,0,,30
+principal,college,commune,الحسيمة,تاغزوت,10,0,4116,0,0.0,,0,,30
+principal,college,commune,الحسيمة,تامساوت,20,0,12856,0,0.0,,0,,30
+principal,college,commune,الحسيمة,تيفروين,9,0,3318,0,0.0,,0,,30
+principal,college,commune,الحسيمة,زاوية سيدي عبد القادر,15,0,4150,0,0.0,,0,,30
+principal,college,commune,الحسيمة,زرقت,19,0,5601,0,0.0,,0,,30
+principal,college,commune,الحسيمة,سنادة,31,0,8059,0,0.0,,0,,30
+principal,college,commune,الحسيمة,سيدي بوتميم,15,0,8460,0,0.0,,0,,30
+principal,college,commune,الحسيمة,سيدي بوزينب,16,0,2756,0,0.0,,0,,30
+principal,college,commune,الحسيمة,شقران,14,0,3290,0,0.0,,0,,30
+principal,college,commune,الحسيمة,عبد الغاية السواحل,34,0,24435,0,0.0,,0,,30
+principal,college,commune,الحسيمة,كتامة,21,0,16688,0,0.0,,0,,30
+principal,college,commune,الحسيمة,لوطا,11,0,4408,0,0.0,,0,,30
+principal,college,commune,الحسيمة,مولاي احمد الشريف,18,0,9357,0,0.0,,0,,30
+principal,college,commune,العرائش,أولاد اوشيح,16,0,13408,0,0.0,,0,,30
+principal,college,commune,العرائش,الساحل,18,0,11176,0,0.0,,0,,30
+principal,college,commune,العرائش,السواكن,20,0,12582,0,0.0,,0,,30
+principal,college,commune,العرائش,العوامرة,20,0,38217,0,0.0,,0,,30
+principal,college,commune,العرائش,بني عروس,27,0,7333,0,0.0,,0,,30
+principal,college,commune,العرائش,بني كرفط,23,0,11310,0,0.0,,0,,30
+principal,college,commune,العرائش,بوجديان,28,0,9623,0,0.0,,0,,30
+principal,college,commune,العرائش,تازروت,25,0,5448,0,0.0,,0,,30
+principal,college,commune,العرائش,تطفت,25,0,8657,0,0.0,,0,,30
+principal,college,commune,العرائش,ريصانة الجنوبية,15,0,17878,0,0.0,,0,,30
+principal,college,commune,العرائش,ريصانة الشمالية,23,0,12961,0,0.0,,0,,30
+principal,college,commune,العرائش,زعرورة,19,0,8611,0,0.0,,0,,30
+principal,college,commune,العرائش,زوادة,26,0,25286,0,0.0,,0,,30
+principal,college,commune,العرائش,سوق الطلبة,25,0,12854,0,0.0,,0,,30
+principal,college,commune,العرائش,سوق القلة,63,0,13590,0,0.0,,0,,30
+principal,college,commune,العرائش,عياشة,41,0,6925,0,0.0,,0,,30
+principal,college,commune,العرائش,قصر بجير,25,0,17182,0,0.0,,0,,30
+principal,college,commune,المضيق - الفنيدق,بليونش,5,0,4593,0,0.0,,0,,30
+principal,college,commune,المضيق - الفنيدق,عليين,13,0,8109,0,0.0,,0,,30
+principal,college,commune,تطوان,أزلا,18,0,22985,0,0.0,,0,,30
+principal,college,commune,تطوان,أولاد علي منصور,13,0,4683,0,0.0,,0,,30
+principal,college,commune,تطوان,الحمراء,15,0,11877,0,0.0,,0,,30
+principal,college,commune,تطوان,الخروب,10,0,2099,0,0.0,,0,,30
+principal,college,commune,تطوان,الزيتون,17,0,13472,0,0.0,,0,,30
+principal,college,commune,تطوان,الزينات,14,0,8214,0,0.0,,0,,30
+principal,college,commune,تطوان,السحتريين,21,0,8733,0,0.0,,0,,30
+principal,college,commune,تطوان,الملاليين,10,0,10874,0,0.0,,0,,30
+principal,college,commune,تطوان,الواد,28,0,10875,0,0.0,,0,,30
+principal,college,commune,تطوان,بغاغزة,25,0,6238,0,0.0,,0,,30
+principal,college,commune,تطوان,بني حرشن,44,0,6423,0,0.0,,0,,30
+principal,college,commune,تطوان,بني سعيد,35,0,10465,0,0.0,,0,,30
+principal,college,commune,تطوان,بني ليت,7,0,5004,0,0.0,,0,,30
+principal,college,commune,تطوان,بني يدر,27,0,4659,0,0.0,,0,,30
+principal,college,commune,تطوان,جبل لحبيب,14,0,2632,0,0.0,,0,,30
+principal,college,commune,تطوان,دار بني قريش,4,0,6002,0,0.0,,0,,30
+principal,college,commune,تطوان,زاوية سيدي قاسم,55,0,12851,0,0.0,,0,,30
+principal,college,commune,تطوان,سوق القديم,21,0,8699,0,0.0,,0,,30
+principal,college,commune,تطوان,صدينة,13,0,7619,0,0.0,,0,,30
+principal,college,commune,تطوان,عين لحصن,15,0,7450,0,0.0,,0,,30
+principal,college,commune,شفشاون,اسطيحة,35,0,10896,0,0.0,,0,,30
+principal,college,commune,شفشاون,الدردارة,36,0,11276,0,0.0,,0,,30
+principal,college,commune,شفشاون,المنصورة,27,0,13526,0,0.0,,0,,30
+principal,college,commune,شفشاون,امتار,28,0,8568,0,0.0,,0,,30
+principal,college,commune,شفشاون,اونان,24,0,19494,0,0.0,,0,,30
+principal,college,commune,شفشاون,باب برد,30,0,18795,0,0.0,,0,,30
+principal,college,commune,شفشاون,باب تازة,20,0,23849,0,0.0,,0,,30
+principal,college,commune,شفشاون,بني احمد الشرقية,16,0,10800,0,0.0,,0,,30
+principal,college,commune,شفشاون,بني احمد الغربية,22,0,10623,0,0.0,,0,,30
+principal,college,commune,شفشاون,بني بوزرة,40,0,15888,0,0.0,,0,,30
+principal,college,commune,شفشاون,بني دركول,31,0,13984,0,0.0,,0,,30
+principal,college,commune,شفشاون,بني رزين,30,0,16539,0,0.0,,0,,30
+principal,college,commune,شفشاون,بني سلمان,55,0,21413,0,0.0,,0,,30
+principal,college,commune,شفشاون,بني سميح,43,0,13918,0,0.0,,0,,30
+principal,college,commune,شفشاون,بني صالح,18,0,10535,0,0.0,,0,,30
+principal,college,commune,شفشاون,بني فغلوم,12,0,9260,0,0.0,,0,,30
+principal,college,commune,شفشاون,بني منصور,33,0,16660,0,0.0,,0,,30
+principal,college,commune,شفشاون,تاسيفت,20,0,6924,0,0.0,,0,,30
+principal,college,commune,شفشاون,تزكان,34,0,12287,0,0.0,,0,,30
+principal,college,commune,شفشاون,تلمبوط,30,0,8007,0,0.0,,0,,30
+principal,college,commune,شفشاون,تمروت,28,0,24258,0,0.0,,0,,30
+principal,college,commune,شفشاون,تنقوب,41,0,8097,0,0.0,,0,,30
+principal,college,commune,شفشاون,فيفي,20,0,6762,0,0.0,,0,,30
+principal,college,commune,شفشاون,لغدير,24,0,6454,0,0.0,,0,,30
+principal,college,commune,شفشاون,متيوة,35,0,5865,0,0.0,,0,,30
+principal,college,commune,شفشاون,واد ملحة,26,0,12075,0,0.0,,0,,30
+principal,college,commune,شفشاون,ووزكان,34,0,12766,0,0.0,,0,,30
+principal,college,commune,طنجة - أصيلة,اقواس برييش,11,0,4627,0,0.0,,0,,30
+principal,college,commune,طنجة - أصيلة,الساحل الشمالي,13,0,5028,0,0.0,,0,,30
+principal,college,commune,طنجة - أصيلة,العوامة,9,0,19052,0,0.0,,0,,30
+principal,college,commune,طنجة - أصيلة,المنزلة,19,0,2680,0,0.0,,0,,30
+principal,college,commune,طنجة - أصيلة,حجر النحل,8,0,25301,0,0.0,,0,,30
+principal,college,commune,طنجة - أصيلة,حد الغربية,41,0,12835,0,0.0,,0,,30
+principal,college,commune,طنجة - أصيلة,دار الشاوي,10,0,2975,0,0.0,,0,,30
+principal,college,commune,طنجة - أصيلة,سبت الزينات,17,0,7263,0,0.0,,0,,30
+principal,college,commune,طنجة - أصيلة,سيدي اليمني,21,0,9585,0,0.0,,0,,30
+principal,college,commune,فحص - انجرة,أنجرة,37,0,13488,0,0.0,,0,,30
+principal,college,commune,فحص - انجرة,البحراويين,8,0,15457,0,0.0,,0,,30
+principal,college,commune,فحص - انجرة,القصر الصغير,18,0,16559,0,0.0,,0,,30
+principal,college,commune,فحص - انجرة,القصر المجاز,23,0,12642,0,0.0,,0,,30
+principal,college,commune,فحص - انجرة,تغرامت,20,0,9305,0,0.0,,0,,30
+principal,college,commune,فحص - انجرة,جوامعة,22,0,10036,0,0.0,,0,,30
+principal,college,commune,فحص - انجرة,ملوسة,17,0,18188,0,0.0,,0,,30
+principal,college,commune,وزان,ابريكشة,26,0,7621,0,0.0,,0,,30
+principal,college,commune,وزان,ازغيرة,30,0,13415,0,0.0,,0,,30
+principal,college,commune,وزان,اسجن,25,0,11479,0,0.0,,0,,30
+principal,college,commune,وزان,امزفرون,17,0,6226,0,0.0,,0,,30
+principal,college,commune,وزان,بني كلة,52,0,13551,0,0.0,,0,,30
+principal,college,commune,وزان,تروال,29,0,11673,0,0.0,,0,,30
+principal,college,commune,وزان,زومي,67,0,31911,0,0.0,,0,,30
+principal,college,commune,وزان,سيدي أحمد الشريف,24,0,7913,0,0.0,,0,,30
+principal,college,commune,وزان,سيدي بوصبر,20,0,9667,0,0.0,,0,,30
+principal,college,commune,وزان,سيدي رضوان,33,0,13791,0,0.0,,0,,30
+principal,college,commune,وزان,عين بيضاء,36,0,10359,0,0.0,,0,,30
+principal,college,commune,وزان,قلعة بوقرة,25,0,13999,0,0.0,,0,,30
+principal,college,commune,وزان,لمجاعرة,31,0,12236,0,0.0,,0,,30
+principal,college,commune,وزان,مصمودة,30,0,14594,0,0.0,,0,,30
+principal,college,commune,وزان,مقريصات,39,0,7406,0,0.0,,0,,30
+principal,college,commune,وزان,ونانة,25,0,12123,0,0.0,,0,,30
+principal,lycee,province,الحسيمة,,559,0,232362,0,0.0,,0,,30
+principal,lycee,province,العرائش,,439,0,233041,0,0.0,,0,,30
+principal,lycee,province,المضيق - الفنيدق,,18,0,12702,0,0.0,,0,,30
+principal,lycee,province,تطوان,,406,0,171854,0,0.0,,0,,30
+principal,lycee,province,شفشاون,,792,0,349519,0,0.0,,0,,30
+principal,lycee,province,طنجة - أصيلة,,149,0,89346,0,0.0,,0,,30
+principal,lycee,province,فحص - انجرة,,145,0,95675,0,0.0,,0,,30
+principal,lycee,province,وزان,,509,0,197964,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,آيت قمرة,11,0,5129,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,أيت يوسف وعلي,10,0,9927,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,اربعاء تاوريرت,12,0,3798,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,ارواضي,22,0,6838,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,ازمورن,8,0,6345,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,اساكن,32,0,15144,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,النكور,5,0,7720,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,امرابطن,14,0,5186,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,بني ابشير,22,0,5401,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,بني احمد اموكزان,17,0,7580,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,بني اكميل,37,0,7741,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,بني بوشيبت,23,0,8909,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,بني بوفراح,25,0,8387,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,بني بونصار,22,0,6495,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,بني جميل مكصولين,29,0,7214,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,بني حذيفة,7,0,2608,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,بني عبد الله,12,0,4866,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,بني عمارت,18,0,5580,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,تاغزوت,10,0,4116,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,تامساوت,20,0,12856,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,تيفروين,9,0,3318,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,زاوية سيدي عبد القادر,15,0,4150,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,زرقت,19,0,5601,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,سنادة,31,0,8059,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,سيدي بوتميم,15,0,8460,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,سيدي بوزينب,16,0,2756,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,شقران,14,0,3290,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,عبد الغاية السواحل,34,0,24435,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,كتامة,21,0,16688,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,لوطا,11,0,4408,0,0.0,,0,,30
+principal,lycee,commune,الحسيمة,مولاي احمد الشريف,18,0,9357,0,0.0,,0,,30
+principal,lycee,commune,العرائش,أولاد اوشيح,16,0,13408,0,0.0,,0,,30
+principal,lycee,commune,العرائش,الساحل,18,0,11176,0,0.0,,0,,30
+principal,lycee,commune,العرائش,السواكن,20,0,12582,0,0.0,,0,,30
+principal,lycee,commune,العرائش,العوامرة,20,0,38217,0,0.0,,0,,30
+principal,lycee,commune,العرائش,بني عروس,27,0,7333,0,0.0,,0,,30
+principal,lycee,commune,العرائش,بني كرفط,23,0,11310,0,0.0,,0,,30
+principal,lycee,commune,العرائش,بوجديان,28,0,9623,0,0.0,,0,,30
+principal,lycee,commune,العرائش,تازروت,25,0,5448,0,0.0,,0,,30
+principal,lycee,commune,العرائش,تطفت,25,0,8657,0,0.0,,0,,30
+principal,lycee,commune,العرائش,ريصانة الجنوبية,15,0,17878,0,0.0,,0,,30
+principal,lycee,commune,العرائش,ريصانة الشمالية,23,0,12961,0,0.0,,0,,30
+principal,lycee,commune,العرائش,زعرورة,19,0,8611,0,0.0,,0,,30
+principal,lycee,commune,العرائش,زوادة,26,0,25286,0,0.0,,0,,30
+principal,lycee,commune,العرائش,سوق الطلبة,25,0,12854,0,0.0,,0,,30
+principal,lycee,commune,العرائش,سوق القلة,63,0,13590,0,0.0,,0,,30
+principal,lycee,commune,العرائش,عياشة,41,0,6925,0,0.0,,0,,30
+principal,lycee,commune,العرائش,قصر بجير,25,0,17182,0,0.0,,0,,30
+principal,lycee,commune,المضيق - الفنيدق,بليونش,5,0,4593,0,0.0,,0,,30
+principal,lycee,commune,المضيق - الفنيدق,عليين,13,0,8109,0,0.0,,0,,30
+principal,lycee,commune,تطوان,أزلا,18,0,22985,0,0.0,,0,,30
+principal,lycee,commune,تطوان,أولاد علي منصور,13,0,4683,0,0.0,,0,,30
+principal,lycee,commune,تطوان,الحمراء,15,0,11877,0,0.0,,0,,30
+principal,lycee,commune,تطوان,الخروب,10,0,2099,0,0.0,,0,,30
+principal,lycee,commune,تطوان,الزيتون,17,0,13472,0,0.0,,0,,30
+principal,lycee,commune,تطوان,الزينات,14,0,8214,0,0.0,,0,,30
+principal,lycee,commune,تطوان,السحتريين,21,0,8733,0,0.0,,0,,30
+principal,lycee,commune,تطوان,الملاليين,10,0,10874,0,0.0,,0,,30
+principal,lycee,commune,تطوان,الواد,28,0,10875,0,0.0,,0,,30
+principal,lycee,commune,تطوان,بغاغزة,25,0,6238,0,0.0,,0,,30
+principal,lycee,commune,تطوان,بني حرشن,44,0,6423,0,0.0,,0,,30
+principal,lycee,commune,تطوان,بني سعيد,35,0,10465,0,0.0,,0,,30
+principal,lycee,commune,تطوان,بني ليت,7,0,5004,0,0.0,,0,,30
+principal,lycee,commune,تطوان,بني يدر,27,0,4659,0,0.0,,0,,30
+principal,lycee,commune,تطوان,جبل لحبيب,14,0,2632,0,0.0,,0,,30
+principal,lycee,commune,تطوان,دار بني قريش,4,0,6002,0,0.0,,0,,30
+principal,lycee,commune,تطوان,زاوية سيدي قاسم,55,0,12851,0,0.0,,0,,30
+principal,lycee,commune,تطوان,سوق القديم,21,0,8699,0,0.0,,0,,30
+principal,lycee,commune,تطوان,صدينة,13,0,7619,0,0.0,,0,,30
+principal,lycee,commune,تطوان,عين لحصن,15,0,7450,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,اسطيحة,35,0,10896,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,الدردارة,36,0,11276,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,المنصورة,27,0,13526,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,امتار,28,0,8568,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,اونان,24,0,19494,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,باب برد,30,0,18795,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,باب تازة,20,0,23849,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,بني احمد الشرقية,16,0,10800,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,بني احمد الغربية,22,0,10623,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,بني بوزرة,40,0,15888,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,بني دركول,31,0,13984,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,بني رزين,30,0,16539,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,بني سلمان,55,0,21413,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,بني سميح,43,0,13918,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,بني صالح,18,0,10535,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,بني فغلوم,12,0,9260,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,بني منصور,33,0,16660,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,تاسيفت,20,0,6924,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,تزكان,34,0,12287,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,تلمبوط,30,0,8007,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,تمروت,28,0,24258,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,تنقوب,41,0,8097,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,فيفي,20,0,6762,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,لغدير,24,0,6454,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,متيوة,35,0,5865,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,واد ملحة,26,0,12075,0,0.0,,0,,30
+principal,lycee,commune,شفشاون,ووزكان,34,0,12766,0,0.0,,0,,30
+principal,lycee,commune,طنجة - أصيلة,اقواس برييش,11,0,4627,0,0.0,,0,,30
+principal,lycee,commune,طنجة - أصيلة,الساحل الشمالي,13,0,5028,0,0.0,,0,,30
+principal,lycee,commune,طنجة - أصيلة,العوامة,9,0,19052,0,0.0,,0,,30
+principal,lycee,commune,طنجة - أصيلة,المنزلة,19,0,2680,0,0.0,,0,,30
+principal,lycee,commune,طنجة - أصيلة,حجر النحل,8,0,25301,0,0.0,,0,,30
+principal,lycee,commune,طنجة - أصيلة,حد الغربية,41,0,12835,0,0.0,,0,,30
+principal,lycee,commune,طنجة - أصيلة,دار الشاوي,10,0,2975,0,0.0,,0,,30
+principal,lycee,commune,طنجة - أصيلة,سبت الزينات,17,0,7263,0,0.0,,0,,30
+principal,lycee,commune,طنجة - أصيلة,سيدي اليمني,21,0,9585,0,0.0,,0,,30
+principal,lycee,commune,فحص - انجرة,أنجرة,37,0,13488,0,0.0,,0,,30
+principal,lycee,commune,فحص - انجرة,البحراويين,8,0,15457,0,0.0,,0,,30
+principal,lycee,commune,فحص - انجرة,القصر الصغير,18,0,16559,0,0.0,,0,,30
+principal,lycee,commune,فحص - انجرة,القصر المجاز,23,0,12642,0,0.0,,0,,30
+principal,lycee,commune,فحص - انجرة,تغرامت,20,0,9305,0,0.0,,0,,30
+principal,lycee,commune,فحص - انجرة,جوامعة,22,0,10036,0,0.0,,0,,30
+principal,lycee,commune,فحص - انجرة,ملوسة,17,0,18188,0,0.0,,0,,30
+principal,lycee,commune,وزان,ابريكشة,26,0,7621,0,0.0,,0,,30
+principal,lycee,commune,وزان,ازغيرة,30,0,13415,0,0.0,,0,,30
+principal,lycee,commune,وزان,اسجن,25,0,11479,0,0.0,,0,,30
+principal,lycee,commune,وزان,امزفرون,17,0,6226,0,0.0,,0,,30
+principal,lycee,commune,وزان,بني كلة,52,0,13551,0,0.0,,0,,30
+principal,lycee,commune,وزان,تروال,29,0,11673,0,0.0,,0,,30
+principal,lycee,commune,وزان,زومي,67,0,31911,0,0.0,,0,,30
+principal,lycee,commune,وزان,سيدي أحمد الشريف,24,0,7913,0,0.0,,0,,30
+principal,lycee,commune,وزان,سيدي بوصبر,20,0,9667,0,0.0,,0,,30
+principal,lycee,commune,وزان,سيدي رضوان,33,0,13791,0,0.0,,0,,30
+principal,lycee,commune,وزان,عين بيضاء,36,0,10359,0,0.0,,0,,30
+principal,lycee,commune,وزان,قلعة بوقرة,25,0,13999,0,0.0,,0,,30
+principal,lycee,commune,وزان,لمجاعرة,31,0,12236,0,0.0,,0,,30
+principal,lycee,commune,وزان,مصمودة,30,0,14594,0,0.0,,0,,30
+principal,lycee,commune,وزان,مقريصات,39,0,7406,0,0.0,,0,,30
+principal,lycee,commune,وزان,ونانة,25,0,12123,0,0.0,,0,,30
+principal,sante,province,الحسيمة,,559,0,232362,0,0.0,,0,,30
+principal,sante,province,العرائش,,439,0,233041,0,0.0,,0,,30
+principal,sante,province,المضيق - الفنيدق,,18,0,12702,0,0.0,,0,,30
+principal,sante,province,تطوان,,406,0,171854,0,0.0,,0,,30
+principal,sante,province,شفشاون,,792,0,349519,0,0.0,,0,,30
+principal,sante,province,طنجة - أصيلة,,149,0,89346,0,0.0,,0,,30
+principal,sante,province,فحص - انجرة,,145,0,95675,0,0.0,,0,,30
+principal,sante,province,وزان,,509,0,197964,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,آيت قمرة,11,0,5129,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,أيت يوسف وعلي,10,0,9927,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,اربعاء تاوريرت,12,0,3798,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,ارواضي,22,0,6838,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,ازمورن,8,0,6345,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,اساكن,32,0,15144,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,النكور,5,0,7720,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,امرابطن,14,0,5186,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,بني ابشير,22,0,5401,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,بني احمد اموكزان,17,0,7580,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,بني اكميل,37,0,7741,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,بني بوشيبت,23,0,8909,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,بني بوفراح,25,0,8387,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,بني بونصار,22,0,6495,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,بني جميل مكصولين,29,0,7214,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,بني حذيفة,7,0,2608,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,بني عبد الله,12,0,4866,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,بني عمارت,18,0,5580,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,تاغزوت,10,0,4116,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,تامساوت,20,0,12856,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,تيفروين,9,0,3318,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,زاوية سيدي عبد القادر,15,0,4150,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,زرقت,19,0,5601,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,سنادة,31,0,8059,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,سيدي بوتميم,15,0,8460,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,سيدي بوزينب,16,0,2756,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,شقران,14,0,3290,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,عبد الغاية السواحل,34,0,24435,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,كتامة,21,0,16688,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,لوطا,11,0,4408,0,0.0,,0,,30
+principal,sante,commune,الحسيمة,مولاي احمد الشريف,18,0,9357,0,0.0,,0,,30
+principal,sante,commune,العرائش,أولاد اوشيح,16,0,13408,0,0.0,,0,,30
+principal,sante,commune,العرائش,الساحل,18,0,11176,0,0.0,,0,,30
+principal,sante,commune,العرائش,السواكن,20,0,12582,0,0.0,,0,,30
+principal,sante,commune,العرائش,العوامرة,20,0,38217,0,0.0,,0,,30
+principal,sante,commune,العرائش,بني عروس,27,0,7333,0,0.0,,0,,30
+principal,sante,commune,العرائش,بني كرفط,23,0,11310,0,0.0,,0,,30
+principal,sante,commune,العرائش,بوجديان,28,0,9623,0,0.0,,0,,30
+principal,sante,commune,العرائش,تازروت,25,0,5448,0,0.0,,0,,30
+principal,sante,commune,العرائش,تطفت,25,0,8657,0,0.0,,0,,30
+principal,sante,commune,العرائش,ريصانة الجنوبية,15,0,17878,0,0.0,,0,,30
+principal,sante,commune,العرائش,ريصانة الشمالية,23,0,12961,0,0.0,,0,,30
+principal,sante,commune,العرائش,زعرورة,19,0,8611,0,0.0,,0,,30
+principal,sante,commune,العرائش,زوادة,26,0,25286,0,0.0,,0,,30
+principal,sante,commune,العرائش,سوق الطلبة,25,0,12854,0,0.0,,0,,30
+principal,sante,commune,العرائش,سوق القلة,63,0,13590,0,0.0,,0,,30
+principal,sante,commune,العرائش,عياشة,41,0,6925,0,0.0,,0,,30
+principal,sante,commune,العرائش,قصر بجير,25,0,17182,0,0.0,,0,,30
+principal,sante,commune,المضيق - الفنيدق,بليونش,5,0,4593,0,0.0,,0,,30
+principal,sante,commune,المضيق - الفنيدق,عليين,13,0,8109,0,0.0,,0,,30
+principal,sante,commune,تطوان,أزلا,18,0,22985,0,0.0,,0,,30
+principal,sante,commune,تطوان,أولاد علي منصور,13,0,4683,0,0.0,,0,,30
+principal,sante,commune,تطوان,الحمراء,15,0,11877,0,0.0,,0,,30
+principal,sante,commune,تطوان,الخروب,10,0,2099,0,0.0,,0,,30
+principal,sante,commune,تطوان,الزيتون,17,0,13472,0,0.0,,0,,30
+principal,sante,commune,تطوان,الزينات,14,0,8214,0,0.0,,0,,30
+principal,sante,commune,تطوان,السحتريين,21,0,8733,0,0.0,,0,,30
+principal,sante,commune,تطوان,الملاليين,10,0,10874,0,0.0,,0,,30
+principal,sante,commune,تطوان,الواد,28,0,10875,0,0.0,,0,,30
+principal,sante,commune,تطوان,بغاغزة,25,0,6238,0,0.0,,0,,30
+principal,sante,commune,تطوان,بني حرشن,44,0,6423,0,0.0,,0,,30
+principal,sante,commune,تطوان,بني سعيد,35,0,10465,0,0.0,,0,,30
+principal,sante,commune,تطوان,بني ليت,7,0,5004,0,0.0,,0,,30
+principal,sante,commune,تطوان,بني يدر,27,0,4659,0,0.0,,0,,30
+principal,sante,commune,تطوان,جبل لحبيب,14,0,2632,0,0.0,,0,,30
+principal,sante,commune,تطوان,دار بني قريش,4,0,6002,0,0.0,,0,,30
+principal,sante,commune,تطوان,زاوية سيدي قاسم,55,0,12851,0,0.0,,0,,30
+principal,sante,commune,تطوان,سوق القديم,21,0,8699,0,0.0,,0,,30
+principal,sante,commune,تطوان,صدينة,13,0,7619,0,0.0,,0,,30
+principal,sante,commune,تطوان,عين لحصن,15,0,7450,0,0.0,,0,,30
+principal,sante,commune,شفشاون,اسطيحة,35,0,10896,0,0.0,,0,,30
+principal,sante,commune,شفشاون,الدردارة,36,0,11276,0,0.0,,0,,30
+principal,sante,commune,شفشاون,المنصورة,27,0,13526,0,0.0,,0,,30
+principal,sante,commune,شفشاون,امتار,28,0,8568,0,0.0,,0,,30
+principal,sante,commune,شفشاون,اونان,24,0,19494,0,0.0,,0,,30
+principal,sante,commune,شفشاون,باب برد,30,0,18795,0,0.0,,0,,30
+principal,sante,commune,شفشاون,باب تازة,20,0,23849,0,0.0,,0,,30
+principal,sante,commune,شفشاون,بني احمد الشرقية,16,0,10800,0,0.0,,0,,30
+principal,sante,commune,شفشاون,بني احمد الغربية,22,0,10623,0,0.0,,0,,30
+principal,sante,commune,شفشاون,بني بوزرة,40,0,15888,0,0.0,,0,,30
+principal,sante,commune,شفشاون,بني دركول,31,0,13984,0,0.0,,0,,30
+principal,sante,commune,شفشاون,بني رزين,30,0,16539,0,0.0,,0,,30
+principal,sante,commune,شفشاون,بني سلمان,55,0,21413,0,0.0,,0,,30
+principal,sante,commune,شفشاون,بني سميح,43,0,13918,0,0.0,,0,,30
+principal,sante,commune,شفشاون,بني صالح,18,0,10535,0,0.0,,0,,30
+principal,sante,commune,شفشاون,بني فغلوم,12,0,9260,0,0.0,,0,,30
+principal,sante,commune,شفشاون,بني منصور,33,0,16660,0,0.0,,0,,30
+principal,sante,commune,شفشاون,تاسيفت,20,0,6924,0,0.0,,0,,30
+principal,sante,commune,شفشاون,تزكان,34,0,12287,0,0.0,,0,,30
+principal,sante,commune,شفشاون,تلمبوط,30,0,8007,0,0.0,,0,,30
+principal,sante,commune,شفشاون,تمروت,28,0,24258,0,0.0,,0,,30
+principal,sante,commune,شفشاون,تنقوب,41,0,8097,0,0.0,,0,,30
+principal,sante,commune,شفشاون,فيفي,20,0,6762,0,0.0,,0,,30
+principal,sante,commune,شفشاون,لغدير,24,0,6454,0,0.0,,0,,30
+principal,sante,commune,شفشاون,متيوة,35,0,5865,0,0.0,,0,,30
+principal,sante,commune,شفشاون,واد ملحة,26,0,12075,0,0.0,,0,,30
+principal,sante,commune,شفشاون,ووزكان,34,0,12766,0,0.0,,0,,30
+principal,sante,commune,طنجة - أصيلة,اقواس برييش,11,0,4627,0,0.0,,0,,30
+principal,sante,commune,طنجة - أصيلة,الساحل الشمالي,13,0,5028,0,0.0,,0,,30
+principal,sante,commune,طنجة - أصيلة,العوامة,9,0,19052,0,0.0,,0,,30
+principal,sante,commune,طنجة - أصيلة,المنزلة,19,0,2680,0,0.0,,0,,30
+principal,sante,commune,طنجة - أصيلة,حجر النحل,8,0,25301,0,0.0,,0,,30
+principal,sante,commune,طنجة - أصيلة,حد الغربية,41,0,12835,0,0.0,,0,,30
+principal,sante,commune,طنجة - أصيلة,دار الشاوي,10,0,2975,0,0.0,,0,,30
+principal,sante,commune,طنجة - أصيلة,سبت الزينات,17,0,7263,0,0.0,,0,,30
+principal,sante,commune,طنجة - أصيلة,سيدي اليمني,21,0,9585,0,0.0,,0,,30
+principal,sante,commune,فحص - انجرة,أنجرة,37,0,13488,0,0.0,,0,,30
+principal,sante,commune,فحص - انجرة,البحراويين,8,0,15457,0,0.0,,0,,30
+principal,sante,commune,فحص - انجرة,القصر الصغير,18,0,16559,0,0.0,,0,,30
+principal,sante,commune,فحص - انجرة,القصر المجاز,23,0,12642,0,0.0,,0,,30
+principal,sante,commune,فحص - انجرة,تغرامت,20,0,9305,0,0.0,,0,,30
+principal,sante,commune,فحص - انجرة,جوامعة,22,0,10036,0,0.0,,0,,30
+principal,sante,commune,فحص - انجرة,ملوسة,17,0,18188,0,0.0,,0,,30
+principal,sante,commune,وزان,ابريكشة,26,0,7621,0,0.0,,0,,30
+principal,sante,commune,وزان,ازغيرة,30,0,13415,0,0.0,,0,,30
+principal,sante,commune,وزان,اسجن,25,0,11479,0,0.0,,0,,30
+principal,sante,commune,وزان,امزفرون,17,0,6226,0,0.0,,0,,30
+principal,sante,commune,وزان,بني كلة,52,0,13551,0,0.0,,0,,30
+principal,sante,commune,وزان,تروال,29,0,11673,0,0.0,,0,,30
+principal,sante,commune,وزان,زومي,67,0,31911,0,0.0,,0,,30
+principal,sante,commune,وزان,سيدي أحمد الشريف,24,0,7913,0,0.0,,0,,30
+principal,sante,commune,وزان,سيدي بوصبر,20,0,9667,0,0.0,,0,,30
+principal,sante,commune,وزان,سيدي رضوان,33,0,13791,0,0.0,,0,,30
+principal,sante,commune,وزان,عين بيضاء,36,0,10359,0,0.0,,0,,30
+principal,sante,commune,وزان,قلعة بوقرة,25,0,13999,0,0.0,,0,,30
+principal,sante,commune,وزان,لمجاعرة,31,0,12236,0,0.0,,0,,30
+principal,sante,commune,وزان,مصمودة,30,0,14594,0,0.0,,0,,30
+principal,sante,commune,وزان,مقريصات,39,0,7406,0,0.0,,0,,30
+principal,sante,commune,وزان,ونانة,25,0,12123,0,0.0,,0,,30
+principal,clinique_osm,province,الحسيمة,,559,125,232362,71663,30.841101384908033,161.71664417996215,71663,100.0,30
+principal,clinique_osm,province,العرائش,,439,113,233041,84567,36.28846426165353,71.06508097652507,84567,100.0,30
+principal,clinique_osm,province,المضيق - الفنيدق,,18,5,12702,4622,36.38797039836246,23.393425648539328,2044,44.22327996538295,30
+principal,clinique_osm,province,تطوان,,406,87,171854,44583,25.942369685896168,45.84063614343534,37580,84.29221900724491,30
+principal,clinique_osm,province,شفشاون,,792,161,349519,83836,23.986106620813175,68.16573459680399,71418,85.18774750703754,30
+principal,clinique_osm,province,طنجة - أصيلة,,149,53,89346,50578,56.60913751035301,27.507921509708858,18324,36.22919055715924,30
+principal,clinique_osm,province,فحص - انجرة,,145,73,95675,58227,60.85915860987719,25.743416590920823,20391,35.01983615848318,30
+principal,clinique_osm,province,وزان,,509,4,197964,3902,1.9710654462427513,76.11375026935069,3902,100.0,30
+principal,clinique_osm,commune,الحسيمة,آيت قمرة,11,7,5129,4288,83.60304152856307,189.748686313718,4288,100.0,30
+principal,clinique_osm,commune,الحسيمة,أيت يوسف وعلي,10,5,9927,6359,64.05762063060341,204.43606139432956,6359,100.0,30
+principal,clinique_osm,commune,الحسيمة,اربعاء تاوريرت,12,3,3798,1035,27.251184834123222,242.2355502021496,1035,100.0,30
+principal,clinique_osm,commune,الحسيمة,ارواضي,22,5,6838,1674,24.480842351564785,182.525495001449,1674,100.0,30
+principal,clinique_osm,commune,الحسيمة,ازمورن,8,2,6345,2189,34.499605988967694,207.38895949592455,2189,100.0,30
+principal,clinique_osm,commune,الحسيمة,اساكن,32,4,15144,3858,25.47543581616482,112.87746518182185,3858,100.0,30
+principal,clinique_osm,commune,الحسيمة,النكور,5,0,7720,0,0.0,,0,,30
+principal,clinique_osm,commune,الحسيمة,امرابطن,14,0,5186,0,0.0,,0,,30
+principal,clinique_osm,commune,الحسيمة,بني ابشير,22,7,5401,1763,32.64210331420107,200.3102856791639,1763,100.0,30
+principal,clinique_osm,commune,الحسيمة,بني احمد اموكزان,17,2,7580,1537,20.277044854881268,179.13521476403696,1537,100.0,30
+principal,clinique_osm,commune,الحسيمة,بني اكميل,37,0,7741,0,0.0,,0,,30
+principal,clinique_osm,commune,الحسيمة,بني بوشيبت,23,2,8909,530,5.949040296329555,207.68471140880015,530,100.0,30
+principal,clinique_osm,commune,الحسيمة,بني بوفراح,25,8,8387,2237,26.672230833432693,163.08313703646797,2237,100.0,30
+principal,clinique_osm,commune,الحسيمة,بني بونصار,22,6,6495,1093,16.828329484218628,163.97429947679896,1093,100.0,30
+principal,clinique_osm,commune,الحسيمة,بني جميل مكصولين,29,15,7214,3663,50.77626836706404,153.4335882577778,3663,100.0,30
+principal,clinique_osm,commune,الحسيمة,بني حذيفة,7,4,2608,1416,54.29447852760736,166.59813198589097,1416,100.0,30
+principal,clinique_osm,commune,الحسيمة,بني عبد الله,12,5,4866,1589,32.65515824085491,186.12877883624822,1589,100.0,30
+principal,clinique_osm,commune,الحسيمة,بني عمارت,18,0,5580,0,0.0,,0,,30
+principal,clinique_osm,commune,الحسيمة,تاغزوت,10,4,4116,2085,50.65597667638484,204.46336469672173,2085,100.0,30
+principal,clinique_osm,commune,الحسيمة,تامساوت,20,0,12856,0,0.0,,0,,30
+principal,clinique_osm,commune,الحسيمة,تيفروين,9,3,3318,1736,52.32067510548523,215.86877431713344,1736,100.0,30
+principal,clinique_osm,commune,الحسيمة,زاوية سيدي عبد القادر,15,4,4150,1038,25.012048192771083,200.79588004131733,1038,100.0,30
+principal,clinique_osm,commune,الحسيمة,زرقت,19,4,5601,926,16.532762006784502,162.69263561286286,926,100.0,30
+principal,clinique_osm,commune,الحسيمة,سنادة,31,0,8059,0,0.0,,0,,30
+principal,clinique_osm,commune,الحسيمة,سيدي بوتميم,15,9,8460,5875,69.44444444444444,154.40960016478198,5875,100.0,30
+principal,clinique_osm,commune,الحسيمة,سيدي بوزينب,16,5,2756,1214,44.049346879535555,200.4078481871334,1214,100.0,30
+principal,clinique_osm,commune,الحسيمة,شقران,14,0,3290,0,0.0,,0,,30
+principal,clinique_osm,commune,الحسيمة,عبد الغاية السواحل,34,8,24435,9047,37.02475956619603,144.07232347401157,9047,100.0,30
+principal,clinique_osm,commune,الحسيمة,كتامة,21,9,16688,11834,70.91323106423778,122.94125010217832,11834,100.0,30
+principal,clinique_osm,commune,الحسيمة,لوطا,11,0,4408,0,0.0,,0,,30
+principal,clinique_osm,commune,الحسيمة,مولاي احمد الشريف,18,4,9357,4677,49.983969220904136,124.98536647735489,4677,100.0,30
+principal,clinique_osm,commune,العرائش,أولاد اوشيح,16,9,13408,8159,60.85173031026253,75.87007008182309,8159,100.0,30
+principal,clinique_osm,commune,العرائش,الساحل,18,0,11176,0,0.0,,0,,30
+principal,clinique_osm,commune,العرائش,السواكن,20,8,12582,5760,45.779685264663804,69.29955413283048,5760,100.0,30
+principal,clinique_osm,commune,العرائش,العوامرة,20,8,38217,23426,61.29732841405657,64.19238808308832,23426,100.0,30
+principal,clinique_osm,commune,العرائش,بني عروس,27,10,7333,2571,35.06068457657166,88.26898196578756,2571,100.0,30
+principal,clinique_osm,commune,العرائش,بني كرفط,23,0,11310,0,0.0,,0,,30
+principal,clinique_osm,commune,العرائش,بوجديان,28,0,9623,0,0.0,,0,,30
+principal,clinique_osm,commune,العرائش,تازروت,25,5,5448,1006,18.465491923641704,65.33561724170941,1006,100.0,30
+principal,clinique_osm,commune,العرائش,تطفت,25,13,8657,4890,56.48608062839321,99.49509441656878,4890,100.0,30
+principal,clinique_osm,commune,العرائش,ريصانة الجنوبية,15,3,17878,5994,33.527240183465715,64.69456563436974,5994,100.0,30
+principal,clinique_osm,commune,العرائش,ريصانة الشمالية,23,4,12961,5909,45.590618007869764,46.180926886421894,5909,100.0,30
+principal,clinique_osm,commune,العرائش,زعرورة,19,6,8611,3009,34.94367669260249,90.97521006407918,3009,100.0,30
+principal,clinique_osm,commune,العرائش,زوادة,26,9,25286,11005,43.522107094835086,70.8317416340764,11005,100.0,30
+principal,clinique_osm,commune,العرائش,سوق الطلبة,25,3,12854,1341,10.432550178932628,85.90135819269722,1341,100.0,30
+principal,clinique_osm,commune,العرائش,سوق القلة,63,16,13590,4141,30.47093451066961,76.36190910342349,4141,100.0,30
+principal,clinique_osm,commune,العرائش,عياشة,41,11,6925,1836,26.512635379061372,64.64258052887405,1836,100.0,30
+principal,clinique_osm,commune,العرائش,قصر بجير,25,8,17182,5520,32.12664416249564,80.54349255319725,5520,100.0,30
+principal,clinique_osm,commune,المضيق - الفنيدق,بليونش,5,1,4593,2578,56.12889179185717,1.9453702160604351,0,0.0,30
+principal,clinique_osm,commune,المضيق - الفنيدق,عليين,13,4,8109,2044,25.20656061166605,50.44483802864235,2044,100.0,30
+principal,clinique_osm,commune,تطوان,أزلا,18,3,22985,5340,23.232542962801826,46.06908403510264,5340,100.0,30
+principal,clinique_osm,commune,تطوان,أولاد علي منصور,13,0,4683,0,0.0,,0,,30
+principal,clinique_osm,commune,تطوان,الحمراء,15,5,11877,8474,71.34798349751621,27.10544578493159,3819,45.06726457399103,30
+principal,clinique_osm,commune,تطوان,الخروب,10,0,2099,0,0.0,,0,,30
+principal,clinique_osm,commune,تطوان,الزيتون,17,0,13472,0,0.0,,0,,30
+principal,clinique_osm,commune,تطوان,الزينات,14,0,8214,0,0.0,,0,,30
+principal,clinique_osm,commune,تطوان,السحتريين,21,4,8733,3918,44.86430779800756,50.22033701050043,3918,100.0,30
+principal,clinique_osm,commune,تطوان,الملاليين,10,0,10874,0,0.0,,0,,30
+principal,clinique_osm,commune,تطوان,الواد,28,5,10875,1858,17.085057471264367,21.58125425529051,0,0.0,30
+principal,clinique_osm,commune,تطوان,بغاغزة,25,0,6238,0,0.0,,0,,30
+principal,clinique_osm,commune,تطوان,بني حرشن,44,13,6423,2346,36.52498832321345,37.55839937548071,1856,79.11338448422848,30
+principal,clinique_osm,commune,تطوان,بني سعيد,35,2,10465,1392,13.301481127568085,54.944124178741646,1392,100.0,30
+principal,clinique_osm,commune,تطوان,بني ليت,7,1,5004,1599,31.954436450839328,32.57103409702605,1599,100.0,30
+principal,clinique_osm,commune,تطوان,بني يدر,27,10,4659,1899,40.759819703799096,64.47352886207051,1899,100.0,30
+principal,clinique_osm,commune,تطوان,جبل لحبيب,14,3,2632,616,23.404255319148938,43.12619085155071,616,100.0,30
+principal,clinique_osm,commune,تطوان,دار بني قريش,4,0,6002,0,0.0,,0,,30
+principal,clinique_osm,commune,تطوان,زاوية سيدي قاسم,55,19,12851,6235,48.51762508754182,65.90130445431072,6235,100.0,30
+principal,clinique_osm,commune,تطوان,سوق القديم,21,15,8699,6158,70.78974594781009,50.56042292853299,6158,100.0,30
+principal,clinique_osm,commune,تطوان,صدينة,13,7,7619,4748,62.31788948680929,51.22775530483525,4748,100.0,30
+principal,clinique_osm,commune,تطوان,عين لحصن,15,0,7450,0,0.0,,0,,30
+principal,clinique_osm,commune,شفشاون,اسطيحة,35,4,10896,1553,14.252936857562409,82.47549388080485,1553,100.0,30
+principal,clinique_osm,commune,شفشاون,الدردارة,36,11,11276,4269,37.859169918410785,19.85630395615835,0,0.0,30
+principal,clinique_osm,commune,شفشاون,المنصورة,27,4,13526,2368,17.507023510276504,75.52552797030162,2368,100.0,30
+principal,clinique_osm,commune,شفشاون,امتار,28,4,8568,714,8.333333333333334,120.03689283786619,714,100.0,30
+principal,clinique_osm,commune,شفشاون,اونان,24,10,19494,7364,37.775725864368525,91.2211666391497,7364,100.0,30
+principal,clinique_osm,commune,شفشاون,باب برد,30,9,18795,5921,31.503059324288376,66.96675426872117,5921,100.0,30
+principal,clinique_osm,commune,شفشاون,باب تازة,20,6,23849,10331,43.31837812906201,29.96600323420926,3755,36.34691704578453,30
+principal,clinique_osm,commune,شفشاون,بني احمد الشرقية,16,1,10800,374,3.462962962962963,59.609948320128716,374,100.0,30
+principal,clinique_osm,commune,شفشاون,بني احمد الغربية,22,0,10623,0,0.0,,0,,30
+principal,clinique_osm,commune,شفشاون,بني بوزرة,40,14,15888,7515,47.29984894259819,94.39203837324939,7515,100.0,30
+principal,clinique_osm,commune,شفشاون,بني دركول,31,14,13984,6850,48.984553775743706,38.263841426865994,6850,100.0,30
+principal,clinique_osm,commune,شفشاون,بني رزين,30,6,16539,2625,15.871576274260837,103.58843229564721,2625,100.0,30
+principal,clinique_osm,commune,شفشاون,بني سلمان,55,10,21413,3972,18.549479288282818,60.94126980024396,3972,100.0,30
+principal,clinique_osm,commune,شفشاون,بني سميح,43,10,13918,3572,25.664606983762035,121.2067931359338,3572,100.0,30
+principal,clinique_osm,commune,شفشاون,بني صالح,18,3,10535,1866,17.712387280493594,48.70575502641112,1866,100.0,30
+principal,clinique_osm,commune,شفشاون,بني فغلوم,12,1,9260,1615,17.44060475161987,61.388062038460625,1615,100.0,30
+principal,clinique_osm,commune,شفشاون,بني منصور,33,9,16660,4903,29.429771908763506,96.0071050796066,4903,100.0,30
+principal,clinique_osm,commune,شفشاون,تاسيفت,20,3,6924,1189,17.17215482380127,39.388232263447534,1189,100.0,30
+principal,clinique_osm,commune,شفشاون,تزكان,34,2,12287,3661,29.79571905265728,57.471246183638925,3661,100.0,30
+principal,clinique_osm,commune,شفشاون,تلمبوط,30,4,8007,1565,19.545397776945173,19.275032987331887,530,33.86581469648562,30
+principal,clinique_osm,commune,شفشاون,تمروت,28,3,24258,3423,14.110808805342568,106.14647172271468,3423,100.0,30
+principal,clinique_osm,commune,شفشاون,تنقوب,41,11,8097,2878,35.54402865258738,43.51316674165353,2878,100.0,30
+principal,clinique_osm,commune,شفشاون,فيفي,20,9,6762,2514,37.17834960070985,55.03357152932417,2514,100.0,30
+principal,clinique_osm,commune,شفشاون,لغدير,24,3,6454,538,8.33591571118686,23.740929223931598,0,0.0,30
+principal,clinique_osm,commune,شفشاون,متيوة,35,10,5865,2256,38.46547314578005,146.70454511557028,2256,100.0,30
+principal,clinique_osm,commune,شفشاون,واد ملحة,26,0,12075,0,0.0,,0,,30
+principal,clinique_osm,commune,شفشاون,ووزكان,34,0,12766,0,0.0,,0,,30
+principal,clinique_osm,commune,طنجة - أصيلة,اقواس برييش,11,7,4627,2153,46.53122973849146,31.952318703753534,1875,87.08778448676266,30
+principal,clinique_osm,commune,طنجة - أصيلة,الساحل الشمالي,13,8,5028,3744,74.46300715990454,41.112043213846995,3744,100.0,30
+principal,clinique_osm,commune,طنجة - أصيلة,العوامة,9,5,19052,7298,38.305689691370986,14.776935896229027,0,0.0,30
+principal,clinique_osm,commune,طنجة - أصيلة,المنزلة,19,5,2680,1005,37.5,36.446772075333094,1005,100.0,30
+principal,clinique_osm,commune,طنجة - أصيلة,حجر النحل,8,8,25301,25301,100.0,21.453856892929693,623,2.4623532666693015,30
+principal,clinique_osm,commune,طنجة - أصيلة,حد الغربية,41,12,12835,5109,39.80522010128555,40.62601093472099,5109,100.0,30
+principal,clinique_osm,commune,طنجة - أصيلة,دار الشاوي,10,0,2975,0,0.0,,0,,30
+principal,clinique_osm,commune,طنجة - أصيلة,سبت الزينات,17,0,7263,0,0.0,,0,,30
+principal,clinique_osm,commune,طنجة - أصيلة,سيدي اليمني,21,8,9585,5968,62.26395409494001,45.86886979496273,5968,100.0,30
+principal,clinique_osm,commune,فحص - انجرة,أنجرة,37,17,13488,7703,57.110023724792406,48.97374368656095,7703,100.0,30
+principal,clinique_osm,commune,فحص - انجرة,البحراويين,8,7,15457,14785,95.65245519829203,10.916582849490155,0,0.0,30
+principal,clinique_osm,commune,فحص - انجرة,القصر الصغير,18,14,16559,13798,83.32628781931275,27.890685997739904,6235,45.187708363530945,30
+principal,clinique_osm,commune,فحص - انجرة,القصر المجاز,23,11,12642,5899,46.66192058218636,32.07199553984952,3119,52.873368367519916,30
+principal,clinique_osm,commune,فحص - انجرة,تغرامت,20,13,9305,5918,63.60021493820527,25.378141943851176,1583,26.748901655964854,30
+principal,clinique_osm,commune,فحص - انجرة,جوامعة,22,0,10036,0,0.0,,0,,30
+principal,clinique_osm,commune,فحص - انجرة,ملوسة,17,11,18188,10124,55.663074554651416,23.320748882077925,1751,17.295535361517185,30
+principal,clinique_osm,commune,وزان,ابريكشة,26,1,7621,602,7.899225823382758,59.31955123629857,602,100.0,30
+principal,clinique_osm,commune,وزان,ازغيرة,30,0,13415,0,0.0,,0,,30
+principal,clinique_osm,commune,وزان,اسجن,25,2,11479,3093,26.944855823678022,80.45677200165848,3093,100.0,30
+principal,clinique_osm,commune,وزان,امزفرون,17,0,6226,0,0.0,,0,,30
+principal,clinique_osm,commune,وزان,بني كلة,52,0,13551,0,0.0,,0,,30
+principal,clinique_osm,commune,وزان,تروال,29,0,11673,0,0.0,,0,,30
+principal,clinique_osm,commune,وزان,زومي,67,0,31911,0,0.0,,0,,30
+principal,clinique_osm,commune,وزان,سيدي أحمد الشريف,24,0,7913,0,0.0,,0,,30
+principal,clinique_osm,commune,وزان,سيدي بوصبر,20,0,9667,0,0.0,,0,,30
+principal,clinique_osm,commune,وزان,سيدي رضوان,33,0,13791,0,0.0,,0,,30
+principal,clinique_osm,commune,وزان,عين بيضاء,36,0,10359,0,0.0,,0,,30
+principal,clinique_osm,commune,وزان,قلعة بوقرة,25,0,13999,0,0.0,,0,,30
+principal,clinique_osm,commune,وزان,لمجاعرة,31,0,12236,0,0.0,,0,,30
+principal,clinique_osm,commune,وزان,مصمودة,30,0,14594,0,0.0,,0,,30
+principal,clinique_osm,commune,وزان,مقريصات,39,1,7406,207,2.7950310559006213,60.06129423007231,207,100.0,30
+principal,clinique_osm,commune,وزان,ونانة,25,0,12123,0,0.0,,0,,30
+elargi,primaire,province,الحسيمة,,559,144,232362,80349,34.57923412606192,24.906805215822455,27002,33.60589428617656,30
+elargi,primaire,province,العرائش,,439,123,233041,91871,39.42267669637532,8.644109280173234,1556,1.6936791805901754,30
+elargi,primaire,province,المضيق - الفنيدق,,18,5,12702,4622,36.38797039836246,21.6900508245033,642,13.890090869753353,30
+elargi,primaire,province,تطوان,,406,111,171854,60502,35.20546510409999,9.619001869211719,2888,4.773395920796006,30
+elargi,primaire,province,شفشاون,,792,164,349519,85065,24.337732712670842,11.246800800627081,5313,6.24581202609769,30
+elargi,primaire,province,طنجة - أصيلة,,149,65,89346,54386,60.871219752423166,6.7532273185905645,0,0.0,30
+elargi,primaire,province,فحص - انجرة,,145,83,95675,63709,66.58897308596812,5.016230172065392,0,0.0,30
+elargi,primaire,province,وزان,,509,4,197964,3902,1.9710654462427513,66.47590445144796,3695,94.69502819067145,30
+elargi,primaire,commune,الحسيمة,آيت قمرة,11,7,5129,4288,83.60304152856307,18.552285267680126,0,0.0,30
+elargi,primaire,commune,الحسيمة,أيت يوسف وعلي,10,5,9927,6359,64.05762063060341,7.046757860049323,0,0.0,30
+elargi,primaire,commune,الحسيمة,اربعاء تاوريرت,12,3,3798,1035,27.251184834123222,26.919643815847248,561,54.20289855072464,30
+elargi,primaire,commune,الحسيمة,ارواضي,22,5,6838,1674,24.480842351564785,27.7350675491274,103,6.152927120669056,30
+elargi,primaire,commune,الحسيمة,ازمورن,8,2,6345,2189,34.499605988967694,5.4086740198588705,0,0.0,30
+elargi,primaire,commune,الحسيمة,اساكن,32,4,15144,3858,25.47543581616482,18.96836249446334,0,0.0,30
+elargi,primaire,commune,الحسيمة,النكور,5,2,7720,3052,39.53367875647668,4.380379493215351,0,0.0,30
+elargi,primaire,commune,الحسيمة,امرابطن,14,2,5186,800,15.426147319706903,23.340547668591753,284,35.5,30
+elargi,primaire,commune,الحسيمة,بني ابشير,22,7,5401,1763,32.64210331420107,53.20945139030446,1763,100.0,30
+elargi,primaire,commune,الحسيمة,بني احمد اموكزان,17,2,7580,1537,20.277044854881268,40.94848162200005,1537,100.0,30
+elargi,primaire,commune,الحسيمة,بني اكميل,37,8,7741,1700,21.960986952590105,12.09666271336142,130,7.647058823529412,30
+elargi,primaire,commune,الحسيمة,بني بوشيبت,23,2,8909,530,5.949040296329555,69.49797826676327,530,100.0,30
+elargi,primaire,commune,الحسيمة,بني بوفراح,25,8,8387,2237,26.672230833432693,15.5488331980224,89,3.9785426911041575,30
+elargi,primaire,commune,الحسيمة,بني بونصار,22,6,6495,1093,16.828329484218628,25.787566334762023,145,13.266239707227813,30
+elargi,primaire,commune,الحسيمة,بني جميل مكصولين,29,15,7214,3663,50.77626836706404,21.583563975881052,266,7.261807261807262,30
+elargi,primaire,commune,الحسيمة,بني حذيفة,7,4,2608,1416,54.29447852760736,4.623628056605424,0,0.0,30
+elargi,primaire,commune,الحسيمة,بني عبد الله,12,5,4866,1589,32.65515824085491,15.750034314362575,165,10.383889238514788,30
+elargi,primaire,commune,الحسيمة,بني عمارت,18,0,5580,0,0.0,,0,,30
+elargi,primaire,commune,الحسيمة,تاغزوت,10,4,4116,2085,50.65597667638484,66.2766315546848,2085,100.0,30
+elargi,primaire,commune,الحسيمة,تامساوت,20,0,12856,0,0.0,,0,,30
+elargi,primaire,commune,الحسيمة,تيفروين,9,3,3318,1736,52.32067510548523,16.394099297396874,266,15.32258064516129,30
+elargi,primaire,commune,الحسيمة,زاوية سيدي عبد القادر,15,4,4150,1038,25.012048192771083,32.65705949943602,729,70.23121387283237,30
+elargi,primaire,commune,الحسيمة,زرقت,19,4,5601,926,16.532762006784502,15.704432654888517,0,0.0,30
+elargi,primaire,commune,الحسيمة,سنادة,31,4,8059,1101,13.661744633329198,19.20224649351329,0,0.0,30
+elargi,primaire,commune,الحسيمة,سيدي بوتميم,15,9,8460,5875,69.44444444444444,8.365402109750486,0,0.0,30
+elargi,primaire,commune,الحسيمة,سيدي بوزينب,16,5,2756,1214,44.049346879535555,46.113160594664514,1214,100.0,30
+elargi,primaire,commune,الحسيمة,شقران,14,1,3290,536,16.29179331306991,34.995943695222465,536,100.0,30
+elargi,primaire,commune,الحسيمة,عبد الغاية السواحل,34,8,24435,9047,37.02475956619603,51.78214645359071,9047,100.0,30
+elargi,primaire,commune,الحسيمة,كتامة,21,9,16688,11834,70.91323106423778,34.857903437661,7552,63.81612303532195,30
+elargi,primaire,commune,الحسيمة,لوطا,11,2,4408,1497,33.96098003629764,10.305688795359087,0,0.0,30
+elargi,primaire,commune,الحسيمة,مولاي احمد الشريف,18,4,9357,4677,49.983969220904136,8.820140024375377,0,0.0,30
+elargi,primaire,commune,العرائش,أولاد اوشيح,16,9,13408,8159,60.85173031026253,5.604914886056055,0,0.0,30
+elargi,primaire,commune,العرائش,الساحل,18,6,11176,3721,33.294559770937724,5.788356615863212,0,0.0,30
+elargi,primaire,commune,العرائش,السواكن,20,8,12582,5760,45.779685264663804,7.388920574859857,0,0.0,30
+elargi,primaire,commune,العرائش,العوامرة,20,8,38217,23426,61.29732841405657,4.40662293705799,0,0.0,30
+elargi,primaire,commune,العرائش,بني عروس,27,10,7333,2571,35.06068457657166,12.245966369700927,0,0.0,30
+elargi,primaire,commune,العرائش,بني كرفط,23,3,11310,3343,29.5579133510168,2.627333970325293,0,0.0,30
+elargi,primaire,commune,العرائش,بوجديان,28,0,9623,0,0.0,,0,,30
+elargi,primaire,commune,العرائش,تازروت,25,5,5448,1006,18.465491923641704,15.760838803988658,0,0.0,30
+elargi,primaire,commune,العرائش,تطفت,25,13,8657,4890,56.48608062839321,16.56169216661964,0,0.0,30
+elargi,primaire,commune,العرائش,ريصانة الجنوبية,15,3,17878,5994,33.527240183465715,15.586512102038231,0,0.0,30
+elargi,primaire,commune,العرائش,ريصانة الشمالية,23,5,12961,6149,47.44232698094283,7.866778871834409,0,0.0,30
+elargi,primaire,commune,العرائش,زعرورة,19,6,8611,3009,34.94367669260249,12.269660498019064,315,10.468594217347956,30
+elargi,primaire,commune,العرائش,زوادة,26,9,25286,11005,43.522107094835086,7.67843030033016,0,0.0,30
+elargi,primaire,commune,العرائش,سوق الطلبة,25,3,12854,1341,10.432550178932628,4.193404498743905,0,0.0,30
+elargi,primaire,commune,العرائش,سوق القلة,63,16,13590,4141,30.47093451066961,25.24185870794486,1241,29.96860661675924,30
+elargi,primaire,commune,العرائش,عياشة,41,11,6925,1836,26.512635379061372,18.396685244569206,0,0.0,30
+elargi,primaire,commune,العرائش,قصر بجير,25,8,17182,5520,32.12664416249564,6.672011598296812,0,0.0,30
+elargi,primaire,commune,المضيق - الفنيدق,بليونش,5,1,4593,2578,56.12889179185717,14.621934544900032,0,0.0,30
+elargi,primaire,commune,المضيق - الفنيدق,عليين,13,4,8109,2044,25.20656061166605,30.60472977206554,642,31.40900195694716,30
+elargi,primaire,commune,تطوان,أزلا,18,3,22985,5340,23.232542962801826,4.442955461653083,0,0.0,30
+elargi,primaire,commune,تطوان,أولاد علي منصور,13,0,4683,0,0.0,,0,,30
+elargi,primaire,commune,تطوان,الحمراء,15,5,11877,8474,71.34798349751621,7.5081429048657915,0,0.0,30
+elargi,primaire,commune,تطوان,الخروب,10,1,2099,336,16.00762267746546,26.9025153432055,0,0.0,30
+elargi,primaire,commune,تطوان,الزيتون,17,4,13472,3861,28.659441805225654,7.792550395788955,0,0.0,30
+elargi,primaire,commune,تطوان,الزينات,14,1,8214,2188,26.63744825906988,15.786339661335019,0,0.0,30
+elargi,primaire,commune,تطوان,السحتريين,21,4,8733,3918,44.86430779800756,4.1820537890879175,0,0.0,30
+elargi,primaire,commune,تطوان,الملاليين,10,7,10874,5887,54.1383115688799,8.568935231371789,0,0.0,30
+elargi,primaire,commune,تطوان,الواد,28,5,10875,1858,17.085057471264367,5.110042993277172,0,0.0,30
+elargi,primaire,commune,تطوان,بغاغزة,25,6,6238,969,15.533824943892274,23.020955085644346,266,27.45098039215686,30
+elargi,primaire,commune,تطوان,بني حرشن,44,13,6423,2346,36.52498832321345,10.259647232625342,0,0.0,30
+elargi,primaire,commune,تطوان,بني سعيد,35,2,10465,1392,13.301481127568085,5.887561333994803,0,0.0,30
+elargi,primaire,commune,تطوان,بني ليت,7,1,5004,1599,31.954436450839328,0.8900624461514994,0,0.0,30
+elargi,primaire,commune,تطوان,بني يدر,27,10,4659,1899,40.759819703799096,13.239199219972837,0,0.0,30
+elargi,primaire,commune,تطوان,جبل لحبيب,14,5,2632,973,36.96808510638298,5.28253929804614,0,0.0,30
+elargi,primaire,commune,تطوان,دار بني قريش,4,1,6002,1559,25.974675108297234,3.778236304828708,0,0.0,30
+elargi,primaire,commune,تطوان,زاوية سيدي قاسم,55,19,12851,6235,48.51762508754182,21.361967416938434,2622,42.05292702485966,30
+elargi,primaire,commune,تطوان,سوق القديم,21,15,8699,6158,70.78974594781009,8.347883541069576,0,0.0,30
+elargi,primaire,commune,تطوان,صدينة,13,7,7619,4748,62.31788948680929,11.66107622384571,0,0.0,30
+elargi,primaire,commune,تطوان,عين لحصن,15,2,7450,762,10.228187919463087,16.399116841140454,0,0.0,30
+elargi,primaire,commune,شفشاون,اسطيحة,35,4,10896,1553,14.252936857562409,10.40566728956145,453,29.169349645846747,30
+elargi,primaire,commune,شفشاون,الدردارة,36,11,11276,4269,37.859169918410785,13.131460072701525,0,0.0,30
+elargi,primaire,commune,شفشاون,المنصورة,27,4,13526,2368,17.507023510276504,11.67921028592138,234,9.881756756756756,30
+elargi,primaire,commune,شفشاون,امتار,28,4,8568,714,8.333333333333334,18.892005597117095,0,0.0,30
+elargi,primaire,commune,شفشاون,اونان,24,10,19494,7364,37.775725864368525,16.780452342990095,0,0.0,30
+elargi,primaire,commune,شفشاون,باب برد,30,9,18795,5921,31.503059324288376,9.049117961880052,0,0.0,30
+elargi,primaire,commune,شفشاون,باب تازة,20,6,23849,10331,43.31837812906201,9.502782480357798,0,0.0,30
+elargi,primaire,commune,شفشاون,بني احمد الشرقية,16,1,10800,374,3.462962962962963,5.109195913171373,0,0.0,30
+elargi,primaire,commune,شفشاون,بني احمد الغربية,22,0,10623,0,0.0,,0,,30
+elargi,primaire,commune,شفشاون,بني بوزرة,40,15,15888,7708,48.51460221550856,9.509888990642798,0,0.0,30
+elargi,primaire,commune,شفشاون,بني دركول,31,14,13984,6850,48.984553775743706,3.556300282224565,0,0.0,30
+elargi,primaire,commune,شفشاون,بني رزين,30,6,16539,2625,15.871576274260837,16.53909888818411,371,14.133333333333333,30
+elargi,primaire,commune,شفشاون,بني سلمان,55,10,21413,3972,18.549479288282818,6.129866569156058,0,0.0,30
+elargi,primaire,commune,شفشاون,بني سميح,43,10,13918,3572,25.664606983762035,11.505460208273028,739,20.68868980963046,30
+elargi,primaire,commune,شفشاون,بني صالح,18,3,10535,1866,17.712387280493594,3.4996958968847967,0,0.0,30
+elargi,primaire,commune,شفشاون,بني فغلوم,12,1,9260,1615,17.44060475161987,0.0,0,0.0,30
+elargi,primaire,commune,شفشاون,بني منصور,33,9,16660,4903,29.429771908763506,16.171426661683878,0,0.0,30
+elargi,primaire,commune,شفشاون,تاسيفت,20,3,6924,1189,17.17215482380127,15.867602926763286,0,0.0,30
+elargi,primaire,commune,شفشاون,تزكان,34,2,12287,3661,29.79571905265728,0.6690574167321236,0,0.0,30
+elargi,primaire,commune,شفشاون,تلمبوط,30,4,8007,1565,19.545397776945173,2.0672103630416205,0,0.0,30
+elargi,primaire,commune,شفشاون,تمروت,28,3,24258,3423,14.110808805342568,13.234969641764385,1137,33.21647677475898,30
+elargi,primaire,commune,شفشاون,تنقوب,41,11,8097,2878,35.54402865258738,35.58353016683717,1595,55.42043085476025,30
+elargi,primaire,commune,شفشاون,فيفي,20,9,6762,2514,37.17834960070985,11.05702167925202,0,0.0,30
+elargi,primaire,commune,شفشاون,لغدير,24,3,6454,538,8.33591571118686,16.127692547854622,0,0.0,30
+elargi,primaire,commune,شفشاون,متيوة,35,10,5865,2256,38.46547314578005,23.5579727350847,784,34.751773049645394,30
+elargi,primaire,commune,شفشاون,واد ملحة,26,0,12075,0,0.0,,0,,30
+elargi,primaire,commune,شفشاون,ووزكان,34,2,12766,1036,8.115306282312392,11.47053207940579,0,0.0,30
+elargi,primaire,commune,طنجة - أصيلة,اقواس برييش,11,7,4627,2153,46.53122973849146,6.396220511640168,0,0.0,30
+elargi,primaire,commune,طنجة - أصيلة,الساحل الشمالي,13,8,5028,3744,74.46300715990454,10.713890952567201,0,0.0,30
+elargi,primaire,commune,طنجة - أصيلة,العوامة,9,5,19052,7298,38.305689691370986,7.446018175520948,0,0.0,30
+elargi,primaire,commune,طنجة - أصيلة,المنزلة,19,5,2680,1005,37.5,18.726003907132025,0,0.0,30
+elargi,primaire,commune,طنجة - أصيلة,حجر النحل,8,8,25301,25301,100.0,5.393011923910499,0,0.0,30
+elargi,primaire,commune,طنجة - أصيلة,حد الغربية,41,12,12835,5109,39.80522010128555,2.742621326257904,0,0.0,30
+elargi,primaire,commune,طنجة - أصيلة,دار الشاوي,10,4,2975,1875,63.02521008403362,9.604509366805539,0,0.0,30
+elargi,primaire,commune,طنجة - أصيلة,سبت الزينات,17,8,7263,1933,26.61434668869613,13.125114620161566,0,0.0,30
+elargi,primaire,commune,طنجة - أصيلة,سيدي اليمني,21,8,9585,5968,62.26395409494001,7.77421702798763,0,0.0,30
+elargi,primaire,commune,فحص - انجرة,أنجرة,37,17,13488,7703,57.110023724792406,7.043888392916653,0,0.0,30
+elargi,primaire,commune,فحص - انجرة,البحراويين,8,7,15457,14785,95.65245519829203,1.8171974145226413,0,0.0,30
+elargi,primaire,commune,فحص - انجرة,القصر الصغير,18,14,16559,13798,83.32628781931275,5.247328109358577,0,0.0,30
+elargi,primaire,commune,فحص - انجرة,القصر المجاز,23,11,12642,5899,46.66192058218636,6.05440777761539,0,0.0,30
+elargi,primaire,commune,فحص - انجرة,تغرامت,20,13,9305,5918,63.60021493820527,5.764522451784166,0,0.0,30
+elargi,primaire,commune,فحص - انجرة,جوامعة,22,10,10036,5482,54.62335591869271,6.024896665843263,0,0.0,30
+elargi,primaire,commune,فحص - انجرة,ملوسة,17,11,18188,10124,55.663074554651416,6.241817447932202,0,0.0,30
+elargi,primaire,commune,وزان,ابريكشة,26,1,7621,602,7.899225823382758,51.70631456022159,602,100.0,30
+elargi,primaire,commune,وزان,ازغيرة,30,0,13415,0,0.0,,0,,30
+elargi,primaire,commune,وزان,اسجن,25,2,11479,3093,26.944855823678022,72.8435353255815,3093,100.0,30
+elargi,primaire,commune,وزان,امزفرون,17,0,6226,0,0.0,,0,,30
+elargi,primaire,commune,وزان,بني كلة,52,0,13551,0,0.0,,0,,30
+elargi,primaire,commune,وزان,تروال,29,0,11673,0,0.0,,0,,30
+elargi,primaire,commune,وزان,زومي,67,0,31911,0,0.0,,0,,30
+elargi,primaire,commune,وزان,سيدي أحمد الشريف,24,0,7913,0,0.0,,0,,30
+elargi,primaire,commune,وزان,سيدي بوصبر,20,0,9667,0,0.0,,0,,30
+elargi,primaire,commune,وزان,سيدي رضوان,33,0,13791,0,0.0,,0,,30
+elargi,primaire,commune,وزان,عين بيضاء,36,0,10359,0,0.0,,0,,30
+elargi,primaire,commune,وزان,قلعة بوقرة,25,0,13999,0,0.0,,0,,30
+elargi,primaire,commune,وزان,لمجاعرة,31,0,12236,0,0.0,,0,,30
+elargi,primaire,commune,وزان,مصمودة,30,0,14594,0,0.0,,0,,30
+elargi,primaire,commune,وزان,مقريصات,39,1,7406,207,2.7950310559006213,14.283686194555461,0,0.0,30
+elargi,primaire,commune,وزان,ونانة,25,0,12123,0,0.0,,0,,30
+elargi,college,province,الحسيمة,,559,0,232362,0,0.0,,0,,30
+elargi,college,province,العرائش,,439,0,233041,0,0.0,,0,,30
+elargi,college,province,المضيق - الفنيدق,,18,0,12702,0,0.0,,0,,30
+elargi,college,province,تطوان,,406,0,171854,0,0.0,,0,,30
+elargi,college,province,شفشاون,,792,0,349519,0,0.0,,0,,30
+elargi,college,province,طنجة - أصيلة,,149,0,89346,0,0.0,,0,,30
+elargi,college,province,فحص - انجرة,,145,0,95675,0,0.0,,0,,30
+elargi,college,province,وزان,,509,0,197964,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,آيت قمرة,11,0,5129,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,أيت يوسف وعلي,10,0,9927,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,اربعاء تاوريرت,12,0,3798,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,ارواضي,22,0,6838,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,ازمورن,8,0,6345,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,اساكن,32,0,15144,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,النكور,5,0,7720,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,امرابطن,14,0,5186,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,بني ابشير,22,0,5401,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,بني احمد اموكزان,17,0,7580,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,بني اكميل,37,0,7741,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,بني بوشيبت,23,0,8909,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,بني بوفراح,25,0,8387,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,بني بونصار,22,0,6495,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,بني جميل مكصولين,29,0,7214,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,بني حذيفة,7,0,2608,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,بني عبد الله,12,0,4866,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,بني عمارت,18,0,5580,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,تاغزوت,10,0,4116,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,تامساوت,20,0,12856,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,تيفروين,9,0,3318,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,زاوية سيدي عبد القادر,15,0,4150,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,زرقت,19,0,5601,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,سنادة,31,0,8059,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,سيدي بوتميم,15,0,8460,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,سيدي بوزينب,16,0,2756,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,شقران,14,0,3290,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,عبد الغاية السواحل,34,0,24435,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,كتامة,21,0,16688,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,لوطا,11,0,4408,0,0.0,,0,,30
+elargi,college,commune,الحسيمة,مولاي احمد الشريف,18,0,9357,0,0.0,,0,,30
+elargi,college,commune,العرائش,أولاد اوشيح,16,0,13408,0,0.0,,0,,30
+elargi,college,commune,العرائش,الساحل,18,0,11176,0,0.0,,0,,30
+elargi,college,commune,العرائش,السواكن,20,0,12582,0,0.0,,0,,30
+elargi,college,commune,العرائش,العوامرة,20,0,38217,0,0.0,,0,,30
+elargi,college,commune,العرائش,بني عروس,27,0,7333,0,0.0,,0,,30
+elargi,college,commune,العرائش,بني كرفط,23,0,11310,0,0.0,,0,,30
+elargi,college,commune,العرائش,بوجديان,28,0,9623,0,0.0,,0,,30
+elargi,college,commune,العرائش,تازروت,25,0,5448,0,0.0,,0,,30
+elargi,college,commune,العرائش,تطفت,25,0,8657,0,0.0,,0,,30
+elargi,college,commune,العرائش,ريصانة الجنوبية,15,0,17878,0,0.0,,0,,30
+elargi,college,commune,العرائش,ريصانة الشمالية,23,0,12961,0,0.0,,0,,30
+elargi,college,commune,العرائش,زعرورة,19,0,8611,0,0.0,,0,,30
+elargi,college,commune,العرائش,زوادة,26,0,25286,0,0.0,,0,,30
+elargi,college,commune,العرائش,سوق الطلبة,25,0,12854,0,0.0,,0,,30
+elargi,college,commune,العرائش,سوق القلة,63,0,13590,0,0.0,,0,,30
+elargi,college,commune,العرائش,عياشة,41,0,6925,0,0.0,,0,,30
+elargi,college,commune,العرائش,قصر بجير,25,0,17182,0,0.0,,0,,30
+elargi,college,commune,المضيق - الفنيدق,بليونش,5,0,4593,0,0.0,,0,,30
+elargi,college,commune,المضيق - الفنيدق,عليين,13,0,8109,0,0.0,,0,,30
+elargi,college,commune,تطوان,أزلا,18,0,22985,0,0.0,,0,,30
+elargi,college,commune,تطوان,أولاد علي منصور,13,0,4683,0,0.0,,0,,30
+elargi,college,commune,تطوان,الحمراء,15,0,11877,0,0.0,,0,,30
+elargi,college,commune,تطوان,الخروب,10,0,2099,0,0.0,,0,,30
+elargi,college,commune,تطوان,الزيتون,17,0,13472,0,0.0,,0,,30
+elargi,college,commune,تطوان,الزينات,14,0,8214,0,0.0,,0,,30
+elargi,college,commune,تطوان,السحتريين,21,0,8733,0,0.0,,0,,30
+elargi,college,commune,تطوان,الملاليين,10,0,10874,0,0.0,,0,,30
+elargi,college,commune,تطوان,الواد,28,0,10875,0,0.0,,0,,30
+elargi,college,commune,تطوان,بغاغزة,25,0,6238,0,0.0,,0,,30
+elargi,college,commune,تطوان,بني حرشن,44,0,6423,0,0.0,,0,,30
+elargi,college,commune,تطوان,بني سعيد,35,0,10465,0,0.0,,0,,30
+elargi,college,commune,تطوان,بني ليت,7,0,5004,0,0.0,,0,,30
+elargi,college,commune,تطوان,بني يدر,27,0,4659,0,0.0,,0,,30
+elargi,college,commune,تطوان,جبل لحبيب,14,0,2632,0,0.0,,0,,30
+elargi,college,commune,تطوان,دار بني قريش,4,0,6002,0,0.0,,0,,30
+elargi,college,commune,تطوان,زاوية سيدي قاسم,55,0,12851,0,0.0,,0,,30
+elargi,college,commune,تطوان,سوق القديم,21,0,8699,0,0.0,,0,,30
+elargi,college,commune,تطوان,صدينة,13,0,7619,0,0.0,,0,,30
+elargi,college,commune,تطوان,عين لحصن,15,0,7450,0,0.0,,0,,30
+elargi,college,commune,شفشاون,اسطيحة,35,0,10896,0,0.0,,0,,30
+elargi,college,commune,شفشاون,الدردارة,36,0,11276,0,0.0,,0,,30
+elargi,college,commune,شفشاون,المنصورة,27,0,13526,0,0.0,,0,,30
+elargi,college,commune,شفشاون,امتار,28,0,8568,0,0.0,,0,,30
+elargi,college,commune,شفشاون,اونان,24,0,19494,0,0.0,,0,,30
+elargi,college,commune,شفشاون,باب برد,30,0,18795,0,0.0,,0,,30
+elargi,college,commune,شفشاون,باب تازة,20,0,23849,0,0.0,,0,,30
+elargi,college,commune,شفشاون,بني احمد الشرقية,16,0,10800,0,0.0,,0,,30
+elargi,college,commune,شفشاون,بني احمد الغربية,22,0,10623,0,0.0,,0,,30
+elargi,college,commune,شفشاون,بني بوزرة,40,0,15888,0,0.0,,0,,30
+elargi,college,commune,شفشاون,بني دركول,31,0,13984,0,0.0,,0,,30
+elargi,college,commune,شفشاون,بني رزين,30,0,16539,0,0.0,,0,,30
+elargi,college,commune,شفشاون,بني سلمان,55,0,21413,0,0.0,,0,,30
+elargi,college,commune,شفشاون,بني سميح,43,0,13918,0,0.0,,0,,30
+elargi,college,commune,شفشاون,بني صالح,18,0,10535,0,0.0,,0,,30
+elargi,college,commune,شفشاون,بني فغلوم,12,0,9260,0,0.0,,0,,30
+elargi,college,commune,شفشاون,بني منصور,33,0,16660,0,0.0,,0,,30
+elargi,college,commune,شفشاون,تاسيفت,20,0,6924,0,0.0,,0,,30
+elargi,college,commune,شفشاون,تزكان,34,0,12287,0,0.0,,0,,30
+elargi,college,commune,شفشاون,تلمبوط,30,0,8007,0,0.0,,0,,30
+elargi,college,commune,شفشاون,تمروت,28,0,24258,0,0.0,,0,,30
+elargi,college,commune,شفشاون,تنقوب,41,0,8097,0,0.0,,0,,30
+elargi,college,commune,شفشاون,فيفي,20,0,6762,0,0.0,,0,,30
+elargi,college,commune,شفشاون,لغدير,24,0,6454,0,0.0,,0,,30
+elargi,college,commune,شفشاون,متيوة,35,0,5865,0,0.0,,0,,30
+elargi,college,commune,شفشاون,واد ملحة,26,0,12075,0,0.0,,0,,30
+elargi,college,commune,شفشاون,ووزكان,34,0,12766,0,0.0,,0,,30
+elargi,college,commune,طنجة - أصيلة,اقواس برييش,11,0,4627,0,0.0,,0,,30
+elargi,college,commune,طنجة - أصيلة,الساحل الشمالي,13,0,5028,0,0.0,,0,,30
+elargi,college,commune,طنجة - أصيلة,العوامة,9,0,19052,0,0.0,,0,,30
+elargi,college,commune,طنجة - أصيلة,المنزلة,19,0,2680,0,0.0,,0,,30
+elargi,college,commune,طنجة - أصيلة,حجر النحل,8,0,25301,0,0.0,,0,,30
+elargi,college,commune,طنجة - أصيلة,حد الغربية,41,0,12835,0,0.0,,0,,30
+elargi,college,commune,طنجة - أصيلة,دار الشاوي,10,0,2975,0,0.0,,0,,30
+elargi,college,commune,طنجة - أصيلة,سبت الزينات,17,0,7263,0,0.0,,0,,30
+elargi,college,commune,طنجة - أصيلة,سيدي اليمني,21,0,9585,0,0.0,,0,,30
+elargi,college,commune,فحص - انجرة,أنجرة,37,0,13488,0,0.0,,0,,30
+elargi,college,commune,فحص - انجرة,البحراويين,8,0,15457,0,0.0,,0,,30
+elargi,college,commune,فحص - انجرة,القصر الصغير,18,0,16559,0,0.0,,0,,30
+elargi,college,commune,فحص - انجرة,القصر المجاز,23,0,12642,0,0.0,,0,,30
+elargi,college,commune,فحص - انجرة,تغرامت,20,0,9305,0,0.0,,0,,30
+elargi,college,commune,فحص - انجرة,جوامعة,22,0,10036,0,0.0,,0,,30
+elargi,college,commune,فحص - انجرة,ملوسة,17,0,18188,0,0.0,,0,,30
+elargi,college,commune,وزان,ابريكشة,26,0,7621,0,0.0,,0,,30
+elargi,college,commune,وزان,ازغيرة,30,0,13415,0,0.0,,0,,30
+elargi,college,commune,وزان,اسجن,25,0,11479,0,0.0,,0,,30
+elargi,college,commune,وزان,امزفرون,17,0,6226,0,0.0,,0,,30
+elargi,college,commune,وزان,بني كلة,52,0,13551,0,0.0,,0,,30
+elargi,college,commune,وزان,تروال,29,0,11673,0,0.0,,0,,30
+elargi,college,commune,وزان,زومي,67,0,31911,0,0.0,,0,,30
+elargi,college,commune,وزان,سيدي أحمد الشريف,24,0,7913,0,0.0,,0,,30
+elargi,college,commune,وزان,سيدي بوصبر,20,0,9667,0,0.0,,0,,30
+elargi,college,commune,وزان,سيدي رضوان,33,0,13791,0,0.0,,0,,30
+elargi,college,commune,وزان,عين بيضاء,36,0,10359,0,0.0,,0,,30
+elargi,college,commune,وزان,قلعة بوقرة,25,0,13999,0,0.0,,0,,30
+elargi,college,commune,وزان,لمجاعرة,31,0,12236,0,0.0,,0,,30
+elargi,college,commune,وزان,مصمودة,30,0,14594,0,0.0,,0,,30
+elargi,college,commune,وزان,مقريصات,39,0,7406,0,0.0,,0,,30
+elargi,college,commune,وزان,ونانة,25,0,12123,0,0.0,,0,,30
+elargi,lycee,province,الحسيمة,,559,0,232362,0,0.0,,0,,30
+elargi,lycee,province,العرائش,,439,0,233041,0,0.0,,0,,30
+elargi,lycee,province,المضيق - الفنيدق,,18,0,12702,0,0.0,,0,,30
+elargi,lycee,province,تطوان,,406,0,171854,0,0.0,,0,,30
+elargi,lycee,province,شفشاون,,792,0,349519,0,0.0,,0,,30
+elargi,lycee,province,طنجة - أصيلة,,149,0,89346,0,0.0,,0,,30
+elargi,lycee,province,فحص - انجرة,,145,0,95675,0,0.0,,0,,30
+elargi,lycee,province,وزان,,509,0,197964,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,آيت قمرة,11,0,5129,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,أيت يوسف وعلي,10,0,9927,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,اربعاء تاوريرت,12,0,3798,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,ارواضي,22,0,6838,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,ازمورن,8,0,6345,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,اساكن,32,0,15144,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,النكور,5,0,7720,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,امرابطن,14,0,5186,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,بني ابشير,22,0,5401,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,بني احمد اموكزان,17,0,7580,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,بني اكميل,37,0,7741,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,بني بوشيبت,23,0,8909,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,بني بوفراح,25,0,8387,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,بني بونصار,22,0,6495,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,بني جميل مكصولين,29,0,7214,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,بني حذيفة,7,0,2608,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,بني عبد الله,12,0,4866,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,بني عمارت,18,0,5580,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,تاغزوت,10,0,4116,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,تامساوت,20,0,12856,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,تيفروين,9,0,3318,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,زاوية سيدي عبد القادر,15,0,4150,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,زرقت,19,0,5601,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,سنادة,31,0,8059,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,سيدي بوتميم,15,0,8460,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,سيدي بوزينب,16,0,2756,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,شقران,14,0,3290,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,عبد الغاية السواحل,34,0,24435,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,كتامة,21,0,16688,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,لوطا,11,0,4408,0,0.0,,0,,30
+elargi,lycee,commune,الحسيمة,مولاي احمد الشريف,18,0,9357,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,أولاد اوشيح,16,0,13408,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,الساحل,18,0,11176,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,السواكن,20,0,12582,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,العوامرة,20,0,38217,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,بني عروس,27,0,7333,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,بني كرفط,23,0,11310,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,بوجديان,28,0,9623,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,تازروت,25,0,5448,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,تطفت,25,0,8657,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,ريصانة الجنوبية,15,0,17878,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,ريصانة الشمالية,23,0,12961,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,زعرورة,19,0,8611,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,زوادة,26,0,25286,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,سوق الطلبة,25,0,12854,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,سوق القلة,63,0,13590,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,عياشة,41,0,6925,0,0.0,,0,,30
+elargi,lycee,commune,العرائش,قصر بجير,25,0,17182,0,0.0,,0,,30
+elargi,lycee,commune,المضيق - الفنيدق,بليونش,5,0,4593,0,0.0,,0,,30
+elargi,lycee,commune,المضيق - الفنيدق,عليين,13,0,8109,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,أزلا,18,0,22985,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,أولاد علي منصور,13,0,4683,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,الحمراء,15,0,11877,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,الخروب,10,0,2099,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,الزيتون,17,0,13472,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,الزينات,14,0,8214,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,السحتريين,21,0,8733,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,الملاليين,10,0,10874,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,الواد,28,0,10875,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,بغاغزة,25,0,6238,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,بني حرشن,44,0,6423,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,بني سعيد,35,0,10465,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,بني ليت,7,0,5004,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,بني يدر,27,0,4659,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,جبل لحبيب,14,0,2632,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,دار بني قريش,4,0,6002,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,زاوية سيدي قاسم,55,0,12851,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,سوق القديم,21,0,8699,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,صدينة,13,0,7619,0,0.0,,0,,30
+elargi,lycee,commune,تطوان,عين لحصن,15,0,7450,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,اسطيحة,35,0,10896,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,الدردارة,36,0,11276,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,المنصورة,27,0,13526,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,امتار,28,0,8568,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,اونان,24,0,19494,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,باب برد,30,0,18795,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,باب تازة,20,0,23849,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,بني احمد الشرقية,16,0,10800,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,بني احمد الغربية,22,0,10623,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,بني بوزرة,40,0,15888,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,بني دركول,31,0,13984,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,بني رزين,30,0,16539,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,بني سلمان,55,0,21413,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,بني سميح,43,0,13918,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,بني صالح,18,0,10535,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,بني فغلوم,12,0,9260,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,بني منصور,33,0,16660,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,تاسيفت,20,0,6924,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,تزكان,34,0,12287,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,تلمبوط,30,0,8007,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,تمروت,28,0,24258,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,تنقوب,41,0,8097,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,فيفي,20,0,6762,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,لغدير,24,0,6454,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,متيوة,35,0,5865,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,واد ملحة,26,0,12075,0,0.0,,0,,30
+elargi,lycee,commune,شفشاون,ووزكان,34,0,12766,0,0.0,,0,,30
+elargi,lycee,commune,طنجة - أصيلة,اقواس برييش,11,0,4627,0,0.0,,0,,30
+elargi,lycee,commune,طنجة - أصيلة,الساحل الشمالي,13,0,5028,0,0.0,,0,,30
+elargi,lycee,commune,طنجة - أصيلة,العوامة,9,0,19052,0,0.0,,0,,30
+elargi,lycee,commune,طنجة - أصيلة,المنزلة,19,0,2680,0,0.0,,0,,30
+elargi,lycee,commune,طنجة - أصيلة,حجر النحل,8,0,25301,0,0.0,,0,,30
+elargi,lycee,commune,طنجة - أصيلة,حد الغربية,41,0,12835,0,0.0,,0,,30
+elargi,lycee,commune,طنجة - أصيلة,دار الشاوي,10,0,2975,0,0.0,,0,,30
+elargi,lycee,commune,طنجة - أصيلة,سبت الزينات,17,0,7263,0,0.0,,0,,30
+elargi,lycee,commune,طنجة - أصيلة,سيدي اليمني,21,0,9585,0,0.0,,0,,30
+elargi,lycee,commune,فحص - انجرة,أنجرة,37,0,13488,0,0.0,,0,,30
+elargi,lycee,commune,فحص - انجرة,البحراويين,8,0,15457,0,0.0,,0,,30
+elargi,lycee,commune,فحص - انجرة,القصر الصغير,18,0,16559,0,0.0,,0,,30
+elargi,lycee,commune,فحص - انجرة,القصر المجاز,23,0,12642,0,0.0,,0,,30
+elargi,lycee,commune,فحص - انجرة,تغرامت,20,0,9305,0,0.0,,0,,30
+elargi,lycee,commune,فحص - انجرة,جوامعة,22,0,10036,0,0.0,,0,,30
+elargi,lycee,commune,فحص - انجرة,ملوسة,17,0,18188,0,0.0,,0,,30
+elargi,lycee,commune,وزان,ابريكشة,26,0,7621,0,0.0,,0,,30
+elargi,lycee,commune,وزان,ازغيرة,30,0,13415,0,0.0,,0,,30
+elargi,lycee,commune,وزان,اسجن,25,0,11479,0,0.0,,0,,30
+elargi,lycee,commune,وزان,امزفرون,17,0,6226,0,0.0,,0,,30
+elargi,lycee,commune,وزان,بني كلة,52,0,13551,0,0.0,,0,,30
+elargi,lycee,commune,وزان,تروال,29,0,11673,0,0.0,,0,,30
+elargi,lycee,commune,وزان,زومي,67,0,31911,0,0.0,,0,,30
+elargi,lycee,commune,وزان,سيدي أحمد الشريف,24,0,7913,0,0.0,,0,,30
+elargi,lycee,commune,وزان,سيدي بوصبر,20,0,9667,0,0.0,,0,,30
+elargi,lycee,commune,وزان,سيدي رضوان,33,0,13791,0,0.0,,0,,30
+elargi,lycee,commune,وزان,عين بيضاء,36,0,10359,0,0.0,,0,,30
+elargi,lycee,commune,وزان,قلعة بوقرة,25,0,13999,0,0.0,,0,,30
+elargi,lycee,commune,وزان,لمجاعرة,31,0,12236,0,0.0,,0,,30
+elargi,lycee,commune,وزان,مصمودة,30,0,14594,0,0.0,,0,,30
+elargi,lycee,commune,وزان,مقريصات,39,0,7406,0,0.0,,0,,30
+elargi,lycee,commune,وزان,ونانة,25,0,12123,0,0.0,,0,,30
+elargi,sante,province,الحسيمة,,559,0,232362,0,0.0,,0,,30
+elargi,sante,province,العرائش,,439,0,233041,0,0.0,,0,,30
+elargi,sante,province,المضيق - الفنيدق,,18,0,12702,0,0.0,,0,,30
+elargi,sante,province,تطوان,,406,0,171854,0,0.0,,0,,30
+elargi,sante,province,شفشاون,,792,0,349519,0,0.0,,0,,30
+elargi,sante,province,طنجة - أصيلة,,149,0,89346,0,0.0,,0,,30
+elargi,sante,province,فحص - انجرة,,145,0,95675,0,0.0,,0,,30
+elargi,sante,province,وزان,,509,0,197964,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,آيت قمرة,11,0,5129,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,أيت يوسف وعلي,10,0,9927,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,اربعاء تاوريرت,12,0,3798,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,ارواضي,22,0,6838,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,ازمورن,8,0,6345,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,اساكن,32,0,15144,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,النكور,5,0,7720,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,امرابطن,14,0,5186,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,بني ابشير,22,0,5401,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,بني احمد اموكزان,17,0,7580,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,بني اكميل,37,0,7741,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,بني بوشيبت,23,0,8909,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,بني بوفراح,25,0,8387,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,بني بونصار,22,0,6495,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,بني جميل مكصولين,29,0,7214,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,بني حذيفة,7,0,2608,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,بني عبد الله,12,0,4866,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,بني عمارت,18,0,5580,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,تاغزوت,10,0,4116,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,تامساوت,20,0,12856,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,تيفروين,9,0,3318,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,زاوية سيدي عبد القادر,15,0,4150,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,زرقت,19,0,5601,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,سنادة,31,0,8059,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,سيدي بوتميم,15,0,8460,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,سيدي بوزينب,16,0,2756,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,شقران,14,0,3290,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,عبد الغاية السواحل,34,0,24435,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,كتامة,21,0,16688,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,لوطا,11,0,4408,0,0.0,,0,,30
+elargi,sante,commune,الحسيمة,مولاي احمد الشريف,18,0,9357,0,0.0,,0,,30
+elargi,sante,commune,العرائش,أولاد اوشيح,16,0,13408,0,0.0,,0,,30
+elargi,sante,commune,العرائش,الساحل,18,0,11176,0,0.0,,0,,30
+elargi,sante,commune,العرائش,السواكن,20,0,12582,0,0.0,,0,,30
+elargi,sante,commune,العرائش,العوامرة,20,0,38217,0,0.0,,0,,30
+elargi,sante,commune,العرائش,بني عروس,27,0,7333,0,0.0,,0,,30
+elargi,sante,commune,العرائش,بني كرفط,23,0,11310,0,0.0,,0,,30
+elargi,sante,commune,العرائش,بوجديان,28,0,9623,0,0.0,,0,,30
+elargi,sante,commune,العرائش,تازروت,25,0,5448,0,0.0,,0,,30
+elargi,sante,commune,العرائش,تطفت,25,0,8657,0,0.0,,0,,30
+elargi,sante,commune,العرائش,ريصانة الجنوبية,15,0,17878,0,0.0,,0,,30
+elargi,sante,commune,العرائش,ريصانة الشمالية,23,0,12961,0,0.0,,0,,30
+elargi,sante,commune,العرائش,زعرورة,19,0,8611,0,0.0,,0,,30
+elargi,sante,commune,العرائش,زوادة,26,0,25286,0,0.0,,0,,30
+elargi,sante,commune,العرائش,سوق الطلبة,25,0,12854,0,0.0,,0,,30
+elargi,sante,commune,العرائش,سوق القلة,63,0,13590,0,0.0,,0,,30
+elargi,sante,commune,العرائش,عياشة,41,0,6925,0,0.0,,0,,30
+elargi,sante,commune,العرائش,قصر بجير,25,0,17182,0,0.0,,0,,30
+elargi,sante,commune,المضيق - الفنيدق,بليونش,5,0,4593,0,0.0,,0,,30
+elargi,sante,commune,المضيق - الفنيدق,عليين,13,0,8109,0,0.0,,0,,30
+elargi,sante,commune,تطوان,أزلا,18,0,22985,0,0.0,,0,,30
+elargi,sante,commune,تطوان,أولاد علي منصور,13,0,4683,0,0.0,,0,,30
+elargi,sante,commune,تطوان,الحمراء,15,0,11877,0,0.0,,0,,30
+elargi,sante,commune,تطوان,الخروب,10,0,2099,0,0.0,,0,,30
+elargi,sante,commune,تطوان,الزيتون,17,0,13472,0,0.0,,0,,30
+elargi,sante,commune,تطوان,الزينات,14,0,8214,0,0.0,,0,,30
+elargi,sante,commune,تطوان,السحتريين,21,0,8733,0,0.0,,0,,30
+elargi,sante,commune,تطوان,الملاليين,10,0,10874,0,0.0,,0,,30
+elargi,sante,commune,تطوان,الواد,28,0,10875,0,0.0,,0,,30
+elargi,sante,commune,تطوان,بغاغزة,25,0,6238,0,0.0,,0,,30
+elargi,sante,commune,تطوان,بني حرشن,44,0,6423,0,0.0,,0,,30
+elargi,sante,commune,تطوان,بني سعيد,35,0,10465,0,0.0,,0,,30
+elargi,sante,commune,تطوان,بني ليت,7,0,5004,0,0.0,,0,,30
+elargi,sante,commune,تطوان,بني يدر,27,0,4659,0,0.0,,0,,30
+elargi,sante,commune,تطوان,جبل لحبيب,14,0,2632,0,0.0,,0,,30
+elargi,sante,commune,تطوان,دار بني قريش,4,0,6002,0,0.0,,0,,30
+elargi,sante,commune,تطوان,زاوية سيدي قاسم,55,0,12851,0,0.0,,0,,30
+elargi,sante,commune,تطوان,سوق القديم,21,0,8699,0,0.0,,0,,30
+elargi,sante,commune,تطوان,صدينة,13,0,7619,0,0.0,,0,,30
+elargi,sante,commune,تطوان,عين لحصن,15,0,7450,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,اسطيحة,35,0,10896,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,الدردارة,36,0,11276,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,المنصورة,27,0,13526,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,امتار,28,0,8568,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,اونان,24,0,19494,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,باب برد,30,0,18795,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,باب تازة,20,0,23849,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,بني احمد الشرقية,16,0,10800,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,بني احمد الغربية,22,0,10623,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,بني بوزرة,40,0,15888,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,بني دركول,31,0,13984,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,بني رزين,30,0,16539,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,بني سلمان,55,0,21413,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,بني سميح,43,0,13918,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,بني صالح,18,0,10535,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,بني فغلوم,12,0,9260,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,بني منصور,33,0,16660,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,تاسيفت,20,0,6924,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,تزكان,34,0,12287,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,تلمبوط,30,0,8007,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,تمروت,28,0,24258,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,تنقوب,41,0,8097,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,فيفي,20,0,6762,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,لغدير,24,0,6454,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,متيوة,35,0,5865,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,واد ملحة,26,0,12075,0,0.0,,0,,30
+elargi,sante,commune,شفشاون,ووزكان,34,0,12766,0,0.0,,0,,30
+elargi,sante,commune,طنجة - أصيلة,اقواس برييش,11,0,4627,0,0.0,,0,,30
+elargi,sante,commune,طنجة - أصيلة,الساحل الشمالي,13,0,5028,0,0.0,,0,,30
+elargi,sante,commune,طنجة - أصيلة,العوامة,9,0,19052,0,0.0,,0,,30
+elargi,sante,commune,طنجة - أصيلة,المنزلة,19,0,2680,0,0.0,,0,,30
+elargi,sante,commune,طنجة - أصيلة,حجر النحل,8,0,25301,0,0.0,,0,,30
+elargi,sante,commune,طنجة - أصيلة,حد الغربية,41,0,12835,0,0.0,,0,,30
+elargi,sante,commune,طنجة - أصيلة,دار الشاوي,10,0,2975,0,0.0,,0,,30
+elargi,sante,commune,طنجة - أصيلة,سبت الزينات,17,0,7263,0,0.0,,0,,30
+elargi,sante,commune,طنجة - أصيلة,سيدي اليمني,21,0,9585,0,0.0,,0,,30
+elargi,sante,commune,فحص - انجرة,أنجرة,37,0,13488,0,0.0,,0,,30
+elargi,sante,commune,فحص - انجرة,البحراويين,8,0,15457,0,0.0,,0,,30
+elargi,sante,commune,فحص - انجرة,القصر الصغير,18,0,16559,0,0.0,,0,,30
+elargi,sante,commune,فحص - انجرة,القصر المجاز,23,0,12642,0,0.0,,0,,30
+elargi,sante,commune,فحص - انجرة,تغرامت,20,0,9305,0,0.0,,0,,30
+elargi,sante,commune,فحص - انجرة,جوامعة,22,0,10036,0,0.0,,0,,30
+elargi,sante,commune,فحص - انجرة,ملوسة,17,0,18188,0,0.0,,0,,30
+elargi,sante,commune,وزان,ابريكشة,26,0,7621,0,0.0,,0,,30
+elargi,sante,commune,وزان,ازغيرة,30,0,13415,0,0.0,,0,,30
+elargi,sante,commune,وزان,اسجن,25,0,11479,0,0.0,,0,,30
+elargi,sante,commune,وزان,امزفرون,17,0,6226,0,0.0,,0,,30
+elargi,sante,commune,وزان,بني كلة,52,0,13551,0,0.0,,0,,30
+elargi,sante,commune,وزان,تروال,29,0,11673,0,0.0,,0,,30
+elargi,sante,commune,وزان,زومي,67,0,31911,0,0.0,,0,,30
+elargi,sante,commune,وزان,سيدي أحمد الشريف,24,0,7913,0,0.0,,0,,30
+elargi,sante,commune,وزان,سيدي بوصبر,20,0,9667,0,0.0,,0,,30
+elargi,sante,commune,وزان,سيدي رضوان,33,0,13791,0,0.0,,0,,30
+elargi,sante,commune,وزان,عين بيضاء,36,0,10359,0,0.0,,0,,30
+elargi,sante,commune,وزان,قلعة بوقرة,25,0,13999,0,0.0,,0,,30
+elargi,sante,commune,وزان,لمجاعرة,31,0,12236,0,0.0,,0,,30
+elargi,sante,commune,وزان,مصمودة,30,0,14594,0,0.0,,0,,30
+elargi,sante,commune,وزان,مقريصات,39,0,7406,0,0.0,,0,,30
+elargi,sante,commune,وزان,ونانة,25,0,12123,0,0.0,,0,,30
+elargi,clinique_osm,province,الحسيمة,,559,144,232362,80349,34.57923412606192,165.5476593691132,80349,100.0,30
+elargi,clinique_osm,province,العرائش,,439,123,233041,91871,39.42267669637532,69.93849208119195,91871,100.0,30
+elargi,clinique_osm,province,المضيق - الفنيدق,,18,5,12702,4622,36.38797039836246,23.393425648539328,2044,44.22327996538295,30
+elargi,clinique_osm,province,تطوان,,406,111,171854,60502,35.20546510409999,45.61770718073142,53232,87.98386830187432,30
+elargi,clinique_osm,province,شفشاون,,792,163,349519,84872,24.28251396919767,69.06621639945432,72454,85.3685550004713,30
+elargi,clinique_osm,province,طنجة - أصيلة,,149,65,89346,54386,60.871219752423166,27.501164908380705,18965,34.87110653476998,30
+elargi,clinique_osm,province,فحص - انجرة,,145,83,95675,63709,66.58897308596812,25.371959001221768,21125,33.15858042034878,30
+elargi,clinique_osm,province,وزان,,509,4,197964,3902,1.9710654462427513,76.11375026935069,3902,100.0,30
+elargi,clinique_osm,commune,الحسيمة,آيت قمرة,11,7,5129,4288,83.60304152856307,189.748686313718,4288,100.0,30
+elargi,clinique_osm,commune,الحسيمة,أيت يوسف وعلي,10,5,9927,6359,64.05762063060341,204.43606139432956,6359,100.0,30
+elargi,clinique_osm,commune,الحسيمة,اربعاء تاوريرت,12,3,3798,1035,27.251184834123222,242.2355502021496,1035,100.0,30
+elargi,clinique_osm,commune,الحسيمة,ارواضي,22,5,6838,1674,24.480842351564785,182.525495001449,1674,100.0,30
+elargi,clinique_osm,commune,الحسيمة,ازمورن,8,2,6345,2189,34.499605988967694,207.38895949592455,2189,100.0,30
+elargi,clinique_osm,commune,الحسيمة,اساكن,32,4,15144,3858,25.47543581616482,112.87746518182185,3858,100.0,30
+elargi,clinique_osm,commune,الحسيمة,النكور,5,2,7720,3052,39.53367875647668,216.63576336527143,3052,100.0,30
+elargi,clinique_osm,commune,الحسيمة,امرابطن,14,2,5186,800,15.426147319706903,202.59067394789076,800,100.0,30
+elargi,clinique_osm,commune,الحسيمة,بني ابشير,22,7,5401,1763,32.64210331420107,200.3102856791639,1763,100.0,30
+elargi,clinique_osm,commune,الحسيمة,بني احمد اموكزان,17,2,7580,1537,20.277044854881268,179.13521476403696,1537,100.0,30
+elargi,clinique_osm,commune,الحسيمة,بني اكميل,37,8,7741,1700,21.960986952590105,154.50140320369667,1700,100.0,30
+elargi,clinique_osm,commune,الحسيمة,بني بوشيبت,23,2,8909,530,5.949040296329555,207.68471140880015,530,100.0,30
+elargi,clinique_osm,commune,الحسيمة,بني بوفراح,25,8,8387,2237,26.672230833432693,163.08313703646797,2237,100.0,30
+elargi,clinique_osm,commune,الحسيمة,بني بونصار,22,6,6495,1093,16.828329484218628,163.97429947679896,1093,100.0,30
+elargi,clinique_osm,commune,الحسيمة,بني جميل مكصولين,29,15,7214,3663,50.77626836706404,153.4335882577778,3663,100.0,30
+elargi,clinique_osm,commune,الحسيمة,بني حذيفة,7,4,2608,1416,54.29447852760736,166.59813198589097,1416,100.0,30
+elargi,clinique_osm,commune,الحسيمة,بني عبد الله,12,5,4866,1589,32.65515824085491,186.12877883624822,1589,100.0,30
+elargi,clinique_osm,commune,الحسيمة,بني عمارت,18,0,5580,0,0.0,,0,,30
+elargi,clinique_osm,commune,الحسيمة,تاغزوت,10,4,4116,2085,50.65597667638484,204.46336469672173,2085,100.0,30
+elargi,clinique_osm,commune,الحسيمة,تامساوت,20,0,12856,0,0.0,,0,,30
+elargi,clinique_osm,commune,الحسيمة,تيفروين,9,3,3318,1736,52.32067510548523,215.86877431713344,1736,100.0,30
+elargi,clinique_osm,commune,الحسيمة,زاوية سيدي عبد القادر,15,4,4150,1038,25.012048192771083,200.79588004131733,1038,100.0,30
+elargi,clinique_osm,commune,الحسيمة,زرقت,19,4,5601,926,16.532762006784502,162.69263561286286,926,100.0,30
+elargi,clinique_osm,commune,الحسيمة,سنادة,31,4,8059,1101,13.661744633329198,182.01302165887694,1101,100.0,30
+elargi,clinique_osm,commune,الحسيمة,سيدي بوتميم,15,9,8460,5875,69.44444444444444,154.40960016478198,5875,100.0,30
+elargi,clinique_osm,commune,الحسيمة,سيدي بوزينب,16,5,2756,1214,44.049346879535555,200.4078481871334,1214,100.0,30
+elargi,clinique_osm,commune,الحسيمة,شقران,14,1,3290,536,16.29179331306991,221.09325747991042,536,100.0,30
+elargi,clinique_osm,commune,الحسيمة,عبد الغاية السواحل,34,8,24435,9047,37.02475956619603,144.07232347401157,9047,100.0,30
+elargi,clinique_osm,commune,الحسيمة,كتامة,21,9,16688,11834,70.91323106423778,122.94125010217832,11834,100.0,30
+elargi,clinique_osm,commune,الحسيمة,لوطا,11,2,4408,1497,33.96098003629764,205.53735038689814,1497,100.0,30
+elargi,clinique_osm,commune,الحسيمة,مولاي احمد الشريف,18,4,9357,4677,49.983969220904136,124.98536647735489,4677,100.0,30
+elargi,clinique_osm,commune,العرائش,أولاد اوشيح,16,9,13408,8159,60.85173031026253,75.87007008182309,8159,100.0,30
+elargi,clinique_osm,commune,العرائش,الساحل,18,6,11176,3721,33.294559770937724,50.25992624768098,3721,100.0,30
+elargi,clinique_osm,commune,العرائش,السواكن,20,8,12582,5760,45.779685264663804,69.29955413283048,5760,100.0,30
+elargi,clinique_osm,commune,العرائش,العوامرة,20,8,38217,23426,61.29732841405657,64.19238808308832,23426,100.0,30
+elargi,clinique_osm,commune,العرائش,بني عروس,27,10,7333,2571,35.06068457657166,88.26898196578756,2571,100.0,30
+elargi,clinique_osm,commune,العرائش,بني كرفط,23,3,11310,3343,29.5579133510168,65.31635134302728,3343,100.0,30
+elargi,clinique_osm,commune,العرائش,بوجديان,28,0,9623,0,0.0,,0,,30
+elargi,clinique_osm,commune,العرائش,تازروت,25,5,5448,1006,18.465491923641704,65.33561724170941,1006,100.0,30
+elargi,clinique_osm,commune,العرائش,تطفت,25,13,8657,4890,56.48608062839321,99.49509441656878,4890,100.0,30
+elargi,clinique_osm,commune,العرائش,ريصانة الجنوبية,15,3,17878,5994,33.527240183465715,64.69456563436974,5994,100.0,30
+elargi,clinique_osm,commune,العرائش,ريصانة الشمالية,23,5,12961,6149,47.44232698094283,46.035428836216724,6149,100.0,30
+elargi,clinique_osm,commune,العرائش,زعرورة,19,6,8611,3009,34.94367669260249,90.97521006407918,3009,100.0,30
+elargi,clinique_osm,commune,العرائش,زوادة,26,9,25286,11005,43.522107094835086,70.8317416340764,11005,100.0,30
+elargi,clinique_osm,commune,العرائش,سوق الطلبة,25,3,12854,1341,10.432550178932628,85.90135819269722,1341,100.0,30
+elargi,clinique_osm,commune,العرائش,سوق القلة,63,16,13590,4141,30.47093451066961,76.36190910342349,4141,100.0,30
+elargi,clinique_osm,commune,العرائش,عياشة,41,11,6925,1836,26.512635379061372,64.64258052887405,1836,100.0,30
+elargi,clinique_osm,commune,العرائش,قصر بجير,25,8,17182,5520,32.12664416249564,80.54349255319725,5520,100.0,30
+elargi,clinique_osm,commune,المضيق - الفنيدق,بليونش,5,1,4593,2578,56.12889179185717,1.9453702160604351,0,0.0,30
+elargi,clinique_osm,commune,المضيق - الفنيدق,عليين,13,4,8109,2044,25.20656061166605,50.44483802864235,2044,100.0,30
+elargi,clinique_osm,commune,تطوان,أزلا,18,3,22985,5340,23.232542962801826,46.06908403510264,5340,100.0,30
+elargi,clinique_osm,commune,تطوان,أولاد علي منصور,13,0,4683,0,0.0,,0,,30
+elargi,clinique_osm,commune,تطوان,الحمراء,15,5,11877,8474,71.34798349751621,27.10544578493159,3819,45.06726457399103,30
+elargi,clinique_osm,commune,تطوان,الخروب,10,1,2099,336,16.00762267746546,79.89874216082767,336,100.0,30
+elargi,clinique_osm,commune,تطوان,الزيتون,17,4,13472,3861,28.659441805225654,47.13699542307256,3861,100.0,30
+elargi,clinique_osm,commune,تطوان,الزينات,14,1,8214,2188,26.63744825906988,41.50995534925549,2188,100.0,30
+elargi,clinique_osm,commune,تطوان,السحتريين,21,4,8733,3918,44.86430779800756,50.22033701050043,3918,100.0,30
+elargi,clinique_osm,commune,تطوان,الملاليين,10,7,10874,5887,54.1383115688799,40.69710544227612,5887,100.0,30
+elargi,clinique_osm,commune,تطوان,الواد,28,5,10875,1858,17.085057471264367,21.58125425529051,0,0.0,30
+elargi,clinique_osm,commune,تطوان,بغاغزة,25,6,6238,969,15.533824943892274,59.85536667681568,969,100.0,30
+elargi,clinique_osm,commune,تطوان,بني حرشن,44,13,6423,2346,36.52498832321345,37.55839937548071,1856,79.11338448422848,30
+elargi,clinique_osm,commune,تطوان,بني سعيد,35,2,10465,1392,13.301481127568085,54.944124178741646,1392,100.0,30
+elargi,clinique_osm,commune,تطوان,بني ليت,7,1,5004,1599,31.954436450839328,32.57103409702605,1599,100.0,30
+elargi,clinique_osm,commune,تطوان,بني يدر,27,10,4659,1899,40.759819703799096,64.47352886207051,1899,100.0,30
+elargi,clinique_osm,commune,تطوان,جبل لحبيب,14,5,2632,973,36.96808510638298,36.6242175333147,706,72.55909558067832,30
+elargi,clinique_osm,commune,تطوان,دار بني قريش,4,1,6002,1559,25.974675108297234,47.46099314127776,1559,100.0,30
+elargi,clinique_osm,commune,تطوان,زاوية سيدي قاسم,55,19,12851,6235,48.51762508754182,65.90130445431072,6235,100.0,30
+elargi,clinique_osm,commune,تطوان,سوق القديم,21,15,8699,6158,70.78974594781009,50.56042292853299,6158,100.0,30
+elargi,clinique_osm,commune,تطوان,صدينة,13,7,7619,4748,62.31788948680929,51.22775530483525,4748,100.0,30
+elargi,clinique_osm,commune,تطوان,عين لحصن,15,2,7450,762,10.228187919463087,47.163663013145765,762,100.0,30
+elargi,clinique_osm,commune,شفشاون,اسطيحة,35,4,10896,1553,14.252936857562409,82.47549388080485,1553,100.0,30
+elargi,clinique_osm,commune,شفشاون,الدردارة,36,11,11276,4269,37.859169918410785,19.85630395615835,0,0.0,30
+elargi,clinique_osm,commune,شفشاون,المنصورة,27,4,13526,2368,17.507023510276504,75.52552797030162,2368,100.0,30
+elargi,clinique_osm,commune,شفشاون,امتار,28,4,8568,714,8.333333333333334,120.03689283786619,714,100.0,30
+elargi,clinique_osm,commune,شفشاون,اونان,24,10,19494,7364,37.775725864368525,91.2211666391497,7364,100.0,30
+elargi,clinique_osm,commune,شفشاون,باب برد,30,9,18795,5921,31.503059324288376,66.96675426872117,5921,100.0,30
+elargi,clinique_osm,commune,شفشاون,باب تازة,20,6,23849,10331,43.31837812906201,29.96600323420926,3755,36.34691704578453,30
+elargi,clinique_osm,commune,شفشاون,بني احمد الشرقية,16,1,10800,374,3.462962962962963,59.609948320128716,374,100.0,30
+elargi,clinique_osm,commune,شفشاون,بني احمد الغربية,22,0,10623,0,0.0,,0,,30
+elargi,clinique_osm,commune,شفشاون,بني بوزرة,40,14,15888,7515,47.29984894259819,94.39203837324939,7515,100.0,30
+elargi,clinique_osm,commune,شفشاون,بني دركول,31,14,13984,6850,48.984553775743706,38.263841426865994,6850,100.0,30
+elargi,clinique_osm,commune,شفشاون,بني رزين,30,6,16539,2625,15.871576274260837,103.58843229564721,2625,100.0,30
+elargi,clinique_osm,commune,شفشاون,بني سلمان,55,10,21413,3972,18.549479288282818,60.94126980024396,3972,100.0,30
+elargi,clinique_osm,commune,شفشاون,بني سميح,43,10,13918,3572,25.664606983762035,121.2067931359338,3572,100.0,30
+elargi,clinique_osm,commune,شفشاون,بني صالح,18,3,10535,1866,17.712387280493594,48.70575502641112,1866,100.0,30
+elargi,clinique_osm,commune,شفشاون,بني فغلوم,12,1,9260,1615,17.44060475161987,61.388062038460625,1615,100.0,30
+elargi,clinique_osm,commune,شفشاون,بني منصور,33,9,16660,4903,29.429771908763506,96.0071050796066,4903,100.0,30
+elargi,clinique_osm,commune,شفشاون,تاسيفت,20,3,6924,1189,17.17215482380127,39.388232263447534,1189,100.0,30
+elargi,clinique_osm,commune,شفشاون,تزكان,34,2,12287,3661,29.79571905265728,57.471246183638925,3661,100.0,30
+elargi,clinique_osm,commune,شفشاون,تلمبوط,30,4,8007,1565,19.545397776945173,19.275032987331887,530,33.86581469648562,30
+elargi,clinique_osm,commune,شفشاون,تمروت,28,3,24258,3423,14.110808805342568,106.14647172271468,3423,100.0,30
+elargi,clinique_osm,commune,شفشاون,تنقوب,41,11,8097,2878,35.54402865258738,43.51316674165353,2878,100.0,30
+elargi,clinique_osm,commune,شفشاون,فيفي,20,9,6762,2514,37.17834960070985,55.03357152932417,2514,100.0,30
+elargi,clinique_osm,commune,شفشاون,لغدير,24,3,6454,538,8.33591571118686,23.740929223931598,0,0.0,30
+elargi,clinique_osm,commune,شفشاون,متيوة,35,10,5865,2256,38.46547314578005,146.70454511557028,2256,100.0,30
+elargi,clinique_osm,commune,شفشاون,واد ملحة,26,0,12075,0,0.0,,0,,30
+elargi,clinique_osm,commune,شفشاون,ووزكان,34,2,12766,1036,8.115306282312392,141.93570713979565,1036,100.0,30
+elargi,clinique_osm,commune,طنجة - أصيلة,اقواس برييش,11,7,4627,2153,46.53122973849146,31.952318703753534,1875,87.08778448676266,30
+elargi,clinique_osm,commune,طنجة - أصيلة,الساحل الشمالي,13,8,5028,3744,74.46300715990454,41.112043213846995,3744,100.0,30
+elargi,clinique_osm,commune,طنجة - أصيلة,العوامة,9,5,19052,7298,38.305689691370986,14.776935896229027,0,0.0,30
+elargi,clinique_osm,commune,طنجة - أصيلة,المنزلة,19,5,2680,1005,37.5,36.446772075333094,1005,100.0,30
+elargi,clinique_osm,commune,طنجة - أصيلة,حجر النحل,8,8,25301,25301,100.0,21.453856892929693,623,2.4623532666693015,30
+elargi,clinique_osm,commune,طنجة - أصيلة,حد الغربية,41,12,12835,5109,39.80522010128555,40.62601093472099,5109,100.0,30
+elargi,clinique_osm,commune,طنجة - أصيلة,دار الشاوي,10,4,2975,1875,63.02521008403362,28.28066001319918,0,0.0,30
+elargi,clinique_osm,commune,طنجة - أصيلة,سبت الزينات,17,8,7263,1933,26.61434668869613,26.56826852787889,641,33.16088980858769,30
+elargi,clinique_osm,commune,طنجة - أصيلة,سيدي اليمني,21,8,9585,5968,62.26395409494001,45.86886979496273,5968,100.0,30
+elargi,clinique_osm,commune,فحص - انجرة,أنجرة,37,17,13488,7703,57.110023724792406,48.97374368656095,7703,100.0,30
+elargi,clinique_osm,commune,فحص - انجرة,البحراويين,8,7,15457,14785,95.65245519829203,10.916582849490155,0,0.0,30
+elargi,clinique_osm,commune,فحص - انجرة,القصر الصغير,18,14,16559,13798,83.32628781931275,27.890685997739904,6235,45.187708363530945,30
+elargi,clinique_osm,commune,فحص - انجرة,القصر المجاز,23,11,12642,5899,46.66192058218636,32.07199553984952,3119,52.873368367519916,30
+elargi,clinique_osm,commune,فحص - انجرة,تغرامت,20,13,9305,5918,63.60021493820527,25.378141943851176,1583,26.748901655964854,30
+elargi,clinique_osm,commune,فحص - انجرة,جوامعة,22,10,10036,5482,54.62335591869271,21.426526481081865,734,13.389273987595768,30
+elargi,clinique_osm,commune,فحص - انجرة,ملوسة,17,11,18188,10124,55.663074554651416,23.320748882077925,1751,17.295535361517185,30
+elargi,clinique_osm,commune,وزان,ابريكشة,26,1,7621,602,7.899225823382758,59.31955123629857,602,100.0,30
+elargi,clinique_osm,commune,وزان,ازغيرة,30,0,13415,0,0.0,,0,,30
+elargi,clinique_osm,commune,وزان,اسجن,25,2,11479,3093,26.944855823678022,80.45677200165848,3093,100.0,30
+elargi,clinique_osm,commune,وزان,امزفرون,17,0,6226,0,0.0,,0,,30
+elargi,clinique_osm,commune,وزان,بني كلة,52,0,13551,0,0.0,,0,,30
+elargi,clinique_osm,commune,وزان,تروال,29,0,11673,0,0.0,,0,,30
+elargi,clinique_osm,commune,وزان,زومي,67,0,31911,0,0.0,,0,,30
+elargi,clinique_osm,commune,وزان,سيدي أحمد الشريف,24,0,7913,0,0.0,,0,,30
+elargi,clinique_osm,commune,وزان,سيدي بوصبر,20,0,9667,0,0.0,,0,,30
+elargi,clinique_osm,commune,وزان,سيدي رضوان,33,0,13791,0,0.0,,0,,30
+elargi,clinique_osm,commune,وزان,عين بيضاء,36,0,10359,0,0.0,,0,,30
+elargi,clinique_osm,commune,وزان,قلعة بوقرة,25,0,13999,0,0.0,,0,,30
+elargi,clinique_osm,commune,وزان,لمجاعرة,31,0,12236,0,0.0,,0,,30
+elargi,clinique_osm,commune,وزان,مصمودة,30,0,14594,0,0.0,,0,,30
+elargi,clinique_osm,commune,وزان,مقريصات,39,1,7406,207,2.7950310559006213,60.06129423007231,207,100.0,30
+elargi,clinique_osm,commune,وزان,ونانة,25,0,12123,0,0.0,,0,,30

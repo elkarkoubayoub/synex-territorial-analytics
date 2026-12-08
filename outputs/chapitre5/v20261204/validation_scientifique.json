@@ -1,0 +1,11 @@
+{
+  "echantillon_externe": "INDISPONIBLE",
+  "comparaison_terrain": "NON_VÉRIFIÉ",
+  "figure_FV1": "NON_PRODUITE",
+  "biais_terrain": null,
+  "mae_terrain": null,
+  "v7": "NON_VÉRIFIÉ",
+  "v7_b": "NON_VÉRIFIÉ",
+  "limite_bande_frontaliere": "retrait d’offre locale à 5 km du périmètre provincial agrégé, littoral inclus",
+  "mclp_demande_commune": "non calculé pour le MCLP ; différence d’origine étudiée pour 2SFCA"
+}

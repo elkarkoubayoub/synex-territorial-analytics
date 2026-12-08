@@ -1,0 +1,2 @@
+﻿id_scenario,gap_highs,minimum_exhaustif,gain_exhaustif,solution_publiee_certifiee,seconds,preuve
+clinique_osm__standard__45__05__maximin,0.2067080076939965,0.375496174121238,313389,True,2.0781403000000864,Maximin certifié par énumération exhaustive après dominance : 501942 combinaisons

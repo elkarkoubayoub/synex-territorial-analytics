@@ -1,0 +1,52 @@
+{
+  "matrice": "OD dirigée · 3 600 s · enregistrement d'un zéro lorsque le nœud est partagé",
+  "scenario": "origine_stable_1000m",
+  "version_graphe": "bd513954efd823842acb6ddf01046d13efec35c862833615f2b445847173b51e",
+  "seuil_max_sec": 3600,
+  "validation_same_scenario_ok": true,
+  "controle_publie_rejoue": 7817,
+  "controle_publie_matrice_stable": 6185,
+  "controle_publie_origine_stable_sans_limite": 7767,
+  "historiques_plus_60_min": 1585,
+  "historiques_noeud_different_ou_manquant": 50,
+  "paires": 86588,
+  "noeuds_origines": 607,
+  "noeuds_destinations": 736,
+  "estimation_origine": "jointure de la matrice à demande_stable.parquet ; route absente = hors seuil ou inaccessible",
+  "offre": "unitaire · établissements par habitant",
+  "profils": [
+    {
+      "lot": 16,
+      "calc_s": 7.357620099999622,
+      "memoire_processus_pic_octets": 234807296,
+      "tampon_theorique_octets": 7768064,
+      "paires": 86588
+    },
+    {
+      "lot": 32,
+      "calc_s": 7.286796700002014,
+      "memoire_processus_pic_octets": 234807296,
+      "tampon_theorique_octets": 15536128,
+      "paires": 86588
+    },
+    {
+      "lot": 64,
+      "calc_s": 8.276245600001857,
+      "memoire_processus_pic_octets": 234807296,
+      "tampon_theorique_octets": 31072256,
+      "paires": 86588
+    },
+    {
+      "lot": 128,
+      "calc_s": 6.716522099999565,
+      "memoire_processus_pic_octets": 249454592,
+      "tampon_theorique_octets": 62144512,
+      "paires": 86588
+    }
+  ],
+  "sources": {
+    "demande_stable.parquet": "23d50687cfc58e2b9f1f5e983729872321e4a312e3390d7d8a22f1c4e33778ce",
+    "offre_admise.parquet": "8ce41ac3d5b367390dff6c81cbdc253fc06508c60ab46e2d4d7c42cdfb0be238"
+  },
+  "origine_invalide": "id de nœud manquant"
+}

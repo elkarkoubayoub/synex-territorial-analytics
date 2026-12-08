@@ -1,0 +1,15 @@
+{
+  "autorisation": "Oui, valider séparément le rejeu historique et la matrice analytique (recommandé)",
+  "cible": "Étape 4",
+  "statut": "OK_SUR_DEUX_CONTROLES",
+  "controle_initial_sha256": "cfac250e225e3ae2295c84d24b8dbab9fa29e67b4e87baf4777f385229ad56b8",
+  "controle_historique": "7 817 minima reproduits sur les nœuds publiés",
+  "controle_analytique": "OD stable bornée à 60 minutes vérifiée par Dijkstra direct et par les minima stables",
+  "comparaison_des_scenarios": {
+    "metrique": "Minima historiques retrouvés dans OD stable à 60 min",
+    "valeur": 6185,
+    "reference": 7817,
+    "tolerance": 0,
+    "statut": "ÉCART"
+  }
+}

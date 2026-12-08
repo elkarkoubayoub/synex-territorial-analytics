@@ -1,0 +1,723 @@
+{
+  "controle_sortie": "OK",
+  "controles": [
+    {
+      "metrique": "Codes uniques en demande",
+      "valeur": 3017,
+      "reference": 3017,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Population conservée",
+      "valeur": 1382463,
+      "reference": 1382463,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "IDs de nœud absents du graphe",
+      "valeur": 0,
+      "reference": 0,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Rejets de destination à plus de 1 km",
+      "valeur": 89,
+      "reference": 89,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Points communaux liés",
+      "valeur": 129,
+      "reference": 129,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "primaire · provinces avec offre",
+      "valeur": 6,
+      "reference": 6,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "primaire · replis historiques",
+      "valeur": 4,
+      "reference": 4,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "college · provinces avec offre",
+      "valeur": 8,
+      "reference": 8,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "college · replis historiques",
+      "valeur": 4,
+      "reference": 4,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "lycee · provinces avec offre",
+      "valeur": 7,
+      "reference": 7,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "lycee · replis historiques",
+      "valeur": 4,
+      "reference": 4,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "sante · provinces avec offre",
+      "valeur": 7,
+      "reference": 7,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "sante · replis historiques",
+      "valeur": 4,
+      "reference": 4,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "clinique_osm · provinces avec offre",
+      "valeur": 3,
+      "reference": 3,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "clinique_osm · replis historiques",
+      "valeur": 4,
+      "reference": 4,
+      "tolerance": 0,
+      "statut": "OK"
+    }
+  ],
+  "observations": [
+    {
+      "service": "primaire",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "établissements partageant un nœud",
+      "valeur": 95,
+      "unite": "établissements"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement médian",
+      "valeur": 50.723031382849996,
+      "unite": "m"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement p95",
+      "valeur": 587.24903377825,
+      "unite": "m"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement maximum",
+      "valeur": 989.731824045,
+      "unite": "m"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "taux ≤ 500 m",
+      "valeur": 0.9242424242424242,
+      "unite": "part"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "taux ≤ 1 000 m",
+      "valeur": 1.0,
+      "unite": "part"
+    },
+    {
+      "service": "college",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "établissements partageant un nœud",
+      "valeur": 16,
+      "unite": "établissements"
+    },
+    {
+      "service": "college",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement médian",
+      "valeur": 42.0237079241,
+      "unite": "m"
+    },
+    {
+      "service": "college",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement p95",
+      "valeur": 330.1054096024998,
+      "unite": "m"
+    },
+    {
+      "service": "college",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement maximum",
+      "valeur": 664.053325432,
+      "unite": "m"
+    },
+    {
+      "service": "college",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "taux ≤ 500 m",
+      "valeur": 0.9823788546255506,
+      "unite": "part"
+    },
+    {
+      "service": "college",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "taux ≤ 1 000 m",
+      "valeur": 1.0,
+      "unite": "part"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "établissements partageant un nœud",
+      "valeur": 10,
+      "unite": "établissements"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement médian",
+      "valeur": 43.1856612543,
+      "unite": "m"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement p95",
+      "valeur": 347.0863625744504,
+      "unite": "m"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement maximum",
+      "valeur": 966.377073495,
+      "unite": "m"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "taux ≤ 500 m",
+      "valeur": 0.9746835443037974,
+      "unite": "part"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "taux ≤ 1 000 m",
+      "valeur": 1.0,
+      "unite": "part"
+    },
+    {
+      "service": "sante",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "établissements partageant un nœud",
+      "valeur": 8,
+      "unite": "établissements"
+    },
+    {
+      "service": "sante",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement médian",
+      "valeur": 40.4607772689,
+      "unite": "m"
+    },
+    {
+      "service": "sante",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement p95",
+      "valeur": 157.414949943,
+      "unite": "m"
+    },
+    {
+      "service": "sante",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement maximum",
+      "valeur": 241.474837894,
+      "unite": "m"
+    },
+    {
+      "service": "sante",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "taux ≤ 500 m",
+      "valeur": 1.0,
+      "unite": "part"
+    },
+    {
+      "service": "sante",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "taux ≤ 1 000 m",
+      "valeur": 1.0,
+      "unite": "part"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "établissements partageant un nœud",
+      "valeur": 0,
+      "unite": "établissements"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement médian",
+      "valeur": 26.82599247525,
+      "unite": "m"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement p95",
+      "valeur": 124.5589430635,
+      "unite": "m"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "rattachement maximum",
+      "valeur": 159.370226734,
+      "unite": "m"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "taux ≤ 500 m",
+      "valeur": 1.0,
+      "unite": "part"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": null,
+      "perimetre": "offre admise",
+      "metrique": "taux ≤ 1 000 m",
+      "valeur": 1.0,
+      "unite": "part"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "COMMUNE",
+      "metrique": "douars",
+      "valeur": 980,
+      "unite": "douars"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "COMMUNE",
+      "metrique": "population",
+      "valeur": 393416,
+      "unite": "habitants"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "COMMUNE",
+      "metrique": "part de P",
+      "valeur": 0.2845761514051371,
+      "unite": "part"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "COMMUNE",
+      "metrique": "rattachement médian",
+      "valeur": 611.8092295157328,
+      "unite": "m"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "COMMUNE",
+      "metrique": "rattachement p95",
+      "valeur": 896.7715001279554,
+      "unite": "m"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "COMMUNE",
+      "metrique": "rattachement maximum",
+      "valeur": 983.8328930652272,
+      "unite": "m"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "COMMUNE",
+      "metrique": "taux ≤ 500 m",
+      "valeur": 0.4,
+      "unite": "part"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "COMMUNE",
+      "metrique": "taux ≤ 1 000 m",
+      "valeur": 1.0,
+      "unite": "part"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "DOUAR",
+      "metrique": "douars",
+      "valeur": 610,
+      "unite": "douars"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "DOUAR",
+      "metrique": "population",
+      "valeur": 399865,
+      "unite": "habitants"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "DOUAR",
+      "metrique": "part de P",
+      "valeur": 0.2892410140452222,
+      "unite": "part"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "DOUAR",
+      "metrique": "rattachement médian",
+      "valeur": 415.8242558938706,
+      "unite": "m"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "DOUAR",
+      "metrique": "rattachement p95",
+      "valeur": 929.1201546609118,
+      "unite": "m"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "DOUAR",
+      "metrique": "rattachement maximum",
+      "valeur": 994.2882442001787,
+      "unite": "m"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "DOUAR",
+      "metrique": "taux ≤ 500 m",
+      "valeur": 0.5737704918032787,
+      "unite": "part"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "DOUAR",
+      "metrique": "taux ≤ 1 000 m",
+      "valeur": 1.0,
+      "unite": "part"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "NON_RATTACHE",
+      "metrique": "douars",
+      "valeur": 1427,
+      "unite": "douars"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "NON_RATTACHE",
+      "metrique": "population",
+      "valeur": 589182,
+      "unite": "habitants"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "NON_RATTACHE",
+      "metrique": "part de P",
+      "valeur": 0.42618283454964073,
+      "unite": "part"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "NON_RATTACHE",
+      "metrique": "rattachement médian",
+      "valeur": 1894.2689897207251,
+      "unite": "m"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "NON_RATTACHE",
+      "metrique": "rattachement p95",
+      "valeur": 4967.296643732936,
+      "unite": "m"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "NON_RATTACHE",
+      "metrique": "rattachement maximum",
+      "valeur": 6061.087221594746,
+      "unite": "m"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "NON_RATTACHE",
+      "metrique": "taux ≤ 500 m",
+      "valeur": 0.0,
+      "unite": "part"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "NON_RATTACHE",
+      "metrique": "taux ≤ 1 000 m",
+      "valeur": 0.0,
+      "unite": "part"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_RATTACHEMENT_SUP_1000_M · douars",
+      "valeur": 1436,
+      "unite": "douars"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_RATTACHEMENT_SUP_1000_M · population",
+      "valeur": 593069,
+      "unite": "habitants"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_SANS_CHEMIN_DANS_LE_SEUIL · douars",
+      "valeur": 18,
+      "unite": "douars"
+    },
+    {
+      "service": "clinique_osm",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_SANS_CHEMIN_DANS_LE_SEUIL · population",
+      "valeur": 5580,
+      "unite": "habitants"
+    },
+    {
+      "service": "college",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_RATTACHEMENT_SUP_1000_M · douars",
+      "valeur": 1435,
+      "unite": "douars"
+    },
+    {
+      "service": "college",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_RATTACHEMENT_SUP_1000_M · population",
+      "valeur": 592876,
+      "unite": "habitants"
+    },
+    {
+      "service": "college",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_SANS_CHEMIN_DANS_LE_SEUIL · douars",
+      "valeur": 18,
+      "unite": "douars"
+    },
+    {
+      "service": "college",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_SANS_CHEMIN_DANS_LE_SEUIL · population",
+      "valeur": 5580,
+      "unite": "habitants"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_RATTACHEMENT_SUP_1000_M · douars",
+      "valeur": 1436,
+      "unite": "douars"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_RATTACHEMENT_SUP_1000_M · population",
+      "valeur": 593069,
+      "unite": "habitants"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_SANS_CHEMIN_DANS_LE_SEUIL · douars",
+      "valeur": 18,
+      "unite": "douars"
+    },
+    {
+      "service": "lycee",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_SANS_CHEMIN_DANS_LE_SEUIL · population",
+      "valeur": 5580,
+      "unite": "habitants"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_RATTACHEMENT_SUP_1000_M · douars",
+      "valeur": 1435,
+      "unite": "douars"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_RATTACHEMENT_SUP_1000_M · population",
+      "valeur": 592876,
+      "unite": "habitants"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_SANS_CHEMIN_DANS_LE_SEUIL · douars",
+      "valeur": 18,
+      "unite": "douars"
+    },
+    {
+      "service": "primaire",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_SANS_CHEMIN_DANS_LE_SEUIL · population",
+      "valeur": 5580,
+      "unite": "habitants"
+    },
+    {
+      "service": "sante",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_RATTACHEMENT_SUP_1000_M · douars",
+      "valeur": 1436,
+      "unite": "douars"
+    },
+    {
+      "service": "sante",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_RATTACHEMENT_SUP_1000_M · population",
+      "valeur": 593069,
+      "unite": "habitants"
+    },
+    {
+      "service": "sante",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_SANS_CHEMIN_DANS_LE_SEUIL · douars",
+      "valeur": 18,
+      "unite": "douars"
+    },
+    {
+      "service": "sante",
+      "seuil_min": null,
+      "perimetre": "historique",
+      "metrique": "COMMUNE_SANS_CHEMIN_DANS_LE_SEUIL · population",
+      "valeur": 5580,
+      "unite": "habitants"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "origine_stable",
+      "metrique": "POINT_COMMUNAL_AU_DELA_DU_SEUIL · douars",
+      "valeur": 1427,
+      "unite": "douars"
+    },
+    {
+      "service": null,
+      "seuil_min": null,
+      "perimetre": "origine_stable",
+      "metrique": "POINT_COMMUNAL_AU_DELA_DU_SEUIL · population",
+      "valeur": 589182,
+      "unite": "habitants"
+    }
+  ],
+  "graine": 42,
+  "date": "2026-12-04T17:20:35+00:00",
+  "manifeste_entrees": "../manifeste_entrees.json"
+}

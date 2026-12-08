@@ -1,0 +1,584 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "hotosm_mar_education_facilities-osm",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -17.0892802,
+          20.8317806
+        ],
+        [
+          -1.0030484,
+          20.8317806
+        ],
+        [
+          -1.0030484,
+          35.9075423
+        ],
+        [
+          -17.0892802,
+          35.9075423
+        ],
+        [
+          -17.0892802,
+          20.8317806
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -17.0892802,
+    20.8317806,
+    -1.0030484,
+    35.9075423
+  ],
+  "properties": {
+    "oex:category": "education_facilities",
+    "oex:source": "osm",
+    "oex:dataset_source": "OpenStreetMap (Geofabrik MAR 2026-10-12)",
+    "oex:snapshot": "2026-10-12",
+    "oex:boundary": "geoBoundaries gbOpen ADM0",
+    "oex:version": "0.4.16",
+    "oex:pcode_source_date": "2025-07-29",
+    "oex:geometry_types": {
+      "POLYGON": 4580,
+      "POINT": 2938,
+      "MULTIPOLYGON": 5
+    },
+    "title": "Education Facilities of Morocco",
+    "description": "7,523 features: 4,580 polygons, 2,938 points, 5 multipolygons. 3 of 13 attributes are filled for at least half of the features.",
+    "license": "ODbL-1.0",
+    "created": "2026-10-12T19:17:26Z",
+    "keywords": [
+      "education facilities-schools",
+      "geodata"
+    ],
+    "providers": [
+      {
+        "name": "OpenStreetMap (Geofabrik MAR 2026-10-12)",
+        "roles": [
+          "producer",
+          "licensor"
+        ]
+      }
+    ],
+    "proj:code": "EPSG:4326",
+    "table:row_count": 7523,
+    "table:primary_geometry": "geom",
+    "table:columns": [
+      {
+        "name": "id",
+        "type": "VARCHAR",
+        "oex:null_count": 0,
+        "oex:null_percent": 0.0,
+        "oex:distinct_count": 7523,
+        "oex:top_values": []
+      },
+      {
+        "name": "name",
+        "type": "VARCHAR",
+        "oex:null_count": 2340,
+        "oex:null_percent": 31.1,
+        "oex:distinct_count": 4829,
+        "oex:top_values": []
+      },
+      {
+        "name": "name_en",
+        "type": "VARCHAR",
+        "oex:null_count": 7322,
+        "oex:null_percent": 97.33,
+        "oex:distinct_count": 192,
+        "oex:top_values": [
+          {
+            "value": "School",
+            "count": 4
+          },
+          {
+            "value": "Faculty of Letters and Human Sciences",
+            "count": 2
+          },
+          {
+            "value": "Hassan II High School",
+            "count": 2
+          },
+          {
+            "value": "college ouled settout",
+            "count": 2
+          },
+          {
+            "value": "Mohammed VI University of Sciences and Health",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "name": "name_ar",
+        "type": "VARCHAR",
+        "oex:null_count": 5110,
+        "oex:null_percent": 67.93,
+        "oex:distinct_count": 2187,
+        "oex:top_values": []
+      },
+      {
+        "name": "name_fr",
+        "type": "VARCHAR",
+        "oex:null_count": 5226,
+        "oex:null_percent": 69.47,
+        "oex:distinct_count": 2183,
+        "oex:top_values": []
+      },
+      {
+        "name": "name_tzm",
+        "type": "VARCHAR",
+        "oex:null_count": 7523,
+        "oex:null_percent": 100.0,
+        "oex:distinct_count": 0,
+        "oex:top_values": []
+      },
+      {
+        "name": "amenity",
+        "type": "VARCHAR",
+        "oex:null_count": 1746,
+        "oex:null_percent": 23.21,
+        "oex:distinct_count": 9,
+        "oex:top_values": [
+          {
+            "value": "school",
+            "count": 5180
+          },
+          {
+            "value": "college",
+            "count": 281
+          },
+          {
+            "value": "university",
+            "count": 249
+          },
+          {
+            "value": "kindergarten",
+            "count": 61
+          },
+          {
+            "value": "place_of_worship",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "name": "building",
+        "type": "VARCHAR",
+        "oex:null_count": 5505,
+        "oex:null_percent": 73.18,
+        "oex:distinct_count": 12,
+        "oex:top_values": [
+          {
+            "value": "school",
+            "count": 1429
+          },
+          {
+            "value": "university",
+            "count": 278
+          },
+          {
+            "value": "college",
+            "count": 154
+          },
+          {
+            "value": "yes",
+            "count": 123
+          },
+          {
+            "value": "kindergarten",
+            "count": 14
+          }
+        ]
+      },
+      {
+        "name": "operator_type",
+        "type": "VARCHAR",
+        "oex:null_count": 7384,
+        "oex:null_percent": 98.15,
+        "oex:distinct_count": 9,
+        "oex:top_values": [
+          {
+            "value": "private",
+            "count": 65
+          },
+          {
+            "value": "public",
+            "count": 57
+          },
+          {
+            "value": "government",
+            "count": 8
+          },
+          {
+            "value": "university",
+            "count": 3
+          },
+          {
+            "value": "public/government",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "name": "capacity_persons",
+        "type": "VARCHAR",
+        "oex:null_count": 7523,
+        "oex:null_percent": 100.0,
+        "oex:distinct_count": 0,
+        "oex:top_values": []
+      },
+      {
+        "name": "addr_full",
+        "type": "VARCHAR",
+        "oex:null_count": 7519,
+        "oex:null_percent": 99.95,
+        "oex:distinct_count": 4,
+        "oex:top_values": [
+          {
+            "value": "535 COIN DE LA RUE SHARIF AL RADI ET DE LA RUE JENIN, LOTISSEMENT WAFIQ, BERRECHID 26100",
+            "count": 1
+          },
+          {
+            "value": "Av. Mohammed VI, Béni Mellal, Morocco",
+            "count": 1
+          },
+          {
+            "value": "184 lotissement Chama, Berrechid, Berrechid",
+            "count": 1
+          },
+          {
+            "value": "193 Lotissement Hajoui Dokkarat",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "name": "addr_city",
+        "type": "VARCHAR",
+        "oex:null_count": 6947,
+        "oex:null_percent": 92.34,
+        "oex:distinct_count": 174,
+        "oex:top_values": [
+          {
+            "value": "الرباط",
+            "count": 58
+          },
+          {
+            "value": "Tanger طنجة",
+            "count": 33
+          },
+          {
+            "value": "Oujda",
+            "count": 31
+          },
+          {
+            "value": "Casablanca ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ الدار البيضاء",
+            "count": 28
+          },
+          {
+            "value": "Rabat ⵔⴱⴰⵟ الرباط",
+            "count": 22
+          }
+        ]
+      },
+      {
+        "name": "source",
+        "type": "VARCHAR",
+        "oex:null_count": 7523,
+        "oex:null_percent": 100.0,
+        "oex:distinct_count": 0,
+        "oex:top_values": []
+      },
+      {
+        "name": "adm0_pcode",
+        "type": "VARCHAR",
+        "oex:null_count": 0,
+        "oex:null_percent": 0.0,
+        "oex:distinct_count": 1,
+        "oex:top_values": [
+          {
+            "value": "MAR",
+            "count": 7523
+          }
+        ]
+      },
+      {
+        "name": "adm0_name",
+        "type": "VARCHAR",
+        "oex:null_count": 0,
+        "oex:null_percent": 0.0,
+        "oex:distinct_count": 1,
+        "oex:top_values": [
+          {
+            "value": "Morocco",
+            "count": 7523
+          }
+        ]
+      },
+      {
+        "name": "adm1_pcode",
+        "type": "VARCHAR",
+        "oex:null_count": 108,
+        "oex:null_percent": 1.44,
+        "oex:distinct_count": 10,
+        "oex:top_values": [
+          {
+            "value": "MA010",
+            "count": 1617
+          },
+          {
+            "value": "MA002",
+            "count": 1180
+          },
+          {
+            "value": "MA004",
+            "count": 993
+          },
+          {
+            "value": "MA007",
+            "count": 957
+          },
+          {
+            "value": "MA008",
+            "count": 873
+          }
+        ]
+      },
+      {
+        "name": "adm1_name",
+        "type": "VARCHAR",
+        "oex:null_count": 108,
+        "oex:null_percent": 1.44,
+        "oex:distinct_count": 10,
+        "oex:top_values": [
+          {
+            "value": "Tanger-Tétouan-Al Hoceima",
+            "count": 1617
+          },
+          {
+            "value": "Grand Casablanca-Settat",
+            "count": 1180
+          },
+          {
+            "value": "Fès-Meknès",
+            "count": 993
+          },
+          {
+            "value": "Oriental",
+            "count": 957
+          },
+          {
+            "value": "Rabat-Salé-Kénitra",
+            "count": 873
+          }
+        ]
+      },
+      {
+        "name": "adm2_pcode",
+        "type": "VARCHAR",
+        "oex:null_count": 108,
+        "oex:null_percent": 1.44,
+        "oex:distinct_count": 68,
+        "oex:top_values": [
+          {
+            "value": "MA002005",
+            "count": 778
+          },
+          {
+            "value": "MA010006",
+            "count": 487
+          },
+          {
+            "value": "MA004002",
+            "count": 432
+          },
+          {
+            "value": "MA004001",
+            "count": 399
+          },
+          {
+            "value": "MA008002",
+            "count": 356
+          }
+        ]
+      },
+      {
+        "name": "adm2_name",
+        "type": "VARCHAR",
+        "oex:null_count": 108,
+        "oex:null_percent": 1.44,
+        "oex:distinct_count": 68,
+        "oex:top_values": [
+          {
+            "value": "Casablanca",
+            "count": 778
+          },
+          {
+            "value": "Tanger -Assilah",
+            "count": 487
+          },
+          {
+            "value": "Meknès",
+            "count": 432
+          },
+          {
+            "value": "Fès",
+            "count": 399
+          },
+          {
+            "value": "Rabat",
+            "count": 356
+          }
+        ]
+      },
+      {
+        "name": "adm3_pcode",
+        "type": "VARCHAR",
+        "oex:null_count": 108,
+        "oex:null_percent": 1.44,
+        "oex:distinct_count": 642,
+        "oex:top_values": [
+          {
+            "value": "MA0090010010101",
+            "count": 283
+          },
+          {
+            "value": "MA0040020610101",
+            "count": 246
+          },
+          {
+            "value": "MA0040012310101",
+            "count": 230
+          },
+          {
+            "value": "MA0020051410103",
+            "count": 222
+          },
+          {
+            "value": "MA0070014110123",
+            "count": 204
+          }
+        ]
+      },
+      {
+        "name": "adm3_name",
+        "type": "VARCHAR",
+        "oex:null_count": 108,
+        "oex:null_percent": 1.44,
+        "oex:distinct_count": 640,
+        "oex:top_values": [
+          {
+            "value": "Agadir",
+            "count": 283
+          },
+          {
+            "value": "Meknès",
+            "count": 246
+          },
+          {
+            "value": "Agdal",
+            "count": 230
+          },
+          {
+            "value": "El Maarif",
+            "count": 222
+          },
+          {
+            "value": "Oujda",
+            "count": 204
+          }
+        ]
+      },
+      {
+        "name": "adm4_pcode",
+        "type": "VARCHAR",
+        "oex:null_count": 108,
+        "oex:null_percent": 1.44,
+        "oex:distinct_count": 669,
+        "oex:top_values": [
+          {
+            "value": "MA00900100101011",
+            "count": 283
+          },
+          {
+            "value": "MA00400206101011",
+            "count": 246
+          },
+          {
+            "value": "MA00400123101011",
+            "count": 230
+          },
+          {
+            "value": "MA00200514101031",
+            "count": 218
+          },
+          {
+            "value": "MA00700141101231",
+            "count": 204
+          }
+        ]
+      },
+      {
+        "name": "adm4_name",
+        "type": "VARCHAR",
+        "oex:null_count": 108,
+        "oex:null_percent": 1.44,
+        "oex:distinct_count": 667,
+        "oex:top_values": [
+          {
+            "value": "Agadir",
+            "count": 283
+          },
+          {
+            "value": "Meknès",
+            "count": 246
+          },
+          {
+            "value": "Agdal",
+            "count": 230
+          },
+          {
+            "value": "El Maarif",
+            "count": 218
+          },
+          {
+            "value": "Oujda",
+            "count": 204
+          }
+        ]
+      },
+      {
+        "name": "name_latin",
+        "type": "VARCHAR",
+        "oex:null_count": 2315,
+        "oex:null_percent": 30.77,
+        "oex:distinct_count": 4801,
+        "oex:top_values": []
+      }
+    ],
+    "datetime": "2026-10-12T00:00:00Z"
+  },
+  "links": [
+    {
+      "rel": "license",
+      "href": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "title": "Open Database License (ODC-ODbL)"
+    },
+    {
+      "rel": "root",
+      "href": "https://production-raw-data-api.s3.amazonaws.com/ISO3/catalog.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {}
+}

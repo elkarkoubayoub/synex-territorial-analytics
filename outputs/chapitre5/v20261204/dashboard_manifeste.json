@@ -1,0 +1,19 @@
+{
+  "python": "3.12.15 | packaged by Anaconda, Inc. | (main, Oct  1 2026, 20:14:50) [MSC v.1942 64 bit (AMD64)]",
+  "versions": {
+    "streamlit": "1.57.0",
+    "plotly": "6.7.0",
+    "playwright": "1.63.0",
+    "folium": "0.20.0"
+  },
+  "application": "C:\\Users\\HP\\Music\\datathon\\projet\\dashboard\\app.py",
+  "streamlit_folium_disponible": false,
+  "solution_cartographique": "Axes longitude/latitude et géométries locales dans Plotly, sans fond externe pour le chapitre 5",
+  "capture_error": null,
+  "environnement_restitution": "myenv avec paquets utilisateur pour Streamlit et Plotly",
+  "tables": {
+    "indicateurs_communes.csv": "d8ee3d0364bcc1dc39f3f8122ef450114199c3ce68680137ac16666b7989e235",
+    "typologie_communes.csv": "68bd05ab9f5a822027154a42068fbd6c3922dea9d8fdc65dad717df3a1ee78ab",
+    "scenarios_mclp.csv": "a029ffa0ad46d2d88b9a3739ada8c857b24d1b560b4d1b53daac83ffdc2212a6"
+  }
+}

@@ -1,0 +1,878 @@
+﻿id,name,name_fr,name_ar,type_sante,grand_hopital,healthcare,amenity,adm1_name,adm2_name,adm3_name,lon,lat
+node/8662187025,Pharmacie Azir صيدلية أزير,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.934748,35.254011
+node/8662182881,Pharmacie Al Hilal صيدلية الهلال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.934276,35.25207
+node/8662339313,Pharmacie Al Hoda صيدلية الهدى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.940621,35.251517
+node/5720737791,Pharmacie Al Hoceima صيدلية الحسيمة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.936429,35.249679
+node/8663151162,Pharmacie Al Khair صيدلية الخير,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.947656,35.249031
+node/8662193567,Pharmacie Granada صيدلية غرناطة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.934732,35.248515
+node/8662291493,Pharmacie le Port صيدلية الميناء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.931791,35.248291
+node/5720737781,Pharmacie Avicena صيدلية ابن سينا,Pharmacie Avicena,صيدلية ابن سينا,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.93282,35.247828
+node/8662351816,Pharmacie la Méditerranée صيدلية المتوسط,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.941539,35.24656
+node/7674870594,Pharmacie et Laboratoire Al Andalous صيدلية و مختبر الأندلس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.930928,35.245169
+node/8662320139,Pharmacie Al Manzah صيدلية المنزه,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.933721,35.244837
+node/8662327688,Pharmacie Abdelkarim El Khattabi صيدلية عبد الكريم الخطابي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.935391,35.244296
+node/8662137653,Pharmacie Khalid Ibn Al Walid صيدلية خالد بن الوليد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.936318,35.244031
+node/8662142052,Pharmacie El Moustachfa صيدلية المستشفى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.938597,35.241571
+node/8662101512,Pharmacie Anoual صيدلية أنوال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.927708,35.241546
+node/8660640116,Pharmacie Centrale du Rif صيدلية الريف المركزية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.930731,35.241021
+node/8662115008,Pharmacie Al Wafa صيدلية الوفاء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.933582,35.240489
+node/5721289153,Pharmacie Pasteur صيدلية باستور,Pharmacie Pasteur,صيدلية باستور,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.928565,35.240259
+node/8660515453,Pharmacie Noumidia صيدلية نوميديا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.927433,35.239171
+way/789174103,Hôpital Mohamed V,,مستشفى محمد الخامس,Hôpital,True,hospital,hospital,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.939038,35.238847
+node/5721177654,Pharmacie Al Qods صيدلية القدس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.939339,35.23743
+node/12846726229,C. d'oncologie d'Al Hoceima,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.928308,35.237344
+way/150856463,Clinique Bades,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.925481,35.233769
+node/8659468076,Pharmacie Calabonita صيدلية كلابونيتا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Al Hoceima,-3.927406,35.233606
+way/789267614,مستشفى حمان الفطواكي ايت عزة,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Al Hoceima,Targuist,-4.327531,34.944697
+node/8640208131,Pharmacie Annassiha صيدلية النصيحة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Targuist,-4.315392,34.943974
+node/8640144100,Pharmacie Nouvelle الصيدلية الجديدة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Targuist,-4.316076,34.936592
+node/8640106793,Pharmacie Hôpital Senhaja صيدلية مستشفى صنهاجة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Targuist,-4.313975,34.93607
+node/8640175984,Pharmacie Qortoba صيدلية قرطبة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Targuist,-4.315952,34.935125
+node/11902448887,,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Issaguen,-4.569582,34.913841
+node/13799495001,PHARMACIE TIDGHINE,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Ketama,-4.618693,34.876847
+node/13799494202,صيدلية كتامة,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Ketama,-4.619625,34.876436
+node/13789136904,مستشفى عمومي,,,Hôpital,False,,hospital,Tanger-Tétouan-Al Hoceima,Al Hoceima,Taghzout,-4.526105,34.768882
+node/13754415103,Pharmacie Ikaouen,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Abdelghaya Souahel,-4.657705,34.752753
+node/13754440001,صيدلية المركز - pharmacie du centre,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Abdelghaya Souahel,-4.658048,34.751981
+node/8377190516,Centre Hospitalier Provincial Mohammed VI,,,Hôpital,True,hospital,hospital,Tanger-Tétouan-Al Hoceima,Al Hoceima,Ait Youssef Ou Ali,-3.887508,35.195741
+node/11134693760,,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Ait Youssef Ou Ali,-3.894782,35.195556
+node/13295331559,Pharmacie de lhopital provincial,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Ajdir,-3.910752,35.193621
+way/1206485292,Centre Sante Ait Youssef Ou Ali,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Al Hoceima,Ait Youssef Ou Ali,-3.871135,35.173846
+node/2308136542,Alinkor Pharmacy,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Ait Youssef Ou Ali,-3.865176,35.173295
+node/13295480266,Pharmacie des Facultés,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Ait Youssef Ou Ali,-3.86136,35.17101
+node/8640006291,Pharmacie Al Abrar صيدلية الأبرار,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Imzouren,-3.849166,35.154486
+node/8640028591,Pharmacie Errahma صيدلية الرحمة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Imzouren,-3.849024,35.151259
+node/8640021769,Pharmacie Al Masjid صيدلية المسجد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Imzouren,-3.849314,35.149044
+node/5718270667,Pharmacie Centrale الصيدلية المركزية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Imzouren,-3.849409,35.1469
+node/10920276384,Health Center Imzouren,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Al Hoceima,Imzouren,-3.852558,35.145575
+node/8640036050,Pharmacie Bades صيدلية بادس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Imzouren,-3.849684,35.145358
+node/8640004392,Pharmacie Al Khouzama صيدلية الخزامة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Imzouren,-3.852663,35.145192
+node/8639989380,Pharmacie Espagne صيدلية اسبانيا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Imzouren,-3.852768,35.143256
+node/8638215453,Pharmacie Thaziri صيدلية التازيري,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Imzouren,-3.849141,35.142545
+node/8638207583,Pharmacie Assalam صيدلية السلام,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Imzouren,-3.854962,35.140788
+node/8638182899,Pharmacie Tarik Ibnou Ziad صيدلية طارق بن زياد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Al Hoceima,Imzouren,-3.858878,35.135946
+way/478960842,,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Al Hoceima,Bni Bouayach,-3.840591,35.103709
+node/8632513018,Pharmacie Essalam صيدلية السلام,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.576285,34.793679
+node/8632499507,Pharmacie Al Houda صيدلية الهدى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.576642,34.795303
+node/8632312943,Pharmacie Ain Abi Fares صيدلية عين أبي فارس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.581921,34.796243
+node/8632304944,Pharmacie Fadl Allah صيدلية فضل الله,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.583618,34.796256
+node/8632397262,Pharmacie Bouhlal صيدلية بوهلال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.580122,34.796517
+node/12815486728,مصحة متعددة الاختصاصات وزان دار الضمانة,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.564463,34.796518
+node/8632395908,Pharmacie Du Conseil صيدلية النصيحة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.576898,34.796617
+way/358448283,Centre Meriem Kinésithérapie مركز مريم,Centre Meriem Kinésithérapie,مركز مريم,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.591035,34.796708
+node/12815486726,Centre de Santé Urbain المركز الصحي الحضري,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.57897,34.797456
+node/3633664078,,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.586545,34.797464
+node/8632427568,Pharmacie Ouazzane صيدلية وزان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.57528,34.797542
+way/358448285,Centre Azhar Kinésithérapie,,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.580765,34.79764
+node/8632401451,Pharmacie Dar Dmana صيدلية دار الضمانة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.577931,34.797837
+way/290629790,,,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.585307,34.797989
+node/8632231351,Pharmacie L'Hopital صيدلية المستشفى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.585256,34.798163
+node/8632476570,Pharmacie Ikram صيدلية إكرام,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.572407,34.798277
+node/8632196143,Pharmacie Al Massira صيدلية المسيرة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.588561,34.798478
+node/8632281558,Pharmacie Chifae صيدلية الشفاء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.582512,34.798503
+node/12815516503,Hôpital Abou El Kacem Zahraoui_Ouazzane مستشفى أبو القاسم الزهراوي وزان,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.588235,34.799008
+way/248718105,Abi Kacem Zehraoui أبي قاسم الزهراوي,Abi Kacem Zehraoui,أبي قاسم الزهراوي,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.588243,34.799047
+node/8632391362,Pharmacie Ibn Sina صيدلية ابن سينا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.57474,34.79973
+node/8632436794,Pharmacie Annahda صيدلية النهضة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.5711,34.800322
+node/8632414324,Pharmacie l'Espoir صيدلية الأمل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.572908,34.801082
+node/8632174498,Pharmacie El Bidaoui صيدلية البيضاوي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.584506,34.80137
+node/8632387885,Pharmacie La Belle Vue صيدلية المنظر الجميل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.565931,34.801488
+node/12815486727,Centre de Santé Urbain 9 Juillet,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.576777,34.80178
+node/8632185091,Pharmacie Al Qods صيدلية القدس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.593222,34.802175
+node/12815486724,Projet Centre Hospitalier Provincial d'Ouezzane,,,Hôpital,True,hospital,hospital,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.55971,34.803614
+node/8632328608,Pharmacie Pasteur صيدلية باستور,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Ouezzane,Ouezzane,-5.571332,34.805695
+node/8653702388,Pharmacie El Oued صيدلية باب الواد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar Bjir,-5.908014,34.988605
+node/8659208532,Pharmacie Douha صيدلية الضحى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.897953,34.993021
+node/8659298055,Pharmacie Assalam صيدلية السلام,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.904741,34.99385
+way/789778445,Hopital Provincial de Ksar El Kébir,,,Hôpital,True,hospital,hospital,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.90298,34.993954
+node/8657173532,Pharmacie et Laboratoire Es-Saada صيدلية و مختبر السعادة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.902213,34.994485
+node/8656059674,Pharmacie Al Wafae صيدلية الوفاء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.904455,34.995204
+way/789300603,"Centre de Santé Urbain ""Oulad Hmaid""",,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.906177,34.995535
+node/8656068605,Pharmacie Sidi Makhlouf صيدلية سيدي مخلوف,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.900311,34.995897
+node/8656048715,Pharmacie Wahrani صيدلية وهراني,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.897722,34.996148
+node/8656058343,Pharmacie Al Mahatta صيدلية المحطة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.902622,34.996382
+node/8659128043,Pharmacie Loukkous صيدلية اللوكوس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.907797,34.996871
+node/13773572602,Mustapha,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Iounane,-4.889553,34.997332
+node/13773572603,Pharmacie Ben Arafa,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Iounane,-4.889577,34.997454
+node/8656060993,Pharmacie Sidi El Beyati صيدلية سيدي البياتي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.893878,34.998134
+node/8656035795,Pharmacie Andalouss صيدلية الأندلس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.91104,34.998526
+node/8655901267,Pharmacie Annassim صيدلية النسيم,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.914393,35.000391
+node/8657173485,Pharmacie Tatoft صيدلية تطفت,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.89874,35.000687
+node/8656139630,Pharmacie Al Oroba صيدلية العروبة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.895704,35.001592
+node/5077982406,Pharmacie Oued El Makhazine صيدلية واد المخازن,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.906638,35.001618
+node/8655915812,Pharmacie El Moussalah صيدلية المصلى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.909692,35.002131
+node/5077982405,Pharmacie Al Massira صيدلية المسيرة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.90835,35.004223
+node/13798222002,صيدلية الطود,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.895656,35.004293
+node/5077982419,Pharmacie Abi Al Mahassin صيدلية أبي المحاسن,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.911742,35.004483
+node/8656019922,Pharmacie Ibn Khaldoun صيدلية ابن خلدون,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.905492,35.004913
+node/11459977638,,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.892746,35.006309
+node/8659237746,Pharmacie Al Qods صيدلية القدس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Ksar El Kebir,-5.910251,35.008262
+node/8659258303,Pharmacie Bahja صيدلية البهجة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Souk Tolba,-5.909172,35.018189
+node/8659259543,Pharmacie Ibn Rochd صيدلية ابن رشد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Souk Tolba,-5.914149,35.020027
+node/8659243708,Pharmacie Badre صيدلية بدر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Oulad Ouchih,-5.917996,35.02072
+node/11459967192,,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Tatoft,-5.771012,35.03644
+node/6209757035,,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Derdara,-5.287804,35.115078
+node/8635744034,Pharmacie Dhar Ben Ayad صيدلية ضهر بن عياد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.270077,35.154063
+node/3834218455,Centre de santé Dhar Ben Ayed,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.275714,35.154512
+node/8664458386,Pharmacie Al Manar صيدلية المنار,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.156293,35.163572
+node/3836100628,Pharmacie Ras El Ma صيدلية رأس الماء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.261529,35.163816
+node/8664561236,Pharmacie Des Cliniques صيدلية المصحات,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.14467,35.16446
+node/8664588014,Pharmacie Al Maghreb Al Jadid صيدلية المغرب الجديد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.138613,35.164689
+node/8664500463,Pharmacie La Zone Industrielle صيدلية الحي الصناعي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.152119,35.165868
+node/3770569372,Pharmacie Al Andalous صيدلية الأندلس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.266019,35.165932
+node/3770569363,Dr Amina Bissoufa,Dr Amina Bissoufa,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.264782,35.166319
+node/3178706017,Pharmacie la Santé صيدلية الصحة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.264218,35.166457
+node/3770569365,Dr El Alami Mustapha,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.265142,35.166607
+node/3770569367,Dr Faouzi Cherradi,Dr Faouzi Cherradi,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.26511,35.166611
+node/8664526689,Pharmacie Chaabane صيدلية شعبان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.148144,35.166673
+node/3191421803,Dr Khadijia Ahrimch,Dr Khadijia Ahrimch,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.263956,35.16669
+node/6418186093,Pharmacie Al Omouma صيدلية الأمومة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.273575,35.166718
+node/8664620427,Pharmacie Al Ghofrane صيدلية الغفران,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.136578,35.166819
+node/8635881366,Pharmacie Oum Saad صيدلية أم سعد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.267144,35.166863
+node/3105612829,Centre de santé Bab El Ain,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.265464,35.167467
+node/3154322977,Pharmacie Al Hafa صيدلية الحافة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.268832,35.167479
+node/3103846175,Pharmacie Chefchaouen صيدلية شفشاون,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.266054,35.167648
+node/3773525907,,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.26868,35.167713
+node/3773518937,Dr Khaddidi Abdelmjid,Dr Khaddidi Abdelmjid,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.268922,35.167833
+node/8636730821,Pharmacie El Moustapha صيدلية المصطفى,,صيدلية المصطفى,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.2617,35.167866
+node/8664523661,Pharmacie Al Hambra صيدلية الهمبرة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.150522,35.168471
+way/305583432,Hopital Mohamed V,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.271229,35.168479
+node/3154323896,Pharmacie Les Parents صيدلية الوالدين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.271969,35.16852
+node/3106996137,Pharmacie Assalam صيدلية السلام,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.263295,35.168629
+way/297605167,Hôpital Mohamed V,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.270976,35.168645
+node/3153555148,Croissant Rouge الهلال الأحمر,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.271746,35.168818
+node/3106913993,Pharmacie Utaa Hammam صيدلية وطاء الحمام,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.261181,35.168965
+relation/4075323,Centre provincial spécialisé de psychiatrie,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.263432,35.168999
+node/3195514325,Hôpital Mohammed V,,,Hôpital,True,hospital,hospital,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.270316,35.169051
+node/3168405186,Centre de santé Al Haouta,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.262732,35.169166
+node/3206035259,Pharmacie Ibn Sina صيدلية ابن سينا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.269923,35.169211
+node/3775325876,Dentiste,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.269069,35.169282
+node/3191421810,Pharmacie Al Hamra صيدلية الحمرة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.265584,35.169487
+node/3795380393,Dentiste,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.264079,35.170006
+node/3795380378,Dr Karim Akaaboune,Dr Karim Akaaboune,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.268902,35.170473
+node/3795380377,Dr Bnaiou Ijlal,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.268928,35.170491
+node/3191421821,Pharmacie El Machichi صيدلية المشيشي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.268611,35.170529
+node/3195477404,Pharmacie la Province صيدلية العمالة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.273098,35.170554
+node/8664650458,Pharmacie Al Amal صيدلية الأمل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.148146,35.17104
+node/8664649391,Pharmacie Ben Ali صيدلية بن علي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.144902,35.172289
+node/8664640278,Pharmacie Al Yakout صيدلية الياقوت,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.140721,35.172583
+way/380117212,Hôpital psychiatrique,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.285542,35.175036
+node/8664762390,Pharmacie Ibn Sina صيدلية ابن سينا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.152626,35.175156
+node/8954903167,Pharmacie Centrale الصيدلية المركزية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.273219,35.176743
+node/13773563411,Pharmacie Mont Bleu,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Chefchaouen,-5.273648,35.176917
+node/13818690402,صيدلية مسجد الفرقان,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.155837,35.177463
+node/8664738282,Pharmacie Arrahma صيدلية الرحمة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.152277,35.177512
+node/8665990198,Pharmacie du Nord صيدلية الشمال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.144975,35.178024
+node/3835663970,Pharmacie La Mosquée صيدلية المسجد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Talambote,-5.281306,35.179028
+node/3834127864,Centre de santé Ain el Haouzi,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Chefchaouen,Talambote,-5.279529,35.179134
+node/8665969850,Pharmacie Cherkaoui صيدلية الشرقاوي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.141895,35.179258
+node/8636669485,Pharmacie Ibn Nafiss صيدلية ابن النفيس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Talambote,-5.27701,35.179579
+node/8664813616,Pharmacie du Stade Municipal صيدلية الملعب البلدي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.147885,35.180475
+node/12815139758,Polyclinique Lixus,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.146331,35.180661
+node/8664815500,Pharmacie Hay El Jadid صيدلية الحي الجديد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.156097,35.181143
+node/8665954967,Pharmacie Assalam صيدلية السلام,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.143968,35.181762
+node/8664812830,Pharmacie des FAR صيدلية القوات المسلحة الملكية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.157093,35.183046
+node/8664876411,Pharmacie Al Kaoutar صيدلي الكوثر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.14494,35.18548
+node/12815056754,Hôpital Princesse Lalla Meriem,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.156831,35.18577
+node/8665004122,Pharmacie Azouagh صيدلية أزواغ,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.146845,35.18612
+node/8665003445,Pharmacie Jnane Bacha صيدلية جنان باشا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.149402,35.186158
+node/2689650712,Pharmacie Rihabe صيدلية رحاب,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.155194,35.188249
+node/14184994531,Centre dentaire Dr Hiba Akhazzan,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.153405,35.188568
+node/2689650716,Pharmacie Ibn Rochd صيدلية ابن رشد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.151599,35.189014
+node/8666119957,Pharmacie Larache صيدلي العرائش,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.148077,35.189294
+node/4972519321,Pharmacie Al Mahkama صيدلية المحكمة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.149686,35.189838
+node/8666079848,Pharmacie Annasiha صيدلية النصيحة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.156769,35.190296
+node/8666109057,Pharmacie Principale الصيدلية الرئيسية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.151415,35.19086
+node/2693794844,Pharmacie Ibn Khaldoun صيدلية ابن خلدون,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.154129,35.191297
+node/8670113113,Pharmacie Hay Nador صيدلية حي الناضور,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.161977,35.191698
+node/8672159509,Pharmacie Jaoui صيدلية الجاوي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.147686,35.191908
+node/8670125253,Pharmacie Al Masjid صيدلية المسجد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.157038,35.192376
+node/8672153230,Pharmacie Lixus صيدلية ليكسوس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.151419,35.192844
+node/2693794836,Pharmacie Boutaina صيدلية بثينة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.155325,35.192878
+node/8672161500,Pharmacie Lalla Mennana صيدلية لالة منانة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.149985,35.193359
+node/8672187924,Pharmacie Riad صيدلية رياض,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.153965,35.19344
+node/8670112137,Pharmacie Al Andalous صيدلية الأندلس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.159753,35.194253
+node/8670159773,Pharmacie Gharnata صيدلية غرناطة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.151875,35.194564
+node/2689650719,Pharmacie Coliseo صيدلية كوليسيو,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.154364,35.194761
+node/8670137671,Pharmacie Al Plazza صيدلية البلاصة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.156454,35.194871
+node/8672101945,Pharmacie Populaire الصيدلية الشعبية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.150666,35.196509
+node/8672098857,Pharmacie Centrale الصيدلية المركزية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.15242,35.196572
+node/8672154552,Pharmacie Al Marssa صيدلية المرسة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Larache,Larache,-6.148118,35.197937
+way/789181764,Clinique croissant Rouge,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.387463,35.571418
+node/8674487019,Pharmacie Destin صيدلية القدر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.391432,35.571776
+node/13788053006,Pharmacie sidi abdessalam صيدلية سيدي عبد السلام,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Azla,-5.263951,35.57224
+node/2193213072,Pharmacie Moussa Ibn Noussair صيدلية موسى ابن نصير,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.386276,35.572298
+node/2193213076,Hôpital Espagnol,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.387751,35.57235
+node/8689262090,Pharmacie Lawada صيدلية لوادعة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.382956,35.572395
+node/8684642336,Pharmacie Souk El Fouki صيدلية سوق الفوقي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.368413,35.572404
+node/2193206360,Pharmacie Al Qods صيدلية القدس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.379448,35.572933
+node/8688319732,Pharmacie Bab Saida صيدلية باب سعيدة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.364077,35.573005
+node/9906682517,صيدلية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.374946,35.573026
+way/484204214,Hôpital Sanyat Rmel,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.355696,35.573347
+node/8688185259,Pharmacie Mosquée Al Oumma صيدلية مسجد الأمة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.35232,35.573541
+node/13791942903,Pharmacie Avenue des FAR,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.360559,35.573908
+node/8674515585,Pharmacie Barrio Malaga صيدلية باريو مالغا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.387796,35.574475
+node/8674521462,Pharmacie Achaab صيدلية الشعب,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.382249,35.574595
+node/8689112365,Pharmacie Jamaa Mezouak صيدلية جامع المزواق,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.392194,35.574651
+node/8680220672,Pharmacie Ouiriaghli صيدلية وريغلي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.346047,35.574736
+node/8676653862,Pharmacie Riad Taboula صيدلية رياض طابولة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.405065,35.57493
+node/8688268145,Pharmacie Azhar صيدلية الأزهر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.357067,35.574969
+node/8677848490,Pharmacie Ziana صيدلية زيانة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.363392,35.575413
+node/8688349289,Pharmacie Teknia صيدلية التقنية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.349735,35.575482
+node/8676744627,Pharmacie Abou Bakr Essedik صيدلية أبو بكر الصديق,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.376719,35.575656
+node/8680237142,Pharmacie Sidi El Mandri صيدلية سيدي المنظري,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.34276,35.575807
+node/8193863900,Pharmacie Semsa صيدلية سمسة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.396399,35.575827
+node/8676740457,Pharmacie Sidi Talha صيدلية سيدي طلحة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.379672,35.576508
+node/8676718726,Pharmacie Dior El Makhzen صيدلية ديور المخزن,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.386257,35.576576
+node/8676709230,Pharmacie Zoubairi صيدلية الزبيري,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.389787,35.576584
+node/8676769119,Pharmacie Jaber صيدلية جابر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.373222,35.576905
+node/8676646167,Pharmacie Baghdad صيدلية بغداد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.40005,35.577369
+node/8676752402,Pharmacie Dersa Principale صيدلية ضرسة الرئيسية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.377627,35.578329
+node/8686039934,Pharmacie Achahbar صيدلية أشاهبار,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.346328,35.578482
+node/13767425404,Bni Maadan Pharmacy,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Azla,-5.278541,35.578593
+node/8677800668,Pharmacie Palestine صيدلية فلسطين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.356049,35.578728
+node/8681187439,Pharmacie Ichara Dersa صيدلية إشارة درسة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.38139,35.578817
+node/6907320316,Pharmacie Afassi صيدلية عفاسي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.349381,35.578946
+node/8676713880,Pharmacie Haoumat Issaoua صيدلية حومة عيساوة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.388037,35.579033
+node/8684766152,Pharmacie Inara صيدلية الإنارة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.334417,35.579084
+node/8677760189,Pharmacie Jamaa Afailal صيدلية جامع أفيلال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.35979,35.579113
+node/13788053205,Pharmacie ASSAHIL,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Azla,-5.292324,35.579569
+node/8684808978,Pharmacie Sabri صيدلية صبري,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.344862,35.579793
+node/8676776544,Pharmacie Polvorin Dersa صيدلية بولفوران ضرسة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.372421,35.580314
+node/8676775225,Pharmacie Touelah صيدلية طويلع,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.36344,35.580706
+way/737752781,Centre de Sante Touila,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.362441,35.580972
+node/8676794499,Pharmacie Omar Ibn Abdelaziz صيدلية عمر بن عبد العزيز,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.360385,35.58112
+node/8686063413,Pharmacie Touabel صيدلية طوابل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.35698,35.58132
+node/8684880895,Pharmacie Ibn Zaydoun صيدلية بن زيدون,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.349259,35.581572
+node/8684805075,Pharmacie Hopital des Spécialités صيدلية مستشفى التخصصات,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.333577,35.581784
+node/8676802087,Pharmacie Azahra صيدلية الزهرة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.359299,35.582983
+node/8689010126,Pharmacie Bouatyaoui صيدلية بوعطياوي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.34413,35.583549
+node/8677836899,Pharmacie Lina صيدلية لينة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.354867,35.583552
+node/13793859202,Pharmacie Boras,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.352747,35.583742
+node/8676808546,Pharmacie Al Abawaine صيدلية الأبوين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.363052,35.583764
+node/8684759615,Pharmacie Dream صيدلية دريم,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.336979,35.583969
+node/8684836558,Pharmacie Ain Melloul صيدلية عين ملول,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.341259,35.584191
+node/6779084688,Pharmacie Al Amal صيدلية الأمل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.358308,35.584495
+way/150999624,Centre de dialyse Arrayane,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.34677,35.584515
+node/8677852113,Pharmacie Safir صيدلية سفير,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.349367,35.58496
+node/8684720420,Pharmacie Dar Mourssia صيدلية دار مورسيا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.37148,35.585431
+node/8688202114,Pharmacie Mall Tétouan صيدلية مول تطوان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.335471,35.586542
+node/8676808816,Pharmacie El Azami صيدلية الأزمي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.359737,35.586618
+node/1596542299,Clinique Rif,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.346908,35.586766
+way/150999396,Clinique rif,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.346792,35.586818
+node/8677847723,Pharmacie Rif صيدلية الريف,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.346829,35.587012
+node/8688104267,Pharmacie Wilaya Centre صيدلية مركز الولاية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.34264,35.587304
+node/8688331734,Pharmacie Ibn Rochd صيدلية بن رشد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.339294,35.587425
+node/8689236864,Pharmacie Houmat Tanjaoua صيدلية حومة طنجاوة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.351735,35.588455
+node/8677754230,Pharmacie Dar Dmana صيدلية دار الضمانة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.355107,35.588524
+node/8676797376,Pharmacie Hamza صيدلية حمزة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.361336,35.588577
+node/13830695207,صيدلية سوق دار مورسيا,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.370836,35.588851
+node/4013390707,Pharmacie Masrah Al Wilaya صيدلية مسرح الولاية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.335097,35.589604
+way/737744536,Centre Médical Boujarrah,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.351716,35.590157
+node/8680144350,Pharmacie Boujarrah صيدلية بوجراح,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.352785,35.59187
+node/8690739113,Pharmacie Riad صيدلية رياض,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.357548,35.594116
+node/8680153555,Pharmacie Boussafou صيدلية بوصافو,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.348444,35.594293
+node/8680108629,Pharmacie Ismailia صيدلية إسماعيلية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Mallalienne,-5.345704,35.595884
+node/8679986421,Pharmacie Ben El Haddad صيدلية بن الحداد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.339928,35.596363
+node/13830695601,Pharmacie El Ftouh صيدلية الفتوح,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Mallalienne,-5.340773,35.598904
+node/8680033884,Pharmacie Chaachoo صيدلية الشعشوع,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.325559,35.599654
+node/8680006858,Pharmacie Souani صيدلية الصواني,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.327541,35.600266
+node/8684654659,Pharmacie Marjane صيدلية مرجان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Mallalienne,-5.334983,35.602528
+node/8689097591,Pharmacie Fadil صيدلية فاضل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Mallalienne,-5.335634,35.60485
+way/736805477,Centre De sante Saadina,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tétouan,Saddina,-5.449905,35.606694
+node/13830695010,Pharmacie Ajiad,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Mallalienne,-5.334792,35.607656
+node/13794542905,Pharmacie Ajiad,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Mallalienne,-5.334781,35.607662
+node/13760199101,مركز الزهراء للحجامة و العلاج البديل,,,Hôpital,False,,hospital,Tanger-Tétouan-Al Hoceima,Tétouan,Azla,-5.270488,35.607998
+node/8629422338,Pharmacie Faculté des Lettres صيدلية كلية الآداب,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.293022,35.609387
+node/8629486445,Pharmacie F.Zahra صيدلية ف.زهرة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Azla,-5.276315,35.610682
+node/8629442934,Pharmacie Oum Keltoum صيدلية أم كلثوم,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.300695,35.611047
+node/7876409139,pharmacy Tijani Zineb,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Hjar Ennhal,-5.919008,35.611353
+node/8680038211,Pharmacie Al Amine,,صيدلية الأمين,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Mallalienne,-5.3355,35.611775
+node/13786728103,Pharmacie ALFIDAE,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.294472,35.612368
+node/8680069383,Pharmacie Samadi صيدلية الصمادي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.332574,35.61336
+node/8629413315,Pharmacie El Aghrass صيدلية الأغراس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.28283,35.614159
+node/13793858601,Pharmacie 14 Novembre,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.300412,35.614213
+node/13757399901,Pharmacie Principale,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.281189,35.614317
+node/8629351154,Pharmacie El Borj صيدلية البرج,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.275377,35.615251
+node/13830695801,Pharmacie Rokn Seha,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.327972,35.615404
+node/13794542904,Pharmacie Rokn Seha,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.327978,35.615408
+node/8629324662,Pharmacie Réda صيدلية رضا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.273636,35.615508
+node/8629240063,Pharmacie Al Bayt Al Atiq صيدلية البيت العتيق,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.288221,35.616175
+node/8629191411,Pharmacie Al Abrar صيدلية الأبرار,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.291773,35.616686
+node/8629343979,Pharmacie Youness صيدلية يونس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.275811,35.616704
+node/13767425401,Droguerie,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.272379,35.616766
+node/6251848199,Pharmacie Souk صيدلية السوق,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.274979,35.617908
+node/8629496160,Pharmacie Martil صيدلية مارتيل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.272926,35.61829
+node/13821121202,Farmacia Del-Lero,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.285155,35.618809
+node/8629190904,Pharmacie Del-Lero صيدلية ديل ليرو,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.28514,35.618852
+node/13779782207,Hôpital de Jour Martil,,,Hôpital,False,,hospital,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.28817,35.619051
+node/13793858502,Pharmacie Drissia,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.299062,35.619114
+node/8629232738,Pharmacie Mouncif صيدلية منصف,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.28859,35.619515
+way/789800644,Centre De Sante Martil,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.274077,35.619794
+node/8629187325,Pharmacie La Playa صيدلية الشاطئ,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.271934,35.620369
+node/13794543803,صيدلية اسكندينافية,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.328947,35.620952
+node/8629212836,Pharmacie Yahya صيدلية يحيى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.277339,35.621126
+node/8629223844,Pharmacie Hiba صيدلية هبة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.282218,35.621328
+node/13762863701,صيدلية الكورنيش,Pharmacie La Corniche,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.272309,35.622075
+node/8629172652,Pharmacie Miramar صيدلية ميرامار,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.273823,35.622941
+node/13765658002,pharmacie essaddiki,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.295608,35.623317
+node/8629424047,Pharmacie Riad Sofia صيدلية رياض صوفيا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.30058,35.623489
+node/14101637101,Pharmacie Qabiliya,,صيدلية القابلية,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.279082,35.623857
+node/8629148738,Pharmacie El Hadj صيدلية الحاج,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.274222,35.624422
+node/13765658301,مستشفى العهد الجديد,New Covenant Hospital,,Hôpital,False,,hospital,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.290814,35.624602
+node/8626544951,Pharmacie Al Ahd Al Jadid صيدلية العهد الجديد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.289644,35.624761
+node/8629153122,Pharmacie Dar D'Mana صيدلية دار ضمانة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.274907,35.62489
+node/13765658201,Pharmacie La Vida,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.300901,35.626062
+node/8626429616,Pharmacie Rio Martin صيدلية ريو مرتين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.291721,35.627404
+node/8626475686,Pharmacie Ahrik صيدلية أحريق,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.283257,35.627712
+node/8626515354,Pharmacie Moltaka Oussar صيدلية ملتقى الأسر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.274923,35.628693
+node/8626415233,Pharmacie Adel صيدلية عادل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.285532,35.631781
+node/13830695302,Pharmacie tetouan shore,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Martil,-5.309657,35.651805
+node/8622719405,Pharmacie Hay Al Kalaa صيدلية حي القلعة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.330265,35.680597
+node/13766599702,المركز الصحي القلعة,,,Hôpital,False,,hospital,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.329839,35.680943
+node/8622712862,Pharmacie Sekka صيدلية السكة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.327813,35.682569
+way/587335799,Centre Ahmad Bin Zayed Al Nahyan De Traitement des Cancers,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Hjar Ennhal,-5.922062,35.682996
+node/8622694404,Pharmacie Kharkhour صيدلية خرخور,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.323845,35.683068
+node/8623528640,Pharmacie Tamuda Bay صيدلية تامودا باي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.32276,35.683112
+way/411183375,,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Hjar Ennhal,-5.921909,35.683336
+node/8622734366,Pharmacie Alami صيدلية علمي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.326137,35.683596
+node/8623705458,Pharmacie El Ouazzani Taibi صيدلية الوزاني الطيبي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.322087,35.683655
+way/871505068,CHU de Tanger-Tétouan-Al Hoceima,,,Hôpital,True,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.926418,35.6836
+node/10558675910,,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Hjar Ennhal,-5.926075,35.684269
+node/8622714821,Pharmacie Harras صيدلية الهراس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.324584,35.684453
+node/8622716275,Pharmacie Rincon صيدلية الرينكون,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.323412,35.684522
+node/13793858402,صيدلية الحرية,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.32991,35.684777
+node/8622724563,Pharmacie M'Diq صيدلية المضيق,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.322335,35.68487
+node/13763531701,Pharmacie Ibn Batouta,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.328452,35.686407
+node/8622659277,Pharmacie Chifae صيدلية الشفاء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.325616,35.686589
+node/8622650130,Pharmacie Annasr صيدلية النصر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.330266,35.689527
+way/293247182,Hopital Mohamed 6,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.33006,35.691681
+node/12285899714,Pharmacie Ain Assel,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.846697,35.694495
+node/8772938630,Pharmacie Nadia صيدلية نادية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.917013,35.69763
+node/13830695503,Pharmacie sad asmir,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,M'Diq,-5.347376,35.698374
+node/5610334781,Pharmacie Achour صيدلية عاشور,Pharmacie Achour,صيدلية عاشور,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.912325,35.702759
+node/8772783465,Pharmacie de la Ville Nouvelle صيدلية المدينة الجديدة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.93598,35.703319
+way/587312060,Pharmacie Najid,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.900727,35.70349
+node/8772801476,Pharmacie les Jardins de l’Atlantique صيدلية حدائق الأطلسي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.930959,35.705458
+node/5610334736,Pharmacie Yanit,Pharmacie Yanit,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.904148,35.705966
+node/8772821201,Pharmacie Vidal صيدلية فيدال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.918072,35.706476
+node/5610334792,,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.905611,35.706676
+node/8779098639,Pharmacie Addoha Rif صيدلية الضحى ريف,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.901959,35.708814
+node/8772883528,Pharmacie Bassam صيدلية بسام,Pharmacie Bassam,صيدلية بسام,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.915646,35.709048
+node/8772890615,Pharmacie Zone Franche صيدلية المنطقة الحرة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.90922,35.709094
+way/1098937129,Pharmacie Badriouene,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.878287,35.709181
+node/8776742036,Pharmacie La Perle du Boughaz صيدلية جوهرة البوغاز,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Laaouama,-5.806645,35.70965
+node/8779106742,Pharmacie El Filali صيدلية الفيلالي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.898788,35.709702
+node/8779085499,Pharmacie Houssam صيدلية حسام,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.893819,35.711873
+node/8776767321,Pharmacie la Vie صيدلية الحياة,Pharmacie la Vie,صيدلية الحياة,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Laaouama,-5.804804,35.712168
+node/8776717252,Pharmacie Bir El Ghazi صيدلية بئر الغازي,Pharmacie Bir El Ghazi,صيدلية بئر الغازي,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Laaouama,-5.810908,35.713271
+node/5589273898,Pharmacie Europharm صيدلية أوروفارم,Pharmacie Europharm,صيدلية أوروفارم,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Laaouama,-5.804307,35.715096
+node/8779076650,Pharmacie Lilia صيدلية ليليا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.88464,35.715347
+node/8776932682,Pharmacie Aïn Dalya صيدلية عين دالية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.804439,35.720104
+node/8776913641,Pharmacie Azhar Chifae صيدلية أزهار الشفاء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.7979,35.720398
+node/8776845088,Pharmacie Salima صيدلية سليمة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.79199,35.720501
+node/8776895421,Pharmacie Madcher Al Aouama صيدلية مدشر العوامة,Pharmacie Madcher Al Aouama,صيدلية مدشر العوامة,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.794929,35.721843
+node/14124563153,صيدلية 911,Pharmacie 911,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.752936,35.722586
+node/8779047104,Pharmacie Gare Routière صيدلية المحطة الطرقية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.861041,35.72289
+node/8776859991,Pharmacie Khadak Dir صيدلية خضر دير,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.791802,35.722962
+node/8776884470,Pharmacie Hjar Sfar صيدلية حجر الصفر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.789198,35.723082
+node/8779080480,Pharmacie L'Amitié صيدلية الصداقة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.878017,35.723227
+node/8779025841,Pharmacie Al Aouama Charkia صيدلية العوامة الشرقية,Pharmacie Al Aouama Charkia,صيدلية العوامة الشرقية,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.79953,35.724095
+node/8786431369,Pharmacie Doha Louama صيدلية الضحى العوامة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.806841,35.724395
+node/8818408000,Pharmacie Mikou صيدلية ميكو,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.813342,35.724881
+node/4793814321,Pharmacie Al Aouama Al Gharbia صيدلية العوامة الغربية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.80389,35.726182
+node/5018122422,Pharmacie Marbella صيدلية مربيا,Pharmacie Marbella,صيدلية مربيا,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.756423,35.726459
+node/8817977526,Pharmacie Al Ouroud Malika صيدلية الورود مليكة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.809366,35.726479
+node/8778936613,Pharmacie Al karam صيدلية الكرم,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.768369,35.727464
+node/8777040972,Pharmacie Khandaq El Ward صيدلية خندق الورد,Pharmacie Khandaq El Ward,صيدلية خندق الورد,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.793047,35.727878
+node/8778878487,Pharmacie Abdelmajid Al Atia صيدلية عبد المجيد العطية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.788079,35.72799
+node/8786375529,Pharmacie Grand Maghreb صيدلية المغرب الكبير,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.806163,35.728395
+node/8818382645,Pharmacie Ramses صيدلية رمسيس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.81803,35.728852
+node/8817963539,Pharmacie Imam Ali صيدلية إمام علي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.812478,35.729424
+node/8818248960,Pharmacie Boughlala صيدلية بوغلالة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.835043,35.729563
+node/8773284487,Pharmacie Route de Rabat صيدلية طريق الرباط,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.8803,35.72962
+node/8818265538,Pharmacie Alharrarine صيدلية الحرارين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.83927,35.730116
+node/8774909985,Pharmacie Ajial صيدلية أجيال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.845817,35.730454
+node/8778886367,Pharmacie Ward El Aouama صيدلية ورد العوامة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.785047,35.730511
+node/4793814421,Pharmacie Al Hanae صيدلية الهناء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.802976,35.730843
+node/8774009433,Pharmacie Nour Moujamma Hassani صيدلية نور المجمع الحسني,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.852477,35.730989
+node/8817949327,Pharmacie Andalucia صيدلية الأندلسية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.807008,35.731227
+node/8774058323,Pharmacie Bayti صيدلية بيتي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.848763,35.73152
+node/8778913209,Pharmacie Al Assil صيدلية الأصيل,Pharmacie Al Assil,صيدلية الأصيل,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.766186,35.731532
+node/8818370201,Pharmacie Complexe Al Baraka 1 صيدلية مجمع البركة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.818444,35.731719
+node/8778882613,Pharmacie Adam صيدلية اًدم,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.788205,35.732061
+node/8778927255,Pharmacie Sekka Aouama صيدلية السكة العوامة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.794406,35.732238
+node/8818326887,Pharmacie Bhrayen صيدلية البحريين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.826118,35.732335
+node/8774028204,Pharmacie Wissal صيدلية وصال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.855774,35.732356
+node/8773229205,Pharmacie Al Irfane صيدلية العرفان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.881921,35.732413
+node/8818146617,Pharmacie Beni Said صيدلية بني سعيد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.831857,35.732817
+node/8817836946,Pharmacie Zouitina صيدلية الزويتينة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.811635,35.732901
+node/4793814726,Pharmacie Al Machkouri صيدلية المشكوري,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.815216,35.732994
+node/5609842841,Médecin,,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.881966,35.733233
+node/5608265105,Droguerie أجزاخانة,Droguerie,أجزاخانة,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.881398,35.733614
+node/8773542427,Pharmacie Al Moustakbal صيدلية المستقبل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.868625,35.7338
+node/2788629843,Pharmacie La Cité Universitaire صيدلية الحي الجامعي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.884663,35.73381
+node/8786480316,Pharmacie Route El Aouama صيدلية طريق العوامة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.801848,35.733953
+node/8849297942,Pharmacie Al Amana صيدلية الأمانة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.876525,35.734006
+node/8786530032,Pharmacie Zineb صيدلية زينب,Pharmacie Zineb,صيدلية زينب,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.805223,35.734434
+node/8818324411,Pharmacie El Mesnaoui صيدلية المسناوي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.827446,35.734801
+node/9909622893,Pharmacie Tufarma,Pharmacie Tufarma,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.889701,35.734837
+node/8818095842,Pharmacie Riad Achifaa صيدلية رياض الشفاء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.834199,35.735227
+node/8779024484,Pharmacie Ain Echifae صيدلية عين الشفاء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.851032,35.735267
+node/5608265122,Pharmacie Boukhalef صيدلية بوخالف,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.879864,35.735275
+node/8773605926,Pharmacie Al Hamd صيدلية الحمد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.858777,35.735507
+node/8818047798,Pharmacie El Hadri صيدلية الحضري,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.830642,35.736057
+node/8812296468,Pharmacie Bni Touzine صيدلية بني توزين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.843601,35.736116
+way/1082328217,Clinique de cité universitaire,,,"Autres (paramédical, spécialisés…)",False,yes,,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.892145,35.736317
+way/585202603,Pharmacie Maha صيدلية مها,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.821888,35.736316
+node/8786573447,Pharmacie El Attabi صيدلية العتابي,Pharmacie El Attabi,صيدلية العتابي,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.802973,35.737058
+node/8773963115,Pharmacie Hassani صيدلية الحسني,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.85562,35.737135
+node/8773079122,Pharmacie Cap Spartel صيدلية كاب سبارطيل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.887532,35.737151
+node/5608265142,Droguerie Assalam,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.885764,35.737397
+node/8818883564,Pharmacie Tanmia صيدلية التنمية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.765725,35.737411
+node/8773070627,Pharmacie Al Faraj صيدلية الفرج,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.883591,35.737473
+node/8818121482,Pharmacie Salama صيدلية السلامة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.827829,35.737648
+node/5591112169,Pharmacie du Conseil صيدلية النصيحة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.808557,35.737734
+node/5308000552,Pharmacie Aswak Assalam صيدلية أسواق السلام,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.873693,35.737961
+node/8779200042,Pharmacie Mountassir صيدلية منتصر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.799058,35.737985
+node/8812304602,Pharmacie Sara صيدلية سارة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.835706,35.738153
+node/8779052697,Pharmacie du Grand Stade صيدلية الملعب الكبير,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.847701,35.738258
+node/8818058974,Pharmacie Bayt Al Makdisse صيدلية بيت المقدس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.83192,35.73848
+node/8789247117,Pharmacie Al Hambra صيدلية الحمراء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.805545,35.738988
+node/8818039511,Pharmacie El Mers صيدلية المرس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.825225,35.739168
+node/8817818953,Pharmacie Avenue Koweït صيدلية شارع الكويت,Pharmacie Avenue Koweït,صيدلية شارع الكويت,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.812083,35.739342
+node/8818895821,Pharmacie Rahhali صيدلية الرحالي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.765085,35.740138
+way/584963784,Cabinet Medical,,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.805571,35.740226
+node/8779115801,Pharmacie Ibn Al Arabi صيدلية ابن العربي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.86771,35.740263
+node/8773556962,Pharmacie Bennani صيدلية بناني,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.877849,35.740343
+node/8818041098,Pharmacie Achennad صيدلية أشناد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.828672,35.740421
+node/8789213297,Pharmacie Al Zahara صيدلية الزهارة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.801238,35.740812
+node/8779143922,Pharmacie Marshan صيدلية مرشان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Gueznaia,-5.866356,35.740923
+node/5592855434,Pharmacie Makarim صيدلية مكارم,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.831418,35.741162
+node/8772996282,Pharmacie El Irfane صيدلية العرفان 2,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.886864,35.741298
+node/8812469308,Pharmacie Taferssiti صيدلية تافرسيتي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.833619,35.741433
+node/8811798586,Pharmacie Préfecture Beni Makada صيدلية عمالة بني مكادة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.809778,35.741842
+node/8818900253,Pharmacie Jihane صيدلية جيهان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.77545,35.741885
+node/8779185690,Pharmacie La Source صيدلية المنبع,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.796641,35.742106
+node/8811803855,Pharmacie Al Fath صيدلية الفتح,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.812565,35.742135
+node/8812391021,Pharmacie Chems Ahlan صيدلية شمس أهلا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.838426,35.742371
+node/8812298747,Pharmacie Riad ahlen صيدلية رياض أهلا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.843168,35.742425
+node/8817736187,Pharmacie Bir Chifae صيدلية بير الشفاء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.825949,35.742818
+node/8789935713,Pharmacie Sania صيدلية السانيا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.806032,35.742986
+node/8815036421,Pharmacie Al Jamae صيدلية الجامع,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.82036,35.743283
+node/8789946332,Pharmacie El Aouama صيدلية العوامة,Pharmacie El Aouama,صيدلية العوامة,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.799767,35.743335
+node/8811910202,Pharmacie Ouled Allal صيدلية أولاد علال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.815288,35.743583
+node/8818917918,Pharmacie M'Ghogha صيدلية مغوغة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.778044,35.743601
+node/8812421496,Grande Pharmacie Assia صيدلية اسيا الكبرى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.832843,35.744446
+node/5605589370,Laboratoire Aoufi d'Analyses Médicales,,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.832753,35.744474
+node/8850549754,Pharmacie Laaouini Ziaten صيدلية لعويني زياتن,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.875338,35.744515
+node/8839199293,Pharmacie Fleming صيدلية فلمينغ,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.854914,35.744515
+way/1326144502,AKDITAL : Hôpital Privé de Tanger,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.861908,35.744435
+node/8789866011,Pharmacie Annour صيدلية النور,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.801777,35.744719
+node/8773573965,Pharmacie Achakkar صيدلية أشقار,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.884561,35.7448
+way/586728054,Clinique Achifaa,,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.830361,35.744838
+node/8850561071,Pharmacie Moustaghfir صيدلية مستغفر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.866885,35.74492
+node/8815065286,Pharmacie Ibn Toufail صيدلية بن طفيل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.823353,35.745004
+node/8812445282,Pharmacie Al Kaoutar صيدلية الكوثر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.839348,35.745029
+node/8779164833,Pharmacie Al Majd صيدلية المجد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.796322,35.745073
+node/8811814167,Pharmacie Badr صيدلية بدر,Pharmacie Badr,صيدلية بدر,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.809412,35.745074
+node/8850583406,Pharmacie Branes Kedima صيدلية البرانص القديمة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.869803,35.74519
+node/8838759908,Pharmacie 6 Novembre صيدلية 6 نونبر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.847618,35.745349
+node/8821512586,Pharmacie Zone Industrielle صيدلية الحي الصناعي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.782647,35.745634
+node/4694004827,Centre de Santé Bni Ouriaghel,,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.82498,35.745966
+node/8814945174,Pharmacie Zemzem صيدلية زمزم,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.820725,35.746
+node/8818916484,Pharmacie Aïn Al Jadida صيدلية عين الجديدة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.775426,35.746142
+node/8838737973,Pharmacie Ibrahim Al Khalil صيدلية إبراهيم الخليل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.850965,35.746165
+node/8812961026,Pharmacie Beni Ouriaghel صيدلية بني ورياغل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.829853,35.746192
+node/8814925622,Pharmacie Al Idrissi صيدلية الإدريسي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.817013,35.746261
+node/8850628064,Pharmacie Safae صيدلية صفاء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.868599,35.746318
+node/8838784762,Pharmacie Marjane Tanger صيدلية مرجان طنجة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.844033,35.74645
+node/8789860257,Pharmacie Al Houria صيدلية الحرية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.800338,35.746747
+node/5605589527,Pharmacie El Moufid صيدلية المفيد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.835475,35.746836
+node/8779150093,Pharmacie Ibn Khaldoun صيدلية ابن خلدون,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.795674,35.74695
+node/8789329017,Pharmacie Al Aouda صيدلية العودة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.805747,35.747034
+node/8811885979,Pharmacie Belkacem صيدلية بلقاسم,Pharmacie Belkacem,صيدلية بلقاسم,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.811415,35.747257
+node/5605589178,Cabinet Medical,,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.839068,35.747319
+way/585202494,Medecin,,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.828876,35.747348
+node/13937029683,صيدلية ماما سناء,Pharmacie Mama Sanae,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.768112,35.747449
+node/8839214794,Pharmacie Chorafa صيدلية الشرفاء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.858992,35.747556
+node/8812993151,Pharmacie Ahlan صيدلية أهلا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.840446,35.747581
+node/8818925768,Pharmacie Najah صيدلية النجاح,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.772726,35.7477
+node/8838786262,Pharmacie Jnan Marjane صيدلية جنان مرجان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.845931,35.747822
+node/5605589414,Chirurgien Dentiste,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.837692,35.747912
+node/8789330443,Pharmacie Hamza صيدلية حمزة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.80172,35.748256
+node/8821486092,Pharmacie Leila صيدلية ليلى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.777874,35.748295
+node/8813009404,Pharmacie Erradi صيدلية الراضي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.837662,35.748633
+node/8790084574,Pharmacie Jirari صيدلية الجيراري,Pharmacie Jirari,صيدلية الجيراري,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.80866,35.748817
+node/8853624201,Pharmacie Imam Nafie صيدلية الإمام نافع,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.805535,35.74893
+node/8814814829,Pharmacie Al Mouna صيدلية المنى,Pharmacie Al Mouna,صيدلية المنى,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.817465,35.749182
+node/13060807979,La Symphony Dental Centre,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.798983,35.74937
+node/8821496001,Pharmacie Ali Atifi صيدلية علي العاطيفي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.775042,35.749799
+node/8860575616,Pharmacie Al Khair صيدلية الخير,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.82063,35.749863
+node/8857512239,Pharmacie Marché de Gros Aouama صيدلية سوق الجملة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.794385,35.749872
+node/8857383241,Pharmacie Khalil صيدلية خليل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.833729,35.750024
+node/8789797362,Pharmacie Anoual صيدلية أنوال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.799391,35.750137
+node/8792466181,Pharmacie Al Fahs صيدلية الفحص,Pharmacie Al Fahs,صيدلية الفحص,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.814757,35.750358
+node/8812951614,Pharmacie Annasr صيدلية النصر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.82953,35.750408
+node/8838704488,Pharmacie Moncef صيدلية منصف,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.83894,35.750578
+node/8821588212,Pharmacie M'Ghogha Kbira صيدلية مغوغة الكبرى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.780386,35.750606
+way/585202490,Medecin,,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.829521,35.750779
+node/8838704489,Pharmacie Al Balsam صيدلية البلسم,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.842056,35.75093
+way/475665966,Hôpital Mohammed VI,,,Hôpital,True,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.82838,35.75105
+node/8850569808,Pharmacie Hay Al Inara صيدلية حي الإنارة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.862102,35.751109
+node/8839215869,Pharmacie Al Bayrouni صيدلية البيروني,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.847975,35.751497
+node/8821677717,Pharmacie Taissir صيدلية التيسير,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.787066,35.751573
+node/8790161332,Pharmacie Moulay Ali Cherif صيدلية مولي علي الشريف,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.802074,35.751598
+node/8814761689,Pharmacie Ghailane صيدلية غيلان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.818493,35.751688
+node/8792466392,Pharmacie Assalam صيدلية السلام,Pharmacie Assalam,صيدلية السلام,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.811612,35.751818
+node/8812272864,Pharmacie Anas صيدلية أنس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.831845,35.751932
+node/8838691517,Pharmacie Al Masjid صيدلية المسجد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.836855,35.752083
+node/8850635958,Pharmacie Al Fajr صيدلية الفجر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.859372,35.752155
+node/8850629241,Pharmacie Jebari صيدلية جباري,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.866291,35.752169
+node/8779160924,Pharmacie Al Yakine صيدلية اليقين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.796312,35.75219
+node/8839260234,Pharmacie Tanja Al Koubra صيدلية طنجة الكبرى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.85226,35.752513
+node/5608265485,,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.852189,35.752522
+node/8790144029,Pharmacie Afriquia صيدلية إفريقيا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.807012,35.752572
+node/8779150287,Pharmacie Dar Tounsi صيدلية دار التونسي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.79888,35.752572
+node/8814699761,Pharmacie Madrid صيدلية مدريد,Pharmacie Madrid,صيدلية مدريد,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.822047,35.752733
+node/8836291651,Pharmacie Arrabie صيدلية الربيع,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.845463,35.75374
+node/8814684096,Pharmacie Hay Ouarda صيدلية حي الوردة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.818627,35.753814
+node/8857467009,Pharmacie Mabrouki صيدلية مبروكي,Pharmacie Mabrouki,صيدلية مبروكي,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Bni Makada,-5.813321,35.753877
+node/8850636559,Pharmacie Massira صيدلية المسيرة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.86234,35.753879
+node/8791852156,Grande Pharmacie Rif صيدلية الريف الكبرى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.810023,35.753922
+node/8836337726,Pharmacie Principale الصيدلية الرئيسية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.841641,35.753931
+node/13073783841,صيدلية التفاؤل طنجة البالية,Pharmacie tafaoul tanja balya,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.756365,35.753934
+node/8812218181,Pharmacie Al Hilal صيدلية الهلال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.830283,35.754275
+node/8814638987,Pharmacie Al Firdaous صيدلية الفردوس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.827742,35.754373
+node/8836101798,Pharmacie Salaheddine صيدلية صلاح الدين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.837661,35.754479
+node/5622479810,Pharmacie De Tanger صيدلية طنجة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.792783,35.75467
+node/8851236466,Pharmacie Mesnana صيدلية مسنانة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.854767,35.754724
+node/8851442959,Pharmacie Al Azhar صيدلية الأزهر,Pharmacie Al Azhar,صيدلية الأزهر,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.824449,35.755077
+node/8791867819,Pharmacie Hay Bouhout صيدلية حي بوحوت,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.805576,35.755335
+node/8791671580,Pharmacie Irchad صيدلية الإرشاد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.798972,35.755399
+node/8791853805,Pharmacie Benallal صيدلية ابن علال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.802076,35.75543
+node/8790182886,Pharmacie Fares صيدلية فارس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.794899,35.755529
+node/8795156062,Pharmacie Zaoudia صيدلية الزاودية,Pharmacie Zaoudia,صيدلية الزاودية,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.81661,35.755598
+node/8836095369,Pharmacie Narjiss صيدلية نرجيس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.834461,35.755607
+node/8840258457,Pharmacie Imam Chadili صيدلية إمام الشاذلي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.850325,35.755853
+node/8814630363,Pharmacie Bendibane صيدلية بن ديبن,Pharmacie Bendibane,صيدلية بن ديبن,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.820942,35.755942
+node/8836286074,Pharmacie Abbes صيدلية عباس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.844043,35.756229
+node/8851213703,Pharmacie Ouahid صيدلية وحيد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.855827,35.75654
+node/13073835282,صيدلية المنهج,PHARMACIE EL MANHAJ,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.755107,35.756588
+node/8792346916,Pharmacie Tafilalet صيدلية تافيلالت,Pharmacie Tafilalet,صيدلية تافيلالت,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.8103,35.757143
+node/8836057774,Pharmacie Al Yasmine صيدلية الياسمين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.840478,35.757179
+node/8790225817,Pharmacie du Quartier صيدلية الحي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.796516,35.757274
+node/8811615542,Pharmacie Masjid Mabrouka صيدلية مسجد مبروكة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.813248,35.757292
+node/8812208759,Pharmacie Nouvelle الصيدلية الجديدة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.824289,35.757333
+node/8836010982,Pharmacie Sanawbar صيدلية الصنوبر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.836944,35.757491
+node/8835940978,Pharmacie Ibn Barrajan صيدلية ابن برجان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.83293,35.757717
+node/8840252271,Pharmacie Al Ihssane صيدلية الإحسان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.852766,35.757753
+node/8860291633,Pharmacie Souk M'Sallah صيدلية سوق المصلى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.812068,35.757843
+node/8840290759,Pharmacie les Parents صيدلية الأبوين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.846803,35.757888
+node/8821854329,صيدلية الصبر,Pharmacie Assabr,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.760478,35.758011
+node/8792314823,Pharmacie de la Santé صيدلية الصحة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.801554,35.758175
+node/8811650131,Pharmacie Mabrouka صيدلية مبروكة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.814793,35.758263
+node/8812234114,Pharmacie du Nord صيدلية الشمال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.828027,35.758448
+node/8850676755,Pharmacie Riad صيدلية رياض,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.856233,35.758504
+node/5622780145,Pharmacie Touzani صيدلية التوزاني,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.793335,35.758604
+node/8850671374,Pharmacie Omar Ibn Khattab صيدلية عمر بن الخطاب,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.859285,35.758663
+node/8811771540,Pharmacie Mouadafine صيدلية الموظفين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.818606,35.758739
+node/8824433366,Pharmacie Al Issrae صيدلية الإسراء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.786493,35.758834
+node/8811694650,Pharmacie Al Kantara صيدلية القنطرة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.821487,35.758978
+node/8811617405,Pharmacie Beni Makada صيدلية بني مكادة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.812816,35.759175
+node/8792374279,Pharmacie Al Hikma صيدلية الحكمة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.804835,35.759181
+node/8840302271,Pharmacie Hay Al Manar صيدلية حي المنار,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.849555,35.75959
+node/8839626481,Pharmacie Sat Filage صيدلية سات فيلاج,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.843287,35.759761
+node/8833275716,Pharmacie Inas صيدلية إيناس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.830995,35.759992
+node/11228103721,صيدلية قلب طنجة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.751852,35.759992
+node/5622479731,Pharmacie Doha صيدلية الضحى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.791339,35.760181
+node/8824469932,Pharmacie Hay Benkirane صيدلية حي بنكيران,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.78885,35.760199
+node/12324364996,صيدلية نوران,Pharmacie NORAN,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.757969,35.760232
+node/5565641795,El Alaoi dentaire,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.832364,35.760318
+way/1265873234,pharmacie benkiran,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.788444,35.760383
+node/4660303464,Pharmacie Masjid Al Azhar صيدلية مسجد الأزهر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.825484,35.760634
+node/8836267235,Pharmacie Fayna صيدلية فاينة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.839683,35.760728
+node/5620697251,Pharmacie Place Des Arômes صيدلية العبير,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.795886,35.760861
+node/8811747157,Pharmacie Hay Al Boughaz صيدلية حي البوغاز,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.814105,35.761128
+node/8850687269,Pharmacie Sofia صيدلية صوفيا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.857965,35.76119
+node/8811706507,Pharmacie Ibn Annafis صيدلية بن النفيس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.817239,35.761362
+node/5595191913,Pharmacie Branes 2 صيدلية برانس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.836041,35.761425
+node/8842011925,Pharmacie Soussia صيدلية سوسية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.853586,35.761814
+node/5620338133,Pharmacie Afilal صيدلية أفيلال,Pharmacie Afilal,صيدلية أفيلال,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.799823,35.76199
+node/8842067032,Pharmacie Masjid Al Mouhit صيدلية مسجد المحيط,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.848576,35.762107
+node/8831916725,Pharmacie Al Imam Malik صيدلية إمام مالك,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.822223,35.762117
+node/8827335717,Pharmacie Al Amal صيدلية الأمل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.819422,35.762238
+node/8792399569,Pharmacie Drissia صيدلية الإدريسية,Pharmacie Drissia,صيدلية الإدريسية,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.803479,35.7623
+node/8821874640,صيدلية الرضى,Pharmacie Arreda,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.762591,35.762459
+node/8792433383,Pharmacie Al Kodss صيدلية القدس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.806555,35.762562
+node/8842055919,Pharmacie Chair صيدلية الشاعر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.844857,35.762633
+node/5620338090,Chirurgien Dentiste,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.803566,35.762671
+node/8835929408,Pharmacie Ibn Batouta صيدلية ابن بطوطة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.832019,35.762818
+node/8833158375,Grande Pharmacie Branes صيدلية برانص الكبرى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.824992,35.762852
+node/8851217851,Pharmacie Hadia صيدلية هادية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.86071,35.762883
+node/8792404870,Pharmacie du Parc صيدلية الروض,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.812644,35.763011
+node/8825161696,Pharmacie Saada صيدلية السعادة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.795839,35.763233
+node/8821848895,صيدلية عيش,Pharmacie AICHE,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.756338,35.763499
+node/8824569028,Pharmacie El Alia صيدلية العالية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.794075,35.763639
+node/12728400894,صيدلية بوتور,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.769766,35.763663
+node/8839416124,Pharmacie Arrazi صيدلية الرازي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.837892,35.76371
+node/8842008086,Pharmacie Mehdia Golf صيدلية مهدية كولف,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.851852,35.76408
+node/8824606750,Pharmacie Palestine صيدلية فلسطين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.790921,35.764087
+node/12670396463,صيدلية أريماس,Pharmacie ARIMAS,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.759934,35.764353
+node/8792431649,Pharmacie Province صيدلية العمالة,Pharmacie Province,صيدلية العمالة,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.808264,35.764384
+node/8824526679,صيدلية مسجد الفتح,Pharmacie Masjid El Fath,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.783231,35.764475
+node/5618527218,Pharmacie Sidi Bouwafi صيدلية سيدي بوافي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.823516,35.765006
+node/8835944289,Pharmacie Atlas صيدلية أطلس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.827934,35.765093
+node/8842023373,Pharmacie Al Kawacim صيدلية القواسم,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.85543,35.765106
+node/8831957801,Pharmacie Rabea El Adaouia صيدلية رابعة العدوية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.824776,35.765276
+way/417732221,Clinique Bennis مصحة بنيس,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.79798,35.76544
+node/12728393149,صيدلية الشجيرات,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.74914,35.765585
+node/8827367780,Pharmacie Place du Maroc صيدلية ساحة المغرب,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.816338,35.765738
+node/8850692577,Pharmacie Assafwa صيدلية الصفوة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.858742,35.76585
+node/8791780067,Pharmacie Al Raha صيدلية الراحة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.804914,35.766006
+node/8791808232,Pharmacie Passadena صيدلية باسادينا,Pharmacie Passadena,صيدلية باسادينا,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.799568,35.766079
+node/12148658446,Centre dentaire El ktam,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.764174,35.766375
+node/8825173122,Pharmacie Charf صيدلية شرف,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.794072,35.766472
+node/13073820503,صيدلية البراق,Pharmacie Al Boraq,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.786537,35.766621
+node/8822008757,Pharmacie Dhar El Mers صيدلية ظهر المرس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.765074,35.7668
+node/8832041793,Pharmacie Casabarata صيدلية كازاباراتا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.8213,35.767018
+node/13119295227,صيدلية اليموني,Pharmacie El Yamouni,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.769692,35.767102
+node/8840225643,Pharmacie la Raison صيدلية النهى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.844819,35.76718
+node/8846960502,Pharmacie Biladi صيدلية بلادي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.848008,35.767231
+node/8841985068,Pharmacie Al Madina صيدلية المدينة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.85287,35.76735
+node/8821980831,Pharmacie Perle de Méditerranée صيدلية لؤلؤة المتوسط,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.761096,35.767365
+node/13796266805,Pharmacie Ben Taieb,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.81792,35.767448
+node/8833171558,Pharmacie Abi Abass Sebti صيدلية العباس السبتي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.828763,35.767531
+node/8822009723,Pharmacie Meftah El Khair صيدلية مفتاح الخير,Pharmacie Meftah El Khair,صيدلية مفتاح الخير,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.773336,35.76791
+node/8821789165,Pharmacie Akalai صيدلية أكلاعي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.752346,35.767913
+node/8832704750,Pharmacie Populaire الصيدلية الشعبية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.82491,35.76822
+node/8851211243,Pharmacie Ataallah صيدلية عطاء الله,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.862602,35.76846
+node/13294747985,Cabinet médical de Tanja Balia – Dr Sofia Daad,,عيادة طبية بطنجة البالية – د. صوفية داد,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.76222,35.768774
+node/8832649901,Pharmacie Anfa صيدلية أنفا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.817163,35.768905
+node/8821817942,Pharmacie Oued Sania صيدلية وادي السانية,Pharmacie Oued Sania,صيدلية وادي السانية,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.757194,35.768927
+node/8825773489,Pharmacie 2000 صيدلية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.811551,35.768961
+node/8822017841,صيدلية البحر الابيض المتوسط,Pharmacie Méditerranée,صيدلية البحر الابيض المتوسط,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.767407,35.769154
+node/5605681336,Cabinet Dentaire Pour Enfants,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.807468,35.769411
+node/5603177820,صيدلية ياسين,Pharmacie Yassine,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.827593,35.769678
+node/8832663748,Pharmacie Al Ghazali صيدلية الغزالي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.821138,35.769756
+node/5620814122,Pharmacie Al Madkhal Al Karim صيدلية المدخل الكريم,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.789374,35.769857
+way/587062462,Clinique Assalam,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.809504,35.769906
+node/8839436512,Pharmacie Annajat صيدلية النجاة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.831943,35.769961
+node/8840219414,Pharmacie Tarik El Moujahidin صيدلية طريق المجاهدين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.843755,35.769989
+node/8825782900,Pharmacie Moulay Youssef صيدلية مولاي يوسف,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.805708,35.770016
+node/8832680393,Grande Pharmacie Souani صيدلية السواني الكبرى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.824221,35.770155
+node/5579470642,Cabinet Medical,,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.829214,35.770206
+node/13796214006,Parapharmacie Bassatine,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.826452,35.770265
+node/13796214007,Cabinet Dr Imane El Fatemi,,,Clinique,False,,clinic,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.825675,35.770388
+node/8821966651,Pharmacie Ben Ayad صيدلية بن عياد,Pharmacie Ben Ayad,صيدلية بن عياد,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.771912,35.770422
+node/4362212489,Dr Safae El-hajjaji,Dr Safae El-hajjaji,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Souani,-5.830377,35.770539
+node/8825811268,Pharmacie Phardet صيدلية فارضت,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.814199,35.770572
+node/5581696411,Chirurgien Dentiste,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.820782,35.770573
+node/13067630487,Centre de Santé Said Noussairi,,المركز الصحي سعيد النصيري,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.814609,35.770601
+node/8825275806,Pharmacie Santé City Center صيدلية الصحة سيتي سنتر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.782364,35.770652
+node/12846991817,Clinique Tingis,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.807238,35.770891
+node/8827810948,Pharmacie Ariha صيدلية أريحا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.811386,35.771005
+node/4362319489,Cabinet dentaire Dr Safae El-hajjaji,Cabinet dentaire Dr Safae El-hajjaji,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.830057,35.771021
+node/8827370704,Avenue Youssef Ibn Tachfine شارع يوسف بن تاشفين,Avenue Youssef Ibn Tachfine,شارع يوسف بن تاشفين,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.803102,35.771052
+node/8821992612,صيدلية إبويين,Pharmacie Ibouyen,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.764848,35.771125
+node/8853283505,Pharmacie El Houda صيدلية الهدى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.823206,35.771151
+node/5581696416,Dentiste,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.821574,35.771298
+node/8825311022,Pharmacie de la Gare,,صيدلية محطة القطار,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.78587,35.771336
+node/8857451363,Pharmacie Lalla Chafia صيدلية لالة شافية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.817246,35.771486
+way/1189867407,International Clinic of Tangier,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.785206,35.771509
+node/8851296795,Pharmacie Boubana صيدلية بوبانة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.860624,35.771602
+node/13196560344,صيدلية طنجة البالية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.769113,35.771639
+node/8852944506,Pharmacie Bismillah صيدلية بسم الله,Pharmacie Bismillah,صيدلية بسم الله,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.799334,35.771716
+node/8825407656,Pharmacie Laaziza صيدلية العزيزة,Pharmacie Laaziza,صيدلية العزيزة,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.795102,35.772023
+node/8827576257,Pharmacie Al Farabi صيدلية الفرابي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.807662,35.77231
+node/8827390649,Pharmacie Jade صيدلية جاد,Pharmacie Jade,صيدلية جاد,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.805333,35.772407
+node/12140292514,Moun Para,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.770498,35.772508
+node/12140292510,Laboratoire d'Analyses Médicales,,,Laboratoire,False,laboratory,,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.77008,35.772566
+node/8827725016,Pharmacie La Wilaya صيدلية الولاية,Pharmacie La Wilaya,صيدلية الولاية,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.811393,35.772594
+node/8827856238,Pharmacie Jamila صيدلية جميلة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.813897,35.772953
+node/8829742776,Pharmacie El Kindy صيدلية الكندي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.821878,35.773001
+node/8829858194,Pharmacie Camelia صيدلية كاميليا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.829641,35.773029
+node/13424662712,صيدلية أنفاس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.78137,35.773035
+node/5577523880,Centre De Biologic Medicale,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.809831,35.773427
+node/8829854252,Pharmacie Mister Khouch صيدلية مستر خوش,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.832777,35.773824
+node/8851297019,Pharmacie Arrahman صيدلية الرحمان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.863829,35.774095
+node/8829787356,Pharmacie Bel Air صيدلية بيلير,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.826114,35.774169
+node/8825181780,صيدلية محج محمد السادس,Pharmacie Boulevard Mohamed VI,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.784187,35.77422
+node/8829698794,Pharmacie M'sallah صيدلية المصلى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.817564,35.774324
+node/5620813889,Pharmacie Metioui صيدلية المتيوي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.798037,35.774829
+node/5577523877,Pharmacie du Soleil صيدلية الشمس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.810182,35.774866
+node/2338840835,Full Esthetic Dental Centre,,مركز طب الأسنان فل أستتك,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.811899,35.775194
+node/8825610857,Pharmacie Aida صيدلية عايدة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.795214,35.775314
+node/8829713219,Pharmacie Ibn khatib صيدلية ابن الخطيب,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.820183,35.775351
+way/511059739,Polyclinique CNSS,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.769903,35.775425
+node/12729460358,APEX Dental Clinic,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.804624,35.775725
+node/8860531824,Grande Pharmacie Malabata صيدلية ملاباطا الكبرى,,صيدلية ملاباطا الكبرى,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.777002,35.775734
+node/8825642480,Pharmacie Al Andalous صيدلية الأندلس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.801562,35.775781
+node/8846945430,Pharmacie du Golf صيدلية الكولف,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.85483,35.775918
+node/8827981343,Grande Pharmacie Zeroual صيدلية زروال الكبرى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.81401,35.776036
+node/8827956926,Pharmacie Granada صيدلية غرناطة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.808003,35.776039
+way/586432801,Cabinets de Pédiatrie,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.837321,35.776118
+way/581751845,Laboratoire D'Analyses Médicales de Tanger,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.806346,35.77618
+node/5575040515,Arrazi Radiologie,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.814061,35.776286
+node/5575040876,Clinique Dentaire Abadi,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.81403,35.776408
+node/8851294283,Pharmacie Al Boustane صيدلية البستان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.861141,35.776572
+node/8829760068,Pharmacie Val Fleuri صيدلية فال فلوري,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.828385,35.776902
+node/13806703504,Pharmacie delivre07,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.798989,35.777206
+node/8853593540,Pharmacie Tarik Ben Ziad صيدلية طارق بن زياد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.804933,35.777294
+way/1007591774,Clinique Val Fleuri,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.827075,35.777583
+way/789177945,Croissant Rouge,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.810034,35.777736
+node/8849294045,Pharmacie Al Moujahidine صيدلية المجاهدين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.836847,35.777783
+node/14182914512,صيدلية سانية مالاباطا,Pharmacie Sania Malabata,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.754218,35.77811
+node/8828006544,Pharmacie du Lycée صيدلية الليسي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.809673,35.778123
+way/122398955,Hôpital Mohammed V,,,Hôpital,True,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.828327,35.778189
+way/564951388,Hôpital Espagnol,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.82256,35.778245
+node/4530726182,,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.808655,35.778382
+node/8828345028,Pharmacie Ibn Rochd صيدلية بن رشد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.819122,35.778412
+node/5575040835,صيدلية اليسر,Pharmacie EL YOUSR,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.807936,35.778649
+node/5043501022,Pharmacie De La Plage صيدلية الشاطئ,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.802527,35.778779
+node/8829816556,Pharmacie Chifae صيدلية الشفاء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.825752,35.77894
+node/8829838789,Pharmacie Souk El Bakar صيدلية سوق البقر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.830846,35.779074
+way/585535631,Clinique Sidi Amar,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.831048,35.779246
+way/585535637,Centre Dentaire Benjelloun,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.827902,35.779564
+node/13057634944,صيدلية جبل طارق,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.75681,35.779698
+node/8851405395,Pharmacie Al Boughaz صيدلية البوغاز,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.81575,35.779951
+node/8828063163,Pharmacie Centrale الصيدلية المركزية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.810099,35.780116
+node/8857053792,Pharmacie les Palmiers صيدلية النخيل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.805571,35.780345
+node/5003898221,Dr. El Alaoui,,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.812649,35.780568
+node/8839316729,Pharmacie San Francisco صيدلية سان فرانسيسكو,Pharmacie San Francisco,صيدلية سان فرانسيسكو,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.824077,35.78075
+node/8821723302,صيدلية مالاباطا هيلز,Pharmacie Malabata Hills,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.753001,35.78084
+node/8828065054,Pharmacie de Paris صيدلية باريس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.812274,35.78087
+node/5579562761,Centre Dentaire Specialise,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.816295,35.780996
+node/8828049938,Grande Pharmacie Pasteur الصيدلية الكبرى باستور,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.81232,35.781078
+node/8858650201,Pharmacie Ouahabi صيدلية الوهابي,Pharmacie Ouahabi,صيدلية الوهابي,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.846575,35.781397
+node/5593629055,Pharmacie Al Baraka صيدلية البركة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.821128,35.781524
+node/5593629063,Cabinet Dentaire,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.820986,35.78166
+node/8853004512,Pharmacie California صيدلية كليفورنيا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.842339,35.781667
+node/13796156801,Parapharmacie Iberia,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.820705,35.782009
+node/5593628783,Clinique Aoufi,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.82205,35.782088
+node/8824392750,صيدلية الغندوري,Pharmacie El Ghandouri,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Charf-Mghogha,-5.761244,35.782356
+node/8843257271,Pharmacie Bouarraquia صيدلية بوعراقية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.817989,35.782579
+node/2328216145,Pharmacie Al Maghrib صيدلية المغرب,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.812969,35.782601
+node/3118757839,Pharmacie Cervantes صيدلية سيرفانطيس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.810438,35.782671
+node/5605449465,Dentiste,,,Dentiste,False,dentist,dentist,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.821407,35.782731
+node/8839346756,Pharmacie Aïn Hayani صيدلية عين الحياني,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.828225,35.782889
+node/5595586684,Pharmacie Sidi Boukhari صيدلية سيدي البخاري,Pharmacie Sidi Boukhari,صيدلية سيدي البخاري,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.831913,35.782904
+node/13770363904,مصحة الرازي,,,Hôpital,False,,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.826432,35.783576
+node/8843359217,Pharmacie Brooks صيدلية بروكس,Pharmacie Brooks,صيدلية بروكس,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.821479,35.78392
+node/2907705733,Pharmacie Moderne صيدلية العصرية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.812687,35.784065
+way/789166411,Hopital Italien المستشفى الإيطالي,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.821249,35.784583
+node/2328215997,Pharmacie Anegay صيدلية أنغاي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.812452,35.785117
+node/8839372759,Pharmacie Imam Mouslim صيدلية إمام مسلم,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.829372,35.785409
+node/13796156401,Pharmacy Imam Mouslim,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.829062,35.785437
+node/8846093197,Pharmacie Tingis صيدلية طنجيس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.825596,35.785583
+node/8843343490,Pharmacie Khosafat صيدلية خوصافات,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.816158,35.785796
+node/8846104977,Pharmacie Dina صيدلية دينا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.833369,35.786089
+node/8851381018,Pharmacie Jamaâ Mekraa صيدلية جامع مقراع,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.843398,35.786414
+node/8843349956,Pharmacie Ibn Sina صيدلية ابن سينا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.820818,35.786617
+node/13827510345,Clinique Riad Marshan,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.820158,35.786937
+node/13762411301,المركز الصحي الحضري الدرادب,Centre de Santé Urbain Dradeb,,Hôpital,False,,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.834375,35.787265
+node/8851370927,Pharmacie Banafsaj صيدلية البنفسج,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.835289,35.787525
+node/2328216020,Pharmacie Bab Bhar صيدلية باب البحر,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.811769,35.787891
+node/8846509181,Pharmacie Lamtafi صيدلية لمطافي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.824861,35.78827
+node/12800261401,Pharmacie Kasbah,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.81531,35.788309
+node/8846524853,Pharmacie Sabila Jmaa صيدلية سبيلة الجماعة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.829366,35.788439
+way/358688501,hôpital al kortobi,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.818394,35.789509
+node/8846498250,Pharmacie Masjid Marchan صيدلية مسجد مرشان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Tanger-Médina,-5.826779,35.789984
+node/12280396816,Pharmacie Oued Alyene,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Fahs-Anjra,Ksar Sghir,-5.636866,35.817176
+node/8615176719,Pharmacie Ibn Baja,Pharmacie Ibn Baja,صيدلية ابن باجا,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.361639,35.834
+node/8615182529,Pharmacie Fadl Llah صيدلية فضل الله,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.357156,35.835933
+node/8615171856,Pharmacie Anoual صيدلية أنوال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.361362,35.836789
+node/8615240735,Pharmacie Arrachad صيدلية الرشاد,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.358694,35.838798
+node/8615206377,Pharmacie Zohour صيدلية زهور,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.356236,35.83928
+node/13796652501,Pharmacie Lamrani,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Fahs-Anjra,Ksar El Majaz,-5.558103,35.840641
+node/8615240608,Pharmacie Condessa صيدلية كنديسة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.356412,35.841321
+node/8615275831,Pharmacie Centrale الصيدلية المركزية,Pharmacie Centrale,الصيدلية المركزية,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.360355,35.841531
+node/8617525965,Pharmacie Al Amira,Pharmacie Al Amira,صيدلية الأميرة,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.36219,35.841873
+node/8617568022,Pharmacie Hay Rass Lota صيدلية حي رأس لوطا,Pharmacie Hay Rass Lota,صيدلية حي رأس لوطا,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Fahs-Anjra,Taghramt,-5.367597,35.844938
+node/8617563333,Pharmacie Laymouna صيدلية الليمونة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Fahs-Anjra,Taghramt,-5.372689,35.845594
+node/8617566812,Pharmacie Baisa,Pharmacie Baisa,صيدلية بيصا,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.360556,35.847227
+node/8617585676,Pharmacie Moulay Rachid صيدلية مولاي رشيد,Pharmacie Moulay Rachid,صيدلية مولاي رشيد,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.356925,35.8483
+node/8617631206,Pharmacie Fnideq صيدلية الفنيدق,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.354189,35.849177
+node/8617604341,Pharmacie Sidi Boghaba صيدلية سيدي بوغابة,Pharmacie Sidi Boghaba,صيدلية سيدي بوغابة,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.358142,35.850172
+node/8617611608,Pharmacie Al Andalus صيدلية الأندلس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.354734,35.850667
+node/8617614338,Pharmacie Gualinus صيدلية جالينوس,Pharmacie Gualinus,صيدلية جالينوس,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.356544,35.850904
+node/8617683373,Pharmacie Granada صيدلية غرناطة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.354614,35.851936
+node/8619111656,Pharmacie Bismillah,Pharmacie Bismillah,صيدلية بسم الله,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.358332,35.853059
+node/8619146510,Pharmacy Sevilla,Pharmacie Séville,صيدلية إشبيلية,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Fnideq,-5.355082,35.856366
+node/13815705198,El Majaze,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Fahs-Anjra,Ksar El Majaz,-5.532136,35.859653
+node/11291276254,Centre de Santé Rural Belyounech,,,Clinique,False,clinic,clinic,Tanger-Tétouan-Al Hoceima,Mdiq - Fnidq,Belyounech,-5.387021,35.909442
+node/13789269503,Pharmacie centro targha,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Tizgane,-5.014167,35.393991
+node/13779781502,AlBahar,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Tizgane,-5.067047,35.410421
+node/13779781804,صيدلية قاع أسراس,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Chefchaouen,Tizgane,-5.068629,35.413441
+node/14070866481,صيدلية السوق,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Bni Said,-5.122095,35.422771
+way/1547030549,مستشفى بني سعيد,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tétouan,Bni Said,-5.121658,35.422888
+node/6209786317,,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Oued Laou,-5.091487,35.448346
+node/13762861103,Pharmacie Tarik صيدلية طارق,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Oued Laou,-5.091701,35.450701
+node/554630866,,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Oued Laou,-5.092094,35.450982
+node/8612587471,Pharmacie Laila صيدلية ليلى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Assilah,-6.034122,35.454444
+node/13798247555,Pharmacie,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Oued Laou,-5.094947,35.455318
+node/8612627846,Pharmacie Imam Malek صيدلية الإمام مالك,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Assilah,-6.036393,35.457898
+node/8612625586,Pharmacie Ain Al Hamra صيدلية عين الحمراء,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Assilah,-6.035912,35.459597
+node/8612617779,Pharmacie Ibn Toumert صيدلية ابن تومرت,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Assilah,-6.033359,35.463064
+node/8612677975,Pharmacie Bab Al Homar,Pharmacie Bab Al Homar,صيدلية باب الحومر,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Assilah,-6.037772,35.464722
+node/12815618481,Hôpital,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Assilah,-6.02694,35.464775
+node/8614708168,Pharmacie Achifae Zerktouni صيدلية الشفاء الزرقطوني,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Assilah,-6.024561,35.465817
+node/8614729285,Pharmacie L'Hopital صيدلية المستشفى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Assilah,-6.029515,35.466373
+node/8614679265,Pharmacie L'Océan صيدلية المحيط,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Assilah,-6.035752,35.46653
+node/11480701270,Loukili,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Assilah,-6.032137,35.46723
+node/12815701962,Hôpital Le Croissant Rouge d'Asilah,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Assilah,-6.034408,35.467711
+node/8614768243,Pharmacie Ibn Sina صيدلية ابن سينا,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Assilah,-6.032271,35.468526
+node/1088903274,,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Zinat,-5.402679,35.470192
+way/1242229574,Hospital Ben Karrich,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tétouan,Dar Bni Karrich,-5.423132,35.510243
+node/12286288205,Pharmacie Dar Chaoui,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tanger -Assilah,Dar Chaoui,-5.715209,35.532322
+node/13791931006,صيدلية حومة اللوحة,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.416834,35.553787
+node/13791931008,صيدلية تمودة,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.413407,35.555654
+node/13791919710,Pharmacie athar tamouda,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.407718,35.557662
+node/8688003700,Pharmacie El Oued Kouilma صيدلية الواد كويلمة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.349517,35.562374
+node/4986555027,Pharmacie Akbat El Hallouf صيدلية عقبة الحلوف,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.367271,35.562805
+node/8688121099,Pharmacie Mestassi صيدلية مستاسي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.362377,35.562888
+node/5885963785,Pharmacie Ghorghiz صيدلية غرغيز,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.375297,35.563241
+node/8672439847,Pharmacie Laouzienne صيدلية لاوزيين,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Saddina,-5.427727,35.563421
+node/8689094061,Pharmacie Faculté des Sciences صيدلية كلية العلوم,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.36468,35.564618
+node/8674362524,Pharmacie Touebla صيدلية طويبلة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.398816,35.564737
+node/8684523500,Pharmacie Sidi Abdellah El Fakhar صيدلية سيدي عبد الله الفخار,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.360491,35.564814
+node/13793843205,Pharmacie Coelma,,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.347691,35.564988
+node/8688081385,Pharmacie Al Aqsa صيدلية الأقصى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.355567,35.565298
+node/8672439874,Pharmacie Laamrani صيدلية العمراني,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.413729,35.565845
+node/8689323657,Pharmacie Zamzam صيدلية زمزم,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.358699,35.566129
+node/8681241878,Pharmacie Ingenieros صيدلية أنجنيروس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.372206,35.566284
+node/8674355343,Pharmacie Khandak Zerbouh صيدلية خندق الزربوح,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.395797,35.566578
+node/8674568705,Pharmacie Bentaouit صيدلية بن تاويت,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.380985,35.566665
+node/4930616421,Pharmacie Rommana صيدلية الرمانة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.393038,35.567298
+node/8672420814,Pharmacie Assalam صيدلية السلام,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Saddina,-5.421996,35.567608
+node/8672527931,Pharmacie Alexandrie صيدلية الإسكندرية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.40994,35.567643
+node/8686022573,Pharmacie Taboula صيدلية طابولة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.399886,35.567812
+node/8684552208,Pharmacie Msalah Kdima صيدلية مصلى القديمة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.367557,35.567925
+node/8689364022,Pharmacie Touta صيدلية التوتة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.356096,35.568216
+node/8674501608,Pharmacie Ain Khabbaz صيدلية عين خباز,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.381268,35.568301
+node/8674530848,Pharmacie Nakhil صيدلية النخيل,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.3763,35.568408
+way/211899564,Clinique an-Nakhil,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.382189,35.56893
+node/8688073809,Pharmacie Thami Ouazzani صيدلية التهامي الوزاني,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.36104,35.569094
+node/2192541806,Pharmacie Jaber Ibn Hayyan صيدلي جابر بن حيان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.384448,35.569183
+node/11284153030,Laboratoire,,,Laboratoire,False,laboratory,,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.373604,35.569244
+node/8674476481,Pharmacie Zekri صيدلية زكري,,صيدلية زكري,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.394921,35.569352
+node/8680240638,Pharmacie Atlas صيدلية أطلس,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.351692,35.569561
+node/11283164353,El Razi,,,Laboratoire,False,laboratory,,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.376243,35.569582
+node/8676582891,Pharmacie Centrale الصيدلية المركزية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.369999,35.56963
+node/13736072301,,Pharmacie Belmfedel,,Pharmacie,False,,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.360204,35.569695
+node/8676489412,Pharmacie Chellal صيدلية الشلال,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.378956,35.5697
+node/2197266996,Pharmacie de La Mosquée Hassan II صيدلية المسجد الحسن,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.377985,35.569872
+node/6418186095,Pharmacie du Nord صيدلية الشمال الكبرى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.371495,35.569964
+node/8674505592,Pharmacie Al Hamama صيدلية الحمامة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.386917,35.570146
+node/7300052485,Pharmacie El Feddane صيدلية الفدان,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.369564,35.570208
+node/8686055595,Pharmacie 2000 صيدلية,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.401787,35.570315
+node/6898570088,,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.401656,35.570372
+node/4026742699,Pharmacie Bab El Okla صيدلية باب العقلة,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.363303,35.570672
+node/8684597479,Pharmacie Derdabi صيدلية الدردابي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.366307,35.570706
+way/211974412,Clinique Tétouan,,,Hôpital,False,hospital,hospital,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.385222,35.570728
+node/8676572915,Pharmacie Bab Tout صيدلية باب التوت,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.371462,35.570769
+node/8688325359,Pharmacie l'Hopital صيدلية المستشفى,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.354136,35.570958
+node/8686056728,Grande Pharmacie Nouvelle الصيدلية الجديدة الكبرى,Grande Pharmacie Nouvelle,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.375605,35.57118
+node/8686032123,Pharmacie Bakkali صيدلية البقالي,,,Pharmacie,False,pharmacy,pharmacy,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.412002,35.571221
+node/8572612458,Cabinet de Cardiologie Dr. Chaoui Alae,,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.385027,35.571269
+node/9886764617,المركز الطبي,Centre médical,,Médecin,False,doctor,doctors,Tanger-Tétouan-Al Hoceima,Tétouan,Tétouan,-5.372762,35.57128

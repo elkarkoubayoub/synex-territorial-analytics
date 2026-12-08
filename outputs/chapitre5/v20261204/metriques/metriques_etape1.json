@@ -1,0 +1,135 @@
+{
+  "controle_sortie": "OK",
+  "controles": [
+    {
+      "metrique": "Codes RGPH",
+      "valeur": 3017,
+      "reference": 3017,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Population RGPH",
+      "valeur": 1382463,
+      "reference": 1382463,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Ménages RGPH",
+      "valeur": 320093,
+      "reference": 320093,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Communes et préfixes",
+      "valeur": 129,
+      "reference": 129,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Provinces",
+      "valeur": 8,
+      "reference": 8,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Codes à 12 caractères",
+      "valeur": 559,
+      "reference": 559,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Codes à 13 caractères",
+      "valeur": 2458,
+      "reference": 2458,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Doublons douar–service",
+      "valeur": 0,
+      "reference": 0,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Entrées historiques authentifiées",
+      "valeur": 18,
+      "reference": 18,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Sorties historiques authentifiées",
+      "valeur": 9,
+      "reference": 9,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Offre admise, vues séparées",
+      "valeur": 878,
+      "reference": 878,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Empreinte du graphe identique",
+      "valeur": 1,
+      "reference": 1,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Réconciliation codes · onglet 1",
+      "valeur": 3017,
+      "reference": 3017,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Réconciliation menages_identiques · onglet 1",
+      "valeur": 3017,
+      "reference": 3017,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Réconciliation population_identique · onglet 1",
+      "valeur": 3017,
+      "reference": 3017,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Réconciliation codes · onglet 2",
+      "valeur": 3017,
+      "reference": 3017,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Réconciliation menages_identiques · onglet 2",
+      "valeur": 3017,
+      "reference": 3017,
+      "tolerance": 0,
+      "statut": "OK"
+    },
+    {
+      "metrique": "Réconciliation population_identique · onglet 2",
+      "valeur": 3017,
+      "reference": 3017,
+      "tolerance": 0,
+      "statut": "OK"
+    }
+  ],
+  "observations": [],
+  "graine": 42,
+  "date": "2026-12-04T17:11:29+00:00",
+  "manifeste_entrees": "../manifeste_entrees.json"
+}
